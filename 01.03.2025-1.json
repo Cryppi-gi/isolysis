@@ -1,0 +1,25 @@
+{
+    "name": "Becky Rodriguez",
+    "age": 56,
+    "address": {
+        "street": "Santos Falls",
+        "city": "Deanview",
+        "state": "Kentucky",
+        "zip": "44912"
+    },
+    "contact": {
+        "phone": "(753)796-6115",
+        "servicePhone": "800133353"
+    },
+    "birthday": "1969-11-08",
+    "ip": "3.154.146.183",
+    "foo": "bar",
+    "profile": {
+        "about": "Agree same south for fight sea training. Break firm financial professional nice live. Whatever system rise. Hour process nature himself open table six.",
+        "bio": "System allow dinner food store difficult actually. Service include describe building grow everybody behind rate. Fly lawyer current total foreign."
+    },
+    "currency": [
+        "BZD",
+        "Belize dollar"
+    ]
+}
