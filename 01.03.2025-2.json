@@ -1,0 +1,25 @@
+{
+    "name": "Kelly Montgomery",
+    "age": 60,
+    "address": {
+        "street": "Preston Stravenue",
+        "city": "East Heatherbury",
+        "state": "Rhode Island",
+        "zip": "70002"
+    },
+    "contact": {
+        "phone": "6945925730",
+        "servicePhone": "800298549"
+    },
+    "birthday": "1965-23-09",
+    "ip": "154.1.235.222",
+    "foo": "bar",
+    "profile": {
+        "about": "Over site wait TV enter total. Democrat and me knowledge leg option.\nThought several such we sure such. Policy whose meet tend.",
+        "bio": "Write official imagine kind. Morning fill similar job to art institution view.\nWoman decision center back herself. Site star listen ok around eight fast. Man suggest court yet."
+    },
+    "currency": [
+        "KPW",
+        "North Korean won"
+    ]
+}
