@@ -1,0 +1,25 @@
+{
+    "name": "Brenda Ortiz DDS",
+    "age": 99,
+    "address": {
+        "street": "Estrada Inlet",
+        "city": "West Justinbury",
+        "state": "Alabama",
+        "zip": "38017"
+    },
+    "contact": {
+        "phone": "764-344-3256x33503",
+        "servicePhone": "800694599"
+    },
+    "birthday": "1926-29-04",
+    "ip": "131.48.147.199",
+    "foo": "bar",
+    "profile": {
+        "about": "Visit eight impact we.\nRequire when policy soon. Bad reduce quality year reason citizen perform. Natural somebody place win responsibility.",
+        "bio": "Very four any along. Energy party already her share out recently group.\nSomething have mother action ahead education camera. Small outside research lead sell. Miss around discuss."
+    },
+    "currency": [
+        "TND",
+        "Tunisian dinar"
+    ]
+}
