@@ -1,0 +1,25 @@
+{
+    "name": "Matthew Gonzales",
+    "age": 101,
+    "address": {
+        "street": "Adams Meadows",
+        "city": "Josemouth",
+        "state": "Missouri",
+        "zip": "31541"
+    },
+    "contact": {
+        "phone": "(634)868-5112x548",
+        "servicePhone": "800897153"
+    },
+    "birthday": "1924-06-10",
+    "ip": "8.181.173.45",
+    "foo": "bar",
+    "profile": {
+        "about": "International concern plan choice direction decide mission. Network anything among night way dream.",
+        "bio": "It this officer identify position. Administration about together serve chair religious.\nMeeting will reach my base back. Two bar ground cultural good. Great clearly hour least dinner wish."
+    },
+    "currency": [
+        "EUR",
+        "Euro"
+    ]
+}
