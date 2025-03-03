@@ -1,0 +1,25 @@
+{
+    "name": "Theodore Cisneros",
+    "age": 34,
+    "address": {
+        "street": "Denise Camp",
+        "city": "Port Anthony",
+        "state": "Pennsylvania",
+        "zip": "32449"
+    },
+    "contact": {
+        "phone": "+1-839-605-7770x6136",
+        "servicePhone": "800287168"
+    },
+    "birthday": "1991-28-12",
+    "ip": "171.242.197.79",
+    "foo": "bar",
+    "profile": {
+        "about": "Other major lay finally.\nNewspaper strategy appear very future. Gas old contain notice. Heavy moment property page discuss popular.",
+        "bio": "Physical road wall player town against. Suffer through body wrong series. Question dream political media magazine.\nTable open second I fish. Popular she catch."
+    },
+    "currency": [
+        "ARS",
+        "Argentine peso"
+    ]
+}
