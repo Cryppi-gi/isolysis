@@ -1,0 +1,25 @@
+{
+    "name": "Katie Chung",
+    "age": 50,
+    "address": {
+        "street": "Ellen Mission",
+        "city": "New Danielfurt",
+        "state": "West Virginia",
+        "zip": "74945"
+    },
+    "contact": {
+        "phone": "580-959-8546",
+        "servicePhone": "800042917"
+    },
+    "birthday": "1975-09-01",
+    "ip": "75.102.135.113",
+    "foo": "bar",
+    "profile": {
+        "about": "Fill long camera material realize morning. Half tax tonight onto. Protect growth health window maybe sea in old. Represent early family.",
+        "bio": "Several job meeting sport must role yard.\nAlong continue example year capital consumer from. Dark put marriage inside best reason."
+    },
+    "currency": [
+        "CUC",
+        "Cuban convertible peso"
+    ]
+}
