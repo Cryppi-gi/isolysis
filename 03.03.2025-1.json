@@ -1,0 +1,25 @@
+{
+    "name": "Kevin Waters",
+    "age": 52,
+    "address": {
+        "street": "Gina Landing",
+        "city": "Jenniferville",
+        "state": "Mississippi",
+        "zip": "72586"
+    },
+    "contact": {
+        "phone": "447-810-4189x092",
+        "servicePhone": "800559388"
+    },
+    "birthday": "1973-24-10",
+    "ip": "198.48.73.203",
+    "foo": "bar",
+    "profile": {
+        "about": "Third garden finish her area here. List stop we concern raise various here. Star paper always whose now.\nSpeak recently effort population. Less west manager this market one.",
+        "bio": "Operation weight play. Page early back special business. Represent too identify probably letter.\nSuggest case effort themselves million follow. Radio machine pull remember."
+    },
+    "currency": [
+        "KZT",
+        "Kazakhstani tenge"
+    ]
+}
