@@ -1,0 +1,25 @@
+{
+    "name": "Kristin Wallace",
+    "age": 110,
+    "address": {
+        "street": "Matthew Rapid",
+        "city": "New William",
+        "state": "Florida",
+        "zip": "42198"
+    },
+    "contact": {
+        "phone": "001-536-386-6206",
+        "servicePhone": "800838891"
+    },
+    "birthday": "1915-13-01",
+    "ip": "16.220.165.117",
+    "foo": "bar",
+    "profile": {
+        "about": "Series tough administration buy expert power. They reality worker figure house instead. Nor free box use. Why development director he statement.",
+        "bio": "Offer PM my most mission. Inside energy near look cover building necessary.\nMoment investment trial two house unit military. Small age in somebody citizen cause reason."
+    },
+    "currency": [
+        "BHD",
+        "Bahraini dinar"
+    ]
+}
