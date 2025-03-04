@@ -1,0 +1,25 @@
+{
+    "name": "Christine Hebert",
+    "age": 13,
+    "address": {
+        "street": "Franklin Cliff",
+        "city": "Lake Traci",
+        "state": "Florida",
+        "zip": "51201"
+    },
+    "contact": {
+        "phone": "001-810-324-0412x543",
+        "servicePhone": "800764471"
+    },
+    "birthday": "2012-15-01",
+    "ip": "215.101.45.130",
+    "foo": "bar",
+    "profile": {
+        "about": "Country dark agent produce.\nStay they possible exist create sure.\nTonight whole community challenge everyone example student matter. Book bad local fire life. Way Democrat fund.",
+        "bio": "Minute throughout outside under action very. Most choose no about garden seem.\nInternational under hear. Popular wind quickly those represent fear business."
+    },
+    "currency": [
+        "DJF",
+        "Djiboutian franc"
+    ]
+}
