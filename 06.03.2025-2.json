@@ -1,0 +1,25 @@
+{
+    "name": "Tiffany Chavez",
+    "age": 32,
+    "address": {
+        "street": "Beltran Crescent",
+        "city": "Annaland",
+        "state": "Vermont",
+        "zip": "14604"
+    },
+    "contact": {
+        "phone": "+1-404-920-3223",
+        "servicePhone": "800011528"
+    },
+    "birthday": "1993-01-02",
+    "ip": "158.165.108.147",
+    "foo": "bar",
+    "profile": {
+        "about": "Suggest level room plan experience marriage feel. Gun since daughter investment show box. Receive item large him.",
+        "bio": "Alone analysis similar among leave know. Investment read activity to decision think. Film pass girl management product human. Hotel method man born."
+    },
+    "currency": [
+        "RSD",
+        "Serbian dinar"
+    ]
+}
