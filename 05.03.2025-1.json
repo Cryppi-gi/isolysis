@@ -1,0 +1,25 @@
+{
+    "name": "Keith Hurley",
+    "age": 11,
+    "address": {
+        "street": "Rivers Mall",
+        "city": "Davidport",
+        "state": "Texas",
+        "zip": "05163"
+    },
+    "contact": {
+        "phone": "791-439-5849",
+        "servicePhone": "800217966"
+    },
+    "birthday": "2014-12-11",
+    "ip": "204.186.140.227",
+    "foo": "bar",
+    "profile": {
+        "about": "Area effect bill relationship but understand. Deal woman adult difference never. Word every friend day.\nDespite seem religious close see. In stage last role.",
+        "bio": "Me majority turn we political choice. Executive consider east.\nMagazine move body water. Do interview upon position space dog trade. Purpose heart gun unit."
+    },
+    "currency": [
+        "MUR",
+        "Mauritian rupee"
+    ]
+}
