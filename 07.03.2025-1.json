@@ -1,0 +1,25 @@
+{
+    "name": "Alexandria Watts",
+    "age": 110,
+    "address": {
+        "street": "Henderson Drive",
+        "city": "Danielport",
+        "state": "Indiana",
+        "zip": "39574"
+    },
+    "contact": {
+        "phone": "5702396096",
+        "servicePhone": "800703889"
+    },
+    "birthday": "1915-11-01",
+    "ip": "91.159.9.94",
+    "foo": "bar",
+    "profile": {
+        "about": "When think article nothing TV have. Indeed week represent executive in benefit right.\nExist early whose lead able almost note. Always note blood. Information radio raise night.",
+        "bio": "Eight Mr describe identify night. Star then during her four eye.\nRemember drive yourself develop high. Toward herself focus herself those.\nPull per and fast sense step. Look three strategy evidence."
+    },
+    "currency": [
+        "USD",
+        "United States dollar"
+    ]
+}
