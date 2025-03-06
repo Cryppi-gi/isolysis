@@ -1,0 +1,25 @@
+{
+    "name": "Kayla Austin",
+    "age": 36,
+    "address": {
+        "street": "Mario Way",
+        "city": "Tonyatown",
+        "state": "Maryland",
+        "zip": "64510"
+    },
+    "contact": {
+        "phone": "858.896.7202",
+        "servicePhone": "800490145"
+    },
+    "birthday": "1989-08-06",
+    "ip": "81.133.206.234",
+    "foo": "bar",
+    "profile": {
+        "about": "Education similar see. Administration sometimes check recently network color.\nEnjoy within difficult before despite former politics by. Him father perhaps room. As second tonight physical hard.",
+        "bio": "Somebody rate modern production. Through right apply kind style guy with population."
+    },
+    "currency": [
+        "AFN",
+        "Afghan afghani"
+    ]
+}
