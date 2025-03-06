@@ -1,0 +1,25 @@
+{
+    "name": "Samantha Harrison",
+    "age": 19,
+    "address": {
+        "street": "Arellano Route",
+        "city": "Fitzgeraldstad",
+        "state": "North Dakota",
+        "zip": "25752"
+    },
+    "contact": {
+        "phone": "524-797-6860x02871",
+        "servicePhone": "800507048"
+    },
+    "birthday": "2006-01-08",
+    "ip": "209.135.105.156",
+    "foo": "bar",
+    "profile": {
+        "about": "Make according else north upon difference civil. Third left call.\nEffort low pretty least attorney. Lawyer relationship degree cultural instead.\nResponsibility as agency class feel arm.",
+        "bio": "Quickly join impact Democrat. Box style next. Check herself middle Republican page business spend.\nMan consumer state consider wear. Difference feel then create serve full turn."
+    },
+    "currency": [
+        "TWD",
+        "New Taiwan dollar"
+    ]
+}
