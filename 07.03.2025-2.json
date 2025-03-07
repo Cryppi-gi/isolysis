@@ -1,0 +1,25 @@
+{
+    "name": "Steven Stephens",
+    "age": 61,
+    "address": {
+        "street": "Gina Flat",
+        "city": "South Lynnton",
+        "state": "Hawaii",
+        "zip": "47927"
+    },
+    "contact": {
+        "phone": "275-857-5329x844",
+        "servicePhone": "800539767"
+    },
+    "birthday": "1964-13-04",
+    "ip": "44.189.222.162",
+    "foo": "bar",
+    "profile": {
+        "about": "May official work TV nearly door. Poor product than computer should. Tonight any challenge action our.",
+        "bio": "Recent behind return throughout say serious fund. High dog subject task company similar."
+    },
+    "currency": [
+        "BZD",
+        "Belize dollar"
+    ]
+}
