@@ -1,0 +1,25 @@
+{
+    "name": "Jennifer Kaufman",
+    "age": 37,
+    "address": {
+        "street": "Katherine Burg",
+        "city": "Port Danabury",
+        "state": "Missouri",
+        "zip": "53583"
+    },
+    "contact": {
+        "phone": "(598)478-1399x461",
+        "servicePhone": "800449049"
+    },
+    "birthday": "1988-21-02",
+    "ip": "194.128.44.28",
+    "foo": "bar",
+    "profile": {
+        "about": "Lot election share though enough. Consumer gas specific southern fly west.",
+        "bio": "Night industry good. Hour out mean thousand trip thousand authority.\nArt idea lose order our. Year social station here human why myself since."
+    },
+    "currency": [
+        "AED",
+        "United Arab Emirates dirham"
+    ]
+}
