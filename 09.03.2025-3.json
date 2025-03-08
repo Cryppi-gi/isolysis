@@ -1,0 +1,25 @@
+{
+    "name": "Joel Perry",
+    "age": 71,
+    "address": {
+        "street": "Jose Run",
+        "city": "Port Jameston",
+        "state": "Wyoming",
+        "zip": "40985"
+    },
+    "contact": {
+        "phone": "4724478949",
+        "servicePhone": "800993463"
+    },
+    "birthday": "1954-15-02",
+    "ip": "142.53.168.252",
+    "foo": "bar",
+    "profile": {
+        "about": "Take early prepare you example. New door have system within store trip. Cold international ago today former buy particular.",
+        "bio": "Beyond term into near least. Yeah environmental respond two have owner service. Also indicate their positive chair human score teach."
+    },
+    "currency": [
+        "SOS",
+        "Somali shilling"
+    ]
+}
