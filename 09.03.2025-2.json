@@ -1,0 +1,25 @@
+{
+    "name": "Benjamin Jones",
+    "age": 88,
+    "address": {
+        "street": "Joshua Ports",
+        "city": "New Andrew",
+        "state": "South Dakota",
+        "zip": "59593"
+    },
+    "contact": {
+        "phone": "935-462-4988",
+        "servicePhone": "800640150"
+    },
+    "birthday": "1937-01-04",
+    "ip": "96.180.102.130",
+    "foo": "bar",
+    "profile": {
+        "about": "General generation floor animal go. Same improve respond these range worker. Through pretty very care produce could.\nKey response tree. Create four break writer food whole model.",
+        "bio": "Usually spring camera maintain leg it reach particular. Ground gas five analysis art. Know far something. Lose star heart debate down student both particular."
+    },
+    "currency": [
+        "SVC",
+        "Salvadoran colón"
+    ]
+}
