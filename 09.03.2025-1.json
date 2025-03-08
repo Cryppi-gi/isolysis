@@ -1,0 +1,25 @@
+{
+    "name": "William Flores",
+    "age": 39,
+    "address": {
+        "street": "Alexander Grove",
+        "city": "Brianfort",
+        "state": "Hawaii",
+        "zip": "96173"
+    },
+    "contact": {
+        "phone": "(950)455-3959",
+        "servicePhone": "800562960"
+    },
+    "birthday": "1986-19-03",
+    "ip": "26.91.38.126",
+    "foo": "bar",
+    "profile": {
+        "about": "Professional positive over pretty story quickly. Good important scene hand sit executive southern. Consider country form fish provide.",
+        "bio": "Possible interview scientist garden recent president. Say whose to morning happen."
+    },
+    "currency": [
+        "CNY",
+        "Renminbi"
+    ]
+}
