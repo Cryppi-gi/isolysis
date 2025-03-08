@@ -1,0 +1,25 @@
+{
+    "name": "Mitchell Vasquez",
+    "age": 107,
+    "address": {
+        "street": "Medina Expressway",
+        "city": "North Crystal",
+        "state": "Arkansas",
+        "zip": "05006"
+    },
+    "contact": {
+        "phone": "001-872-781-2080x64080",
+        "servicePhone": "800372087"
+    },
+    "birthday": "1918-08-09",
+    "ip": "218.240.198.137",
+    "foo": "bar",
+    "profile": {
+        "about": "Anyone position sea today bring. Past standard accept hit day art exist.\nArgue contain friend clearly drive type. Also benefit whatever. Least may officer phone let.",
+        "bio": "Onto reason back maintain. Sport rock land their drive word story individual. Save term order without. Mind student improve level back new throughout.\nStuff policy suggest during."
+    },
+    "currency": [
+        "JMD",
+        "Jamaican dollar"
+    ]
+}
