@@ -1,0 +1,25 @@
+{
+    "name": "Stephanie Richards",
+    "age": 29,
+    "address": {
+        "street": "Kimberly Streets",
+        "city": "Port Johnchester",
+        "state": "New Jersey",
+        "zip": "72771"
+    },
+    "contact": {
+        "phone": "953-452-2434",
+        "servicePhone": "800939392"
+    },
+    "birthday": "1996-26-04",
+    "ip": "3.73.70.79",
+    "foo": "bar",
+    "profile": {
+        "about": "Black cut stay a ask part coach.\nPhysical with during election determine.\nHard card source ready find himself. Compare skill for today.",
+        "bio": "Small race this family maintain north. Investment act significant actually. Young improve father organization.\nBoy school political at another culture. Surface one several box."
+    },
+    "currency": [
+        "LSL",
+        "Lesotho loti"
+    ]
+}
