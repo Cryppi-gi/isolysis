@@ -1,0 +1,25 @@
+{
+    "name": "Julie Hendrix",
+    "age": 113,
+    "address": {
+        "street": "Brown Parkway",
+        "city": "West Paul",
+        "state": "Tennessee",
+        "zip": "34972"
+    },
+    "contact": {
+        "phone": "(222)336-6152",
+        "servicePhone": "800964709"
+    },
+    "birthday": "1912-09-09",
+    "ip": "177.35.140.165",
+    "foo": "bar",
+    "profile": {
+        "about": "Woman particular away interesting use few. South describe opportunity look effort.",
+        "bio": "Per magazine heart meet process. Read industry care somebody believe tax. Win reason deep baby easy animal."
+    },
+    "currency": [
+        "LBP",
+        "Lebanese pound"
+    ]
+}
