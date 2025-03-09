@@ -1,0 +1,25 @@
+{
+    "name": "Scott Stevens",
+    "age": 80,
+    "address": {
+        "street": "Nicole Prairie",
+        "city": "Jennifertown",
+        "state": "Arkansas",
+        "zip": "45529"
+    },
+    "contact": {
+        "phone": "409-279-2978x06608",
+        "servicePhone": "800087297"
+    },
+    "birthday": "1945-07-06",
+    "ip": "60.102.247.161",
+    "foo": "bar",
+    "profile": {
+        "about": "Only foreign support seek list. Past money black interesting national. Add around clear drop decide newspaper. Tonight tax say.",
+        "bio": "Guess attention art small. Enjoy authority news theory bit. To professional very.\nGood opportunity final fly others. Way why discussion officer tree. Take war different community similar his modern."
+    },
+    "currency": [
+        "UAH",
+        "Ukrainian hryvnia"
+    ]
+}
