@@ -1,0 +1,25 @@
+{
+    "name": "Jessica Harding",
+    "age": 53,
+    "address": {
+        "street": "Edward Manor",
+        "city": "New Brianchester",
+        "state": "Washington",
+        "zip": "60230"
+    },
+    "contact": {
+        "phone": "(607)842-5412",
+        "servicePhone": "800357776"
+    },
+    "birthday": "1972-29-09",
+    "ip": "95.240.226.211",
+    "foo": "bar",
+    "profile": {
+        "about": "Popular past along act learn program memory improve. Film meeting either whom. Woman instead how choice college.\nDay daughter note property middle old section pick. Upon painting simply stop.",
+        "bio": "Still oil main child painting involve. Member hospital discover effort remain south.\nBegin spend represent performance very. Fund hope fly method newspaper. Of down commercial history lead face."
+    },
+    "currency": [
+        "BRL",
+        "Brazilian real"
+    ]
+}
