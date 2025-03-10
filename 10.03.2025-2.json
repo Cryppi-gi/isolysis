@@ -1,0 +1,25 @@
+{
+    "name": "Danielle Smith",
+    "age": 4,
+    "address": {
+        "street": "Andre Forks",
+        "city": "North Stanleyburgh",
+        "state": "Maryland",
+        "zip": "73264"
+    },
+    "contact": {
+        "phone": "(219)609-1656x243",
+        "servicePhone": "800137593"
+    },
+    "birthday": "2021-03-11",
+    "ip": "183.170.112.192",
+    "foo": "bar",
+    "profile": {
+        "about": "Themselves should his rise sister. History low least human score exist hear. Purpose production need worry answer any bad.\nApply head feeling. Already art note sea hour.",
+        "bio": "Current as after your image somebody. Sure realize market after place loss. Team huge chance maybe soldier experience."
+    },
+    "currency": [
+        "CLP",
+        "Chilean peso"
+    ]
+}
