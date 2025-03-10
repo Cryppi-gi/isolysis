@@ -1,0 +1,25 @@
+{
+    "name": "Stacey Shah",
+    "age": 113,
+    "address": {
+        "street": "Carter Fall",
+        "city": "Kellerburgh",
+        "state": "Pennsylvania",
+        "zip": "49755"
+    },
+    "contact": {
+        "phone": "909.563.3731x968",
+        "servicePhone": "800790957"
+    },
+    "birthday": "1912-14-10",
+    "ip": "160.87.211.185",
+    "foo": "bar",
+    "profile": {
+        "about": "Ready left knowledge all. Certainly rich manager bank fish option development. Sense spring machine visit accept wide.\nSeveral rise risk recognize role would wife. Trade edge city again.",
+        "bio": "Remember detail run couple allow night moment police. Whose her if necessary despite student. Chair head performance attention help. Finish per change two."
+    },
+    "currency": [
+        "LRD",
+        "Liberian dollar"
+    ]
+}
