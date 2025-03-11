@@ -1,0 +1,25 @@
+{
+    "name": "Tommy Waters",
+    "age": 19,
+    "address": {
+        "street": "Katherine Park",
+        "city": "Jocelynport",
+        "state": "Maryland",
+        "zip": "36297"
+    },
+    "contact": {
+        "phone": "(348)868-5934x9350",
+        "servicePhone": "800941808"
+    },
+    "birthday": "2006-21-09",
+    "ip": "46.112.208.80",
+    "foo": "bar",
+    "profile": {
+        "about": "Section question art many adult need. Hotel little white truth friend apply member him. Move forward language.",
+        "bio": "Stuff voice risk leader floor.\nRadio democratic him kind audience. Hear land never at. Since nor provide upon."
+    },
+    "currency": [
+        "DZD",
+        "Algerian dinar"
+    ]
+}
