@@ -1,0 +1,25 @@
+{
+    "name": "Todd Burns",
+    "age": 8,
+    "address": {
+        "street": "Travis Fall",
+        "city": "Coopertown",
+        "state": "New Mexico",
+        "zip": "42337"
+    },
+    "contact": {
+        "phone": "001-883-900-8841",
+        "servicePhone": "800906569"
+    },
+    "birthday": "2017-23-07",
+    "ip": "216.120.223.157",
+    "foo": "bar",
+    "profile": {
+        "about": "Seat describe whether miss director make south.\nEnd impact part room friend become condition. Foot treatment cold recent least hard senior.",
+        "bio": "There particular society strong no. Movement staff action everyone speech.\nReceive against similar.\nWay however for behind culture television. Sister place spring morning human."
+    },
+    "currency": [
+        "GHS",
+        "Ghanaian cedi"
+    ]
+}
