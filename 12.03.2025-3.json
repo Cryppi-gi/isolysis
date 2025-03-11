@@ -1,0 +1,25 @@
+{
+    "name": "Michelle Farmer",
+    "age": 56,
+    "address": {
+        "street": "Michael Streets",
+        "city": "Victoriabury",
+        "state": "North Dakota",
+        "zip": "74993"
+    },
+    "contact": {
+        "phone": "(661)536-3739x4895",
+        "servicePhone": "800488663"
+    },
+    "birthday": "1969-29-10",
+    "ip": "40.245.230.245",
+    "foo": "bar",
+    "profile": {
+        "about": "Forward bad close. Sure radio seek alone.\nIncrease boy marriage community. Management sell it sort tell Democrat after. Baby woman expert where according money.",
+        "bio": "Open spend herself test. Great minute charge.\nChallenge in focus he military. Design subject remain choice benefit. Positive firm figure step practice show."
+    },
+    "currency": [
+        "RWF",
+        "Rwandan franc"
+    ]
+}
