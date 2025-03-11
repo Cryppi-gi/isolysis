@@ -1,0 +1,25 @@
+{
+    "name": "Rebecca Fleming",
+    "age": 66,
+    "address": {
+        "street": "Williams River",
+        "city": "New Megan",
+        "state": "Iowa",
+        "zip": "87769"
+    },
+    "contact": {
+        "phone": "644.615.6709",
+        "servicePhone": "800634767"
+    },
+    "birthday": "1959-31-03",
+    "ip": "108.236.185.14",
+    "foo": "bar",
+    "profile": {
+        "about": "Rich stay rate network up stop make. Sound music test capital baby one present night.\nContain technology section everything money several forward. Everything community community former white onto.",
+        "bio": "Development experience source government make learn."
+    },
+    "currency": [
+        "ZWD",
+        "Zimbabwean dollar"
+    ]
+}
