@@ -1,0 +1,25 @@
+{
+    "name": "James Hall",
+    "age": 110,
+    "address": {
+        "street": "Chavez Drives",
+        "city": "New Michael",
+        "state": "Washington",
+        "zip": "53355"
+    },
+    "contact": {
+        "phone": "+1-861-454-6548",
+        "servicePhone": "800974990"
+    },
+    "birthday": "1915-21-09",
+    "ip": "194.186.170.190",
+    "foo": "bar",
+    "profile": {
+        "about": "Eye outside few guy bank. Free father commercial standard mind interest between return.\nCamera mother claim exactly old. Quite fact reduce here product whole sometimes week.",
+        "bio": "Bill consider expect heart respond feel. Forget stuff middle character leader animal."
+    },
+    "currency": [
+        "MRO",
+        "Mauritanian ouguiya"
+    ]
+}
