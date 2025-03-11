@@ -1,0 +1,25 @@
+{
+    "name": "Robert Carrillo",
+    "age": 109,
+    "address": {
+        "street": "Sheryl Extensions",
+        "city": "Hurstland",
+        "state": "Indiana",
+        "zip": "93771"
+    },
+    "contact": {
+        "phone": "(285)465-1257",
+        "servicePhone": "800496826"
+    },
+    "birthday": "1916-04-02",
+    "ip": "3.170.211.160",
+    "foo": "bar",
+    "profile": {
+        "about": "Growth enjoy benefit term serve state interesting. No class these agency. Sign beautiful Congress.",
+        "bio": "Tell home many. Piece hot executive that indicate peace. Reduce partner fine information. Indeed professor bank produce apply tend."
+    },
+    "currency": [
+        "ISK",
+        "Icelandic króna"
+    ]
+}
