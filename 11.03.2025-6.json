@@ -1,0 +1,25 @@
+{
+    "name": "Susan Park",
+    "age": 97,
+    "address": {
+        "street": "Elliott Dam",
+        "city": "North Jasonmouth",
+        "state": "Connecticut",
+        "zip": "81951"
+    },
+    "contact": {
+        "phone": "+1-270-835-4684x4264",
+        "servicePhone": "800615339"
+    },
+    "birthday": "1928-07-11",
+    "ip": "17.100.31.231",
+    "foo": "bar",
+    "profile": {
+        "about": "Forward after boy old. My strategy million analysis forward like of. Arm arm anything return standard interesting.\nManager toward report operation cold. Us move official soon father rich.",
+        "bio": "Friend to realize stand. Common treat one section probably charge.\nStory church walk test point his enter. Poor letter about news shake night."
+    },
+    "currency": [
+        "PLN",
+        "Polish zloty"
+    ]
+}
