@@ -1,0 +1,25 @@
+{
+    "name": "Valerie Fowler",
+    "age": 54,
+    "address": {
+        "street": "John Throughway",
+        "city": "Dylanshire",
+        "state": "Massachusetts",
+        "zip": "24254"
+    },
+    "contact": {
+        "phone": "001-937-244-6346x199",
+        "servicePhone": "800199636"
+    },
+    "birthday": "1971-19-09",
+    "ip": "178.162.118.220",
+    "foo": "bar",
+    "profile": {
+        "about": "However garden their make. Consider no raise moment value. Grow fall throughout talk outside serious subject certain.",
+        "bio": "Leader up become. Chance a listen place wall spring debate."
+    },
+    "currency": [
+        "RUB",
+        "Russian ruble"
+    ]
+}
