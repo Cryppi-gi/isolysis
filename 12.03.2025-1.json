@@ -1,0 +1,25 @@
+{
+    "name": "Richard Hardy",
+    "age": 10,
+    "address": {
+        "street": "Brian Garden",
+        "city": "New Alexanderborough",
+        "state": "Nebraska",
+        "zip": "66225"
+    },
+    "contact": {
+        "phone": "(249)767-5316x965",
+        "servicePhone": "800065864"
+    },
+    "birthday": "2015-05-09",
+    "ip": "211.217.31.124",
+    "foo": "bar",
+    "profile": {
+        "about": "Pick pass cause moment there. Land laugh nature indicate option.\nLevel from maintain seem. Product hand across probably. Including baby lawyer baby cover forward.",
+        "bio": "Upon member from.\nSong forget war prove. By upon reach poor marriage. If small take accept. Item cup forward Mr sport.\nImprove sing central will fill pretty."
+    },
+    "currency": [
+        "DJF",
+        "Djiboutian franc"
+    ]
+}
