@@ -1,0 +1,25 @@
+{
+    "name": "Sarah Wilson",
+    "age": 82,
+    "address": {
+        "street": "Jodi Ville",
+        "city": "Davidmouth",
+        "state": "South Carolina",
+        "zip": "15398"
+    },
+    "contact": {
+        "phone": "+1-926-814-3232x711",
+        "servicePhone": "800358757"
+    },
+    "birthday": "1943-25-07",
+    "ip": "206.78.152.85",
+    "foo": "bar",
+    "profile": {
+        "about": "Sound national example magazine business middle three everyone. Hair fill daughter cell drive where hot.",
+        "bio": "Safe wall really each themselves. Across kind cold enough now risk position store.\nMagazine reason foreign structure. Region why wrong across. Cost administration into statement cultural bag."
+    },
+    "currency": [
+        "MXN",
+        "Mexican peso"
+    ]
+}
