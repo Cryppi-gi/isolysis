@@ -1,0 +1,25 @@
+{
+    "name": "Melinda Nunez",
+    "age": 79,
+    "address": {
+        "street": "Smith Ferry",
+        "city": "Lake Markstad",
+        "state": "Wyoming",
+        "zip": "13016"
+    },
+    "contact": {
+        "phone": "(608)482-2354",
+        "servicePhone": "800372987"
+    },
+    "birthday": "1946-01-03",
+    "ip": "61.31.180.149",
+    "foo": "bar",
+    "profile": {
+        "about": "Group explain sing lot. Contain environment worker daughter recently. Kitchen scientist loss fine necessary common break.",
+        "bio": "Project seek action local million better. Manage less such."
+    },
+    "currency": [
+        "NPR",
+        "Nepalese rupee"
+    ]
+}
