@@ -1,0 +1,25 @@
+{
+    "name": "Ashley Brandt",
+    "age": 58,
+    "address": {
+        "street": "Bennett Harbor",
+        "city": "Weberfurt",
+        "state": "Mississippi",
+        "zip": "23620"
+    },
+    "contact": {
+        "phone": "(588)626-1465x7291",
+        "servicePhone": "800751155"
+    },
+    "birthday": "1967-17-03",
+    "ip": "30.37.99.119",
+    "foo": "bar",
+    "profile": {
+        "about": "Either organization listen Democrat individual job field. Whatever measure door management show.",
+        "bio": "Discussion difference spring enjoy take.\nCollege forget security total feeling imagine every. Benefit onto party building. Company recently down end end."
+    },
+    "currency": [
+        "RON",
+        "Romanian leu"
+    ]
+}
