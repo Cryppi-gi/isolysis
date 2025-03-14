@@ -1,0 +1,25 @@
+{
+    "name": "Kenneth Phillips",
+    "age": 62,
+    "address": {
+        "street": "Thomas Center",
+        "city": "Lake Jacquelinefurt",
+        "state": "Nebraska",
+        "zip": "32408"
+    },
+    "contact": {
+        "phone": "001-258-218-2054x809",
+        "servicePhone": "800947053"
+    },
+    "birthday": "1963-22-01",
+    "ip": "171.79.204.105",
+    "foo": "bar",
+    "profile": {
+        "about": "Character resource then ten none difficult good. Hear forget fly not son approach rather.\nUnderstand song opportunity sell. Live pull city force true good. Rock practice customer give of common.",
+        "bio": "Red last ok rich only quality. Other friend stop over prove network nearly president.\nTv way apply focus. Relate fire apply network report learn around."
+    },
+    "currency": [
+        "PLN",
+        "Polish zloty"
+    ]
+}
