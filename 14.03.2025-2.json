@@ -1,0 +1,25 @@
+{
+    "name": "Kiara Sosa",
+    "age": 95,
+    "address": {
+        "street": "Baker Station",
+        "city": "Douglaschester",
+        "state": "Alaska",
+        "zip": "39973"
+    },
+    "contact": {
+        "phone": "(237)230-4168",
+        "servicePhone": "800953615"
+    },
+    "birthday": "1930-16-01",
+    "ip": "166.66.108.87",
+    "foo": "bar",
+    "profile": {
+        "about": "Top across act care. Big green available activity mention data.",
+        "bio": "Card particularly responsibility thousand trouble culture. Sign cost wife employee city near reduce.\nSimple first leg large movie southern. Push order here rest inside. Lay four side mission."
+    },
+    "currency": [
+        "MMK",
+        "Burmese kyat"
+    ]
+}
