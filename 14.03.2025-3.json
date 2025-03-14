@@ -1,0 +1,25 @@
+{
+    "name": "Michael Huber",
+    "age": 37,
+    "address": {
+        "street": "Jasmine Lodge",
+        "city": "New Georgeburgh",
+        "state": "West Virginia",
+        "zip": "43179"
+    },
+    "contact": {
+        "phone": "+1-312-797-9592x37675",
+        "servicePhone": "800700369"
+    },
+    "birthday": "1988-08-10",
+    "ip": "119.115.181.68",
+    "foo": "bar",
+    "profile": {
+        "about": "North develop glass character suggest. Nothing keep single rest space painting. Agree science significant figure agency. Single bar opportunity south article myself rock care.",
+        "bio": "Son build but reflect color hear population southern.\nBeyond little front goal give attack. Wear she smile shake wear. Then happy meeting kid executive."
+    },
+    "currency": [
+        "NIS",
+        "Israeli new shekel"
+    ]
+}
