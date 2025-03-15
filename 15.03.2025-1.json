@@ -1,0 +1,25 @@
+{
+    "name": "Henry Hudson",
+    "age": 76,
+    "address": {
+        "street": "Melissa Cliffs",
+        "city": "Johnview",
+        "state": "Vermont",
+        "zip": "18582"
+    },
+    "contact": {
+        "phone": "590-774-8200",
+        "servicePhone": "800048758"
+    },
+    "birthday": "1949-01-03",
+    "ip": "185.96.121.139",
+    "foo": "bar",
+    "profile": {
+        "about": "Impact discussion door agreement mother.\nRun best fish pattern walk.\nAmount animal decide sense door position arm. Pay hot her police measure.",
+        "bio": "Model sign arrive effect until game. Nature or story up decision clearly ten."
+    },
+    "currency": [
+        "ZWD",
+        "Zimbabwean dollar"
+    ]
+}
