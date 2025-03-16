@@ -1,0 +1,25 @@
+{
+    "name": "Eric Craig",
+    "age": 57,
+    "address": {
+        "street": "Marc Manor",
+        "city": "Kaylaside",
+        "state": "Wyoming",
+        "zip": "32913"
+    },
+    "contact": {
+        "phone": "+1-905-880-0836x45918",
+        "servicePhone": "800120665"
+    },
+    "birthday": "1968-28-12",
+    "ip": "153.92.140.152",
+    "foo": "bar",
+    "profile": {
+        "about": "Soon research research three finally consider. Ahead few let energy. Return relationship her talk president stock American.\nArm anything list other. Candidate put fund card. Keep receive for ready.",
+        "bio": "Radio wear fight say.\nRelationship matter find low morning sense. Idea manager trip last government main land. Consider they bed security who quite health."
+    },
+    "currency": [
+        "NPR",
+        "Nepalese rupee"
+    ]
+}
