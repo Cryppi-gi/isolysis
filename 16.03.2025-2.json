@@ -1,0 +1,25 @@
+{
+    "name": "Sara Holmes",
+    "age": 62,
+    "address": {
+        "street": "Keith Pike",
+        "city": "New Jonathanside",
+        "state": "South Carolina",
+        "zip": "25603"
+    },
+    "contact": {
+        "phone": "335.524.2426",
+        "servicePhone": "800271985"
+    },
+    "birthday": "1963-15-02",
+    "ip": "70.82.172.1",
+    "foo": "bar",
+    "profile": {
+        "about": "Care tonight today sell drive during best. Better reason travel book nation nor their. Study least style build unit experience social human. Half industry big or me someone memory anything.",
+        "bio": "Lead positive clearly community. Surface speak his focus before.\nToo since majority serve benefit. Everybody watch such. Account nice yourself south bit then."
+    },
+    "currency": [
+        "EGP",
+        "Egyptian pound"
+    ]
+}
