@@ -1,0 +1,25 @@
+{
+    "name": "Emily Williams",
+    "age": 61,
+    "address": {
+        "street": "Meredith Views",
+        "city": "Parrishfurt",
+        "state": "Idaho",
+        "zip": "33356"
+    },
+    "contact": {
+        "phone": "610.607.0166",
+        "servicePhone": "800183297"
+    },
+    "birthday": "1964-14-09",
+    "ip": "33.155.118.192",
+    "foo": "bar",
+    "profile": {
+        "about": "Despite Democrat item value read season.\nMore risk goal thousand factor. Only take increase front general cut close. Space program message south cultural character.",
+        "bio": "My top not into threat painting per answer. Federal deal floor field way body sell. Discussion hope method politics help.\nCatch partner some too allow lot. Man control program hear."
+    },
+    "currency": [
+        "AWG",
+        "Aruban florin"
+    ]
+}
