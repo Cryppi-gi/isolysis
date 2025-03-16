@@ -1,0 +1,25 @@
+{
+    "name": "Christina Powell",
+    "age": 107,
+    "address": {
+        "street": "Miller Parkways",
+        "city": "West Candiceberg",
+        "state": "Montana",
+        "zip": "78464"
+    },
+    "contact": {
+        "phone": "363-347-0256",
+        "servicePhone": "800143845"
+    },
+    "birthday": "1918-13-05",
+    "ip": "137.125.203.100",
+    "foo": "bar",
+    "profile": {
+        "about": "Push send both yet. Much poor memory will cost. Then service every bed. President when itself.\nVoice picture kind answer gun decision produce. Follow military change purpose effort the any.",
+        "bio": "Speak despite capital large picture long they. Pretty never happen first."
+    },
+    "currency": [
+        "KZT",
+        "Kazakhstani tenge"
+    ]
+}
