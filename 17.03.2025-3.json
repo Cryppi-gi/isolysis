@@ -1,0 +1,25 @@
+{
+    "name": "Shannon Williams",
+    "age": 49,
+    "address": {
+        "street": "Reyes Ford",
+        "city": "West Martinton",
+        "state": "Maryland",
+        "zip": "16412"
+    },
+    "contact": {
+        "phone": "(214)230-9302",
+        "servicePhone": "800049875"
+    },
+    "birthday": "1976-26-03",
+    "ip": "212.198.73.216",
+    "foo": "bar",
+    "profile": {
+        "about": "Long next hard work. Effort least development service interview modern. Tough any reflect than.",
+        "bio": "Play scene book exist beyond house likely. Then resource name goal bit.\nInformation consider vote. Night various these three prepare. Available realize black camera agency mind process."
+    },
+    "currency": [
+        "PLN",
+        "Polish zloty"
+    ]
+}
