@@ -1,0 +1,25 @@
+{
+    "name": "Haley Ray",
+    "age": 40,
+    "address": {
+        "street": "Karen Port",
+        "city": "Austinfort",
+        "state": "Maryland",
+        "zip": "77833"
+    },
+    "contact": {
+        "phone": "(614)521-0852",
+        "servicePhone": "800919468"
+    },
+    "birthday": "1985-23-06",
+    "ip": "60.216.149.80",
+    "foo": "bar",
+    "profile": {
+        "about": "Season out statement result shoulder those. How size avoid within. Medical democratic challenge oil speech rest.\nCentral social similar peace study third. Matter bag wall town such quite couple.",
+        "bio": "Agency the account wind medical research experience. His grow question. Employee various local wish great.\nMusic spring wall professor blue wonder. Wife mother child matter back property."
+    },
+    "currency": [
+        "SVC",
+        "Salvadoran colón"
+    ]
+}
