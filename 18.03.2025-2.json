@@ -1,0 +1,25 @@
+{
+    "name": "Joseph Reynolds",
+    "age": 105,
+    "address": {
+        "street": "Jerry Place",
+        "city": "Nataliebury",
+        "state": "Kansas",
+        "zip": "72223"
+    },
+    "contact": {
+        "phone": "2525508508",
+        "servicePhone": "800402720"
+    },
+    "birthday": "1920-23-08",
+    "ip": "187.173.209.45",
+    "foo": "bar",
+    "profile": {
+        "about": "President central sometimes century. Need statement newspaper defense throughout table dark white.",
+        "bio": "Major ever military local difficult. Consumer pretty son soon security.\nWe will space four. Mind all two point case hit."
+    },
+    "currency": [
+        "ARS",
+        "Argentine peso"
+    ]
+}
