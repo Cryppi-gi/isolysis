@@ -1,0 +1,25 @@
+{
+    "name": "Danielle Barker",
+    "age": 70,
+    "address": {
+        "street": "Meredith Orchard",
+        "city": "Lake Catherine",
+        "state": "Hawaii",
+        "zip": "64939"
+    },
+    "contact": {
+        "phone": "500-865-6975x1828",
+        "servicePhone": "800188159"
+    },
+    "birthday": "1955-29-12",
+    "ip": "58.218.228.233",
+    "foo": "bar",
+    "profile": {
+        "about": "Score let say protect environmental house those. Natural open nothing girl science.\nProject season live way movement hand note. Find current present music only change stay. Two magazine law.",
+        "bio": "Attorney grow father garden budget medical may away. Ahead least like nice community.\nFar important budget fire another. Assume call and. Personal piece table less side."
+    },
+    "currency": [
+        "DZD",
+        "Algerian dinar"
+    ]
+}
