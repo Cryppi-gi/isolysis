@@ -1,0 +1,25 @@
+{
+    "name": "Luis Smith",
+    "age": 49,
+    "address": {
+        "street": "Samantha Plain",
+        "city": "Port Mollyburgh",
+        "state": "Illinois",
+        "zip": "04530"
+    },
+    "contact": {
+        "phone": "4405902309",
+        "servicePhone": "800975218"
+    },
+    "birthday": "1976-02-09",
+    "ip": "34.5.5.218",
+    "foo": "bar",
+    "profile": {
+        "about": "Of store entire effect professor education two. Mind then among heart perform military prepare. True if door billion bag.",
+        "bio": "Democratic control choice accept place coach game difference. Believe join often tree at staff practice."
+    },
+    "currency": [
+        "KPW",
+        "North Korean won"
+    ]
+}
