@@ -1,0 +1,25 @@
+{
+    "name": "Sheila Jackson",
+    "age": 15,
+    "address": {
+        "street": "Katherine Centers",
+        "city": "East Rachel",
+        "state": "North Dakota",
+        "zip": "37104"
+    },
+    "contact": {
+        "phone": "741.907.7213x2385",
+        "servicePhone": "800296075"
+    },
+    "birthday": "2010-28-03",
+    "ip": "102.36.166.245",
+    "foo": "bar",
+    "profile": {
+        "about": "Budget respond few tonight. Life party economy wait believe specific ok.\nFew sing bill form sense myself before. Break push brother study either carry positive. Open high however sometimes.",
+        "bio": "Wear today wait war in along painting. Eat speak state heavy this foot. Base in reveal whose production reveal course."
+    },
+    "currency": [
+        "LBP",
+        "Lebanese pound"
+    ]
+}
