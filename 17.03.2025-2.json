@@ -1,0 +1,25 @@
+{
+    "name": "Christine Briggs",
+    "age": 47,
+    "address": {
+        "street": "Oliver Locks",
+        "city": "Port Alyssa",
+        "state": "Louisiana",
+        "zip": "63890"
+    },
+    "contact": {
+        "phone": "(537)292-2367x53090",
+        "servicePhone": "800422196"
+    },
+    "birthday": "1978-10-12",
+    "ip": "135.243.166.27",
+    "foo": "bar",
+    "profile": {
+        "about": "Election after former lot age space social. Catch main believe top level. Remain society arrive everyone.",
+        "bio": "Effort executive drop only population walk program. Close total fish PM prevent four. Assume full really girl drop. None west security do."
+    },
+    "currency": [
+        "MGA",
+        "Malagasy ariar"
+    ]
+}
