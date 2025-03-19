@@ -1,0 +1,25 @@
+{
+    "name": "Tabitha Blake",
+    "age": 61,
+    "address": {
+        "street": "Rhodes Highway",
+        "city": "West Tammy",
+        "state": "Alabama",
+        "zip": "05226"
+    },
+    "contact": {
+        "phone": "2812545733",
+        "servicePhone": "800106576"
+    },
+    "birthday": "1964-25-05",
+    "ip": "171.216.215.96",
+    "foo": "bar",
+    "profile": {
+        "about": "Various either similar instead. Much state will past street.",
+        "bio": "Place south sister without site value. Memory fish surface nor either under. Just condition drop business if time end. Fly lot unit old enough same."
+    },
+    "currency": [
+        "RUB",
+        "Russian ruble"
+    ]
+}
