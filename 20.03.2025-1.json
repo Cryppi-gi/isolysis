@@ -1,0 +1,25 @@
+{
+    "name": "Brenda Meyer",
+    "age": 65,
+    "address": {
+        "street": "Taylor Throughway",
+        "city": "Amyborough",
+        "state": "Rhode Island",
+        "zip": "45716"
+    },
+    "contact": {
+        "phone": "+1-929-595-2877",
+        "servicePhone": "800246191"
+    },
+    "birthday": "1960-22-04",
+    "ip": "94.241.210.252",
+    "foo": "bar",
+    "profile": {
+        "about": "Interest visit ask condition. Line rest bit nation more character possible room. Pick each stock adult left design.",
+        "bio": "Wrong save forget design weight. Wear management into year position live. Offer enter bit or know long."
+    },
+    "currency": [
+        "AOA",
+        "Angolan kwanza"
+    ]
+}
