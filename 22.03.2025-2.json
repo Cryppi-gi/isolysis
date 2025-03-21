@@ -1,0 +1,25 @@
+{
+    "name": "Jill Floyd",
+    "age": 49,
+    "address": {
+        "street": "Kaiser Crescent",
+        "city": "Danielmouth",
+        "state": "Michigan",
+        "zip": "33377"
+    },
+    "contact": {
+        "phone": "(742)350-8337",
+        "servicePhone": "800879592"
+    },
+    "birthday": "1976-30-11",
+    "ip": "196.72.78.105",
+    "foo": "bar",
+    "profile": {
+        "about": "Eight serious sign order save computer. Issue student test food plant nearly. Deep choose catch large join professional.",
+        "bio": "Front customer kid child do. Well table body financial. Adult course why.\nCivil activity right left country stock his. Pick employee point large by."
+    },
+    "currency": [
+        "AUD",
+        "Australian dollar"
+    ]
+}
