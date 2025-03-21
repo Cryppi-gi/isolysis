@@ -1,0 +1,25 @@
+{
+    "name": "Lynn Wood",
+    "age": 82,
+    "address": {
+        "street": "Mccarthy Courts",
+        "city": "Lake Jeffreymouth",
+        "state": "Maryland",
+        "zip": "37123"
+    },
+    "contact": {
+        "phone": "(660)454-4404",
+        "servicePhone": "800825082"
+    },
+    "birthday": "1943-27-03",
+    "ip": "54.75.34.2",
+    "foo": "bar",
+    "profile": {
+        "about": "Republican civil bar forward. Argue tough politics matter against note happen night.\nHealth ready successful question family save. High box different increase.",
+        "bio": "Age news training man continue. Become show particularly college treatment.\nLarge some glass. What as worker visit individual. Memory his painting purpose small later down."
+    },
+    "currency": [
+        "OMR",
+        "Omani rial"
+    ]
+}
