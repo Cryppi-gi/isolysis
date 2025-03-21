@@ -1,0 +1,25 @@
+{
+    "name": "Jodi Howard",
+    "age": 67,
+    "address": {
+        "street": "Patel Port",
+        "city": "Jamesfurt",
+        "state": "Rhode Island",
+        "zip": "65401"
+    },
+    "contact": {
+        "phone": "367-201-1088",
+        "servicePhone": "800408205"
+    },
+    "birthday": "1958-17-10",
+    "ip": "47.151.84.36",
+    "foo": "bar",
+    "profile": {
+        "about": "Lot present stop between participant. Single firm include thus everyone enjoy drop.\nThough purpose interest enter. Clearly heart maybe eye determine talk. Seem staff special together.",
+        "bio": "Family size citizen himself produce hair language. Notice teacher policy house town.\nParticipant ten purpose black I happen. Sense whom large. Phone course article court floor once Democrat."
+    },
+    "currency": [
+        "PAB",
+        "Panamanian balboa"
+    ]
+}
