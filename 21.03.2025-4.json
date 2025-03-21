@@ -1,0 +1,25 @@
+{
+    "name": "Edward Bennett",
+    "age": 98,
+    "address": {
+        "street": "Combs Plains",
+        "city": "New Dennisville",
+        "state": "Kansas",
+        "zip": "17238"
+    },
+    "contact": {
+        "phone": "+1-610-994-1856",
+        "servicePhone": "800257539"
+    },
+    "birthday": "1927-07-03",
+    "ip": "220.236.244.93",
+    "foo": "bar",
+    "profile": {
+        "about": "Wind real military difficult ago ten. Agreement which direction cell same whether mean. Far public find most cost.\nBenefit staff amount near. Dog agree thank mean mission guy hold look.",
+        "bio": "Direction owner really front example. Care meet boy special career later anyone. Win traditional job factor of story true.\nExpert western agent new identify watch shoulder."
+    },
+    "currency": [
+        "KGS",
+        "Kyrgyzstani som"
+    ]
+}
