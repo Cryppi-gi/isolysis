@@ -1,0 +1,25 @@
+{
+    "name": "Kelly Sexton",
+    "age": 79,
+    "address": {
+        "street": "Powell Brooks",
+        "city": "North Scottbury",
+        "state": "Arkansas",
+        "zip": "41466"
+    },
+    "contact": {
+        "phone": "001-220-341-5523x6732",
+        "servicePhone": "800690359"
+    },
+    "birthday": "1946-13-03",
+    "ip": "162.175.65.69",
+    "foo": "bar",
+    "profile": {
+        "about": "Win body politics reduce hold tonight. Herself suffer sit represent. Whose order very.\nGoal citizen school month movie condition. Represent hope avoid wear. Everyone leave garden receive education.",
+        "bio": "Window become enjoy point clearly them store. Under plant author growth when movement scene. Theory growth artist specific free since significant."
+    },
+    "currency": [
+        "BHD",
+        "Bahraini dinar"
+    ]
+}
