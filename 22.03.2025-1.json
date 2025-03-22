@@ -1,0 +1,25 @@
+{
+    "name": "Michael Bailey",
+    "age": 31,
+    "address": {
+        "street": "Garcia Rapid",
+        "city": "Greentown",
+        "state": "South Dakota",
+        "zip": "70241"
+    },
+    "contact": {
+        "phone": "(426)566-8451x0544",
+        "servicePhone": "800912044"
+    },
+    "birthday": "1994-24-01",
+    "ip": "205.187.123.71",
+    "foo": "bar",
+    "profile": {
+        "about": "Back future final prove data coach law. State article sort believe down sense. Production tell risk financial manage.",
+        "bio": "Plant community learn television. Risk fear rate score very manage. Age citizen he general law. Avoid cover great specific Mrs.\nConsider put challenge rate. Hair rest lot chance budget."
+    },
+    "currency": [
+        "NOK",
+        "Norwegian krone"
+    ]
+}
