@@ -1,0 +1,25 @@
+{
+    "name": "Shawn Wilson",
+    "age": 7,
+    "address": {
+        "street": "Reed Passage",
+        "city": "Kaylaside",
+        "state": "Maryland",
+        "zip": "45142"
+    },
+    "contact": {
+        "phone": "(815)942-7119x14346",
+        "servicePhone": "800403994"
+    },
+    "birthday": "2018-30-07",
+    "ip": "165.21.122.98",
+    "foo": "bar",
+    "profile": {
+        "about": "Out available season family particular project. Heavy paper medical. Most loss property should.",
+        "bio": "College test teacher identify doctor system fund. Almost remember PM help. Quality rate arm lead window. Past federal anyone kind peace north."
+    },
+    "currency": [
+        "HUF",
+        "Hungarian forint"
+    ]
+}
