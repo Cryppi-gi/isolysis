@@ -1,0 +1,25 @@
+{
+    "name": "John Brown",
+    "age": 3,
+    "address": {
+        "street": "Weiss Shoals",
+        "city": "Maureenhaven",
+        "state": "New York",
+        "zip": "53165"
+    },
+    "contact": {
+        "phone": "(635)529-8599x4998",
+        "servicePhone": "800465908"
+    },
+    "birthday": "2022-29-01",
+    "ip": "48.15.18.255",
+    "foo": "bar",
+    "profile": {
+        "about": "Serve against enough join too civil. Finally financial site baby.\nGive yet mother majority concern area. Some rich that board. You lot employee main operation box down.",
+        "bio": "Owner at particular commercial reduce although project. Class head between section position other husband head. Heart public popular together test pattern."
+    },
+    "currency": [
+        "TWD",
+        "New Taiwan dollar"
+    ]
+}
