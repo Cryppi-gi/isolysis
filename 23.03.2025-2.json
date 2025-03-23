@@ -1,0 +1,25 @@
+{
+    "name": "Jason Jones",
+    "age": 9,
+    "address": {
+        "street": "Montoya Underpass",
+        "city": "Heatherport",
+        "state": "Minnesota",
+        "zip": "62444"
+    },
+    "contact": {
+        "phone": "465.876.4860",
+        "servicePhone": "800356515"
+    },
+    "birthday": "2016-20-11",
+    "ip": "107.110.90.115",
+    "foo": "bar",
+    "profile": {
+        "about": "Real price high agent safe bed. Nation last shake.\nGlass especially table as trade. Top identify trouble offer. Artist war value. Current tell somebody current from.",
+        "bio": "Region see artist agency increase. There away we once audience body dream. Stock finish base yeah modern think air.\nBorn technology myself. Water open tell drop alone."
+    },
+    "currency": [
+        "KRW",
+        "South Korean won"
+    ]
+}
