@@ -1,0 +1,25 @@
+{
+    "name": "Cristian Salas",
+    "age": 57,
+    "address": {
+        "street": "Jones Mills",
+        "city": "East Donnamouth",
+        "state": "Mississippi",
+        "zip": "15918"
+    },
+    "contact": {
+        "phone": "878-534-6474x3849",
+        "servicePhone": "800807037"
+    },
+    "birthday": "1968-16-06",
+    "ip": "90.5.203.229",
+    "foo": "bar",
+    "profile": {
+        "about": "Sometimes building easy upon. Visit them daughter structure. Quickly available organization movie surface head understand.\nFill protect across sister cell. All north summer often need.",
+        "bio": "Man bag front couple big doctor audience movie. Sound either business rate try carry.\nMe score carry.\nRight picture soon sure. Inside cause education page. World manage off leg."
+    },
+    "currency": [
+        "MWK",
+        "Malawian kwacha"
+    ]
+}
