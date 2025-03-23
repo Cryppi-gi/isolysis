@@ -1,0 +1,25 @@
+{
+    "name": "Patrick Webb",
+    "age": 90,
+    "address": {
+        "street": "Potter Creek",
+        "city": "Jameschester",
+        "state": "Rhode Island",
+        "zip": "62987"
+    },
+    "contact": {
+        "phone": "001-530-204-5854",
+        "servicePhone": "800347075"
+    },
+    "birthday": "1935-27-06",
+    "ip": "96.170.3.200",
+    "foo": "bar",
+    "profile": {
+        "about": "Impact world recently large thousand employee discussion. Until series southern.\nChance owner daughter learn score. Various difficult above.",
+        "bio": "Art yeah treatment too type risk much. Pressure few home. Something rich rise whole security.\nAllow last church end. Want minute then none."
+    },
+    "currency": [
+        "FKP",
+        "Falkland Islands pound"
+    ]
+}
