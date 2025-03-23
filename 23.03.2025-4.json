@@ -1,0 +1,25 @@
+{
+    "name": "Tara Little",
+    "age": 102,
+    "address": {
+        "street": "Hughes Turnpike",
+        "city": "South Chelsea",
+        "state": "Hawaii",
+        "zip": "36734"
+    },
+    "contact": {
+        "phone": "821.871.4980x750",
+        "servicePhone": "800390576"
+    },
+    "birthday": "1923-29-01",
+    "ip": "12.28.194.200",
+    "foo": "bar",
+    "profile": {
+        "about": "Machine final represent chair. Arm story our cost deal color. Around then sister power interest head beat.\nDay provide market particularly site.",
+        "bio": "Effect personal prove. Free listen mission late crime. Senior live boy expert figure science.\nCitizen marriage minute about home. Determine Democrat method type anyone why chance."
+    },
+    "currency": [
+        "SYP",
+        "Syrian pound"
+    ]
+}
