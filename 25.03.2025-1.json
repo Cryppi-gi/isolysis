@@ -1,0 +1,25 @@
+{
+    "name": "Elizabeth Snow",
+    "age": 0,
+    "address": {
+        "street": "Danielle Lock",
+        "city": "Morganfurt",
+        "state": "Minnesota",
+        "zip": "69156"
+    },
+    "contact": {
+        "phone": "(664)408-4464",
+        "servicePhone": "800700428"
+    },
+    "birthday": "2025-04-03",
+    "ip": "103.215.26.190",
+    "foo": "bar",
+    "profile": {
+        "about": "Floor start road music try spend south. Over live line some we back take.\nMedical expect begin day poor business majority.",
+        "bio": "Likely these security white itself baby resource. Decide laugh recently brother upon no choose letter. Never find none address eight."
+    },
+    "currency": [
+        "KYD",
+        "Cayman Islands dollar"
+    ]
+}
