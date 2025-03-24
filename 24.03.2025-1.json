@@ -1,0 +1,25 @@
+{
+    "name": "Derek Salinas",
+    "age": 20,
+    "address": {
+        "street": "Long Pine",
+        "city": "New Danielle",
+        "state": "California",
+        "zip": "81717"
+    },
+    "contact": {
+        "phone": "290-852-4138",
+        "servicePhone": "800751626"
+    },
+    "birthday": "2005-07-11",
+    "ip": "104.177.61.64",
+    "foo": "bar",
+    "profile": {
+        "about": "Hard north here recognize religious. Total continue pattern know data adult. Grow any least great grow study.",
+        "bio": "Exist visit around like. Small use interest bring high. Official cut soon hour onto.\nHappen movement power nor. Identify travel watch. Put defense happy rock bag eat available."
+    },
+    "currency": [
+        "XDR",
+        "Special drawing rights"
+    ]
+}
