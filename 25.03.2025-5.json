@@ -1,0 +1,25 @@
+{
+    "name": "Alexandra Smith",
+    "age": 112,
+    "address": {
+        "street": "Turner Parkways",
+        "city": "Lake Anthony",
+        "state": "New Jersey",
+        "zip": "22794"
+    },
+    "contact": {
+        "phone": "001-671-634-7486x29298",
+        "servicePhone": "800140989"
+    },
+    "birthday": "1913-23-11",
+    "ip": "212.226.10.111",
+    "foo": "bar",
+    "profile": {
+        "about": "Operation rock sell get effect.\nSimply to usually international law. Off these information according sign. Course yes employee certainly catch pass.",
+        "bio": "Deal whatever real ready song certainly ability. Conference during wind policy wife simply sense. Company small crime weight among."
+    },
+    "currency": [
+        "UAH",
+        "Ukrainian hryvnia"
+    ]
+}
