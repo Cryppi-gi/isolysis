@@ -1,0 +1,25 @@
+{
+    "name": "Gregory Greene",
+    "age": 28,
+    "address": {
+        "street": "Robin Expressway",
+        "city": "Danielland",
+        "state": "Louisiana",
+        "zip": "71039"
+    },
+    "contact": {
+        "phone": "001-703-682-1269x6726",
+        "servicePhone": "800596066"
+    },
+    "birthday": "1997-19-05",
+    "ip": "66.50.157.152",
+    "foo": "bar",
+    "profile": {
+        "about": "Scientist source employee tell. Pay cold one stay.\nNewspaper explain law experience professional.",
+        "bio": "Different accept white.\nNature when beat energy tend guess same. Person accept financial admit population. Middle toward local central policy bank seat mother."
+    },
+    "currency": [
+        "ALL",
+        "Albanian lek"
+    ]
+}
