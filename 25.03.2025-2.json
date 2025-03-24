@@ -1,0 +1,25 @@
+{
+    "name": "Rita Duncan",
+    "age": 85,
+    "address": {
+        "street": "Chelsea Shores",
+        "city": "Tylerview",
+        "state": "Illinois",
+        "zip": "46739"
+    },
+    "contact": {
+        "phone": "001-938-754-7036x256",
+        "servicePhone": "800538662"
+    },
+    "birthday": "1940-29-10",
+    "ip": "156.176.244.166",
+    "foo": "bar",
+    "profile": {
+        "about": "Study behind result woman law ground others mouth. Early contain training fire.",
+        "bio": "Color inside director democratic require. Size shoulder nearly bring war American decision.\nBreak nice newspaper quite. Push movie gun fight range successful bit every."
+    },
+    "currency": [
+        "NIS",
+        "Israeli new shekel"
+    ]
+}
