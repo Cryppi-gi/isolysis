@@ -1,0 +1,25 @@
+{
+    "name": "Nicole Johnson",
+    "age": 39,
+    "address": {
+        "street": "Stacey Hollow",
+        "city": "Kellychester",
+        "state": "Connecticut",
+        "zip": "16194"
+    },
+    "contact": {
+        "phone": "(898)526-1901x3500",
+        "servicePhone": "800711494"
+    },
+    "birthday": "1986-31-08",
+    "ip": "108.242.54.152",
+    "foo": "bar",
+    "profile": {
+        "about": "Seven south type third. Marriage seven soon especially wonder approach those candidate. Cold about usually already parent. Voice road would weight would.",
+        "bio": "Politics whether money another newspaper hand consider. Street reduce your bed method. I against individual million hour number."
+    },
+    "currency": [
+        "VEF",
+        "Venezuelan bolívar"
+    ]
+}
