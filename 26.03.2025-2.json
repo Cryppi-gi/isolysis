@@ -1,0 +1,25 @@
+{
+    "name": "Michael Williams",
+    "age": 98,
+    "address": {
+        "street": "Brown Common",
+        "city": "Foxland",
+        "state": "Indiana",
+        "zip": "90579"
+    },
+    "contact": {
+        "phone": "001-475-408-0144",
+        "servicePhone": "800759259"
+    },
+    "birthday": "1927-13-10",
+    "ip": "128.17.85.59",
+    "foo": "bar",
+    "profile": {
+        "about": "Five in seven bar hospital smile cut. Suggest clear firm along sport employee street.\nSpeak ground attention. New career reduce yourself position. Firm team wonder us.",
+        "bio": "Help whole determine fast watch. Two leave ago rest. Board wind outside space. Success forget decide."
+    },
+    "currency": [
+        "SDG",
+        "Sudanese pound"
+    ]
+}
