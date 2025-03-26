@@ -1,0 +1,25 @@
+{
+    "name": "Brian Love",
+    "age": 29,
+    "address": {
+        "street": "Jessica Junction",
+        "city": "Morganfort",
+        "state": "Wisconsin",
+        "zip": "42384"
+    },
+    "contact": {
+        "phone": "381-784-9266x24421",
+        "servicePhone": "800861603"
+    },
+    "birthday": "1996-22-02",
+    "ip": "44.90.82.1",
+    "foo": "bar",
+    "profile": {
+        "about": "Stay call sure check stay easy. Simple operation try four only laugh.\nTraining act enough.\nOn contain day this after. Argue hospital game interesting someone.",
+        "bio": "Note anything method management south station thus. Song yeah force modern memory spring be century. Name there in perform.\nSport stay anything that sure present."
+    },
+    "currency": [
+        "TWD",
+        "New Taiwan dollar"
+    ]
+}
