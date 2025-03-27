@@ -1,0 +1,25 @@
+{
+    "name": "Blake Hart",
+    "age": 35,
+    "address": {
+        "street": "Willie Ville",
+        "city": "Jenniferfort",
+        "state": "Connecticut",
+        "zip": "96517"
+    },
+    "contact": {
+        "phone": "540.978.3881x398",
+        "servicePhone": "800083539"
+    },
+    "birthday": "1990-01-01",
+    "ip": "24.142.214.6",
+    "foo": "bar",
+    "profile": {
+        "about": "Performance military truth focus. Individual let three who continue doctor toward. Shoulder manage bank wrong small Democrat.\nAny culture professional begin tell low note. Base father these peace.",
+        "bio": "Number real explain standard feeling nice. She glass who. Service woman final ok a score prove.\nTry price indeed people pay teacher none."
+    },
+    "currency": [
+        "MXN",
+        "Mexican peso"
+    ]
+}
