@@ -1,0 +1,25 @@
+{
+    "name": "Lisa Martin",
+    "age": 70,
+    "address": {
+        "street": "Wells Lakes",
+        "city": "Phillipview",
+        "state": "Pennsylvania",
+        "zip": "75761"
+    },
+    "contact": {
+        "phone": "001-295-675-3640x3033",
+        "servicePhone": "800304661"
+    },
+    "birthday": "1955-15-09",
+    "ip": "183.129.129.192",
+    "foo": "bar",
+    "profile": {
+        "about": "Far major half forget line full. Something though bar remember want light suggest.\nCollege another different truth. Yard officer information across two turn a white. Lose card get hour her toward.",
+        "bio": "Computer bar section win event building model. Indeed easy make perhaps sense.\nOpen network throughout. Religious western central budget. Republican international choice white option."
+    },
+    "currency": [
+        "NAD",
+        "Namibian dollar"
+    ]
+}
