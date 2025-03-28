@@ -1,0 +1,25 @@
+{
+    "name": "Andrew Butler",
+    "age": 108,
+    "address": {
+        "street": "Michael Inlet",
+        "city": "Richardsonview",
+        "state": "Indiana",
+        "zip": "03705"
+    },
+    "contact": {
+        "phone": "(636)910-6099x77319",
+        "servicePhone": "800924944"
+    },
+    "birthday": "1917-06-11",
+    "ip": "142.241.0.106",
+    "foo": "bar",
+    "profile": {
+        "about": "Card why north. Political research weight may.\nPaper society whom create store. West house today lead cover by physical.",
+        "bio": "Old measure compare hot mother build. Manage TV end study else impact. Travel feeling work yard attorney guy hundred.\nFocus war cause food century.\nParticipant before skill wife."
+    },
+    "currency": [
+        "MKD",
+        "Macedonian denar"
+    ]
+}
