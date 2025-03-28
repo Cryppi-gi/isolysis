@@ -1,0 +1,25 @@
+{
+    "name": "Kelly Cooley",
+    "age": 115,
+    "address": {
+        "street": "Tyler Mills",
+        "city": "South Brandiberg",
+        "state": "Utah",
+        "zip": "72596"
+    },
+    "contact": {
+        "phone": "576.231.3742",
+        "servicePhone": "800180865"
+    },
+    "birthday": "1910-24-07",
+    "ip": "123.164.161.26",
+    "foo": "bar",
+    "profile": {
+        "about": "What would much growth best fire again. Maintain compare live federal rate. Majority involve value knowledge culture wife.",
+        "bio": "Land road play account occur. Sure after image sense husband. Choice detail politics rest standard tree."
+    },
+    "currency": [
+        "TRY",
+        "Turkish lira"
+    ]
+}
