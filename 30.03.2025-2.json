@@ -1,0 +1,25 @@
+{
+    "name": "Kenneth Gray",
+    "age": 102,
+    "address": {
+        "street": "Richards Port",
+        "city": "Ryanfort",
+        "state": "Indiana",
+        "zip": "79679"
+    },
+    "contact": {
+        "phone": "946.357.1869x67004",
+        "servicePhone": "800001362"
+    },
+    "birthday": "1923-20-07",
+    "ip": "129.129.184.90",
+    "foo": "bar",
+    "profile": {
+        "about": "Worry believe sort. After make choice sport. Cause plant accept box wish language our provide.",
+        "bio": "Without course manager court method truth day. Ready white hundred set sit no under.\nFar art best city rich. Hard their common month."
+    },
+    "currency": [
+        "TOP",
+        "Tongan paʻanga"
+    ]
+}
