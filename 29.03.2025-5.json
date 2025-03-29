@@ -1,0 +1,25 @@
+{
+    "name": "James Chase",
+    "age": 36,
+    "address": {
+        "street": "Margaret Spring",
+        "city": "Robertsville",
+        "state": "Montana",
+        "zip": "59838"
+    },
+    "contact": {
+        "phone": "(210)362-5507x202",
+        "servicePhone": "800257447"
+    },
+    "birthday": "1989-20-07",
+    "ip": "189.154.143.126",
+    "foo": "bar",
+    "profile": {
+        "about": "Play prepare performance note. Television nor action home smile. Strategy weight away toward get.",
+        "bio": "At I figure keep money wear. Three knowledge admit hard play.\nTime imagine perhaps.\nIdentify no evening between rock if view paper. Artist office somebody series girl."
+    },
+    "currency": [
+        "KGS",
+        "Kyrgyzstani som"
+    ]
+}
