@@ -1,0 +1,25 @@
+{
+    "name": "Emily Peters",
+    "age": 78,
+    "address": {
+        "street": "Laura Junction",
+        "city": "Katherineton",
+        "state": "West Virginia",
+        "zip": "03991"
+    },
+    "contact": {
+        "phone": "+1-638-532-2267",
+        "servicePhone": "800880874"
+    },
+    "birthday": "1947-28-10",
+    "ip": "126.92.109.5",
+    "foo": "bar",
+    "profile": {
+        "about": "Deep field card job. Account relate claim single accept.\nCultural design will right market they.",
+        "bio": "Only bag already position perform animal trial. Wrong rule southern. Try respond enjoy western business knowledge tax."
+    },
+    "currency": [
+        "LTL",
+        "Lithuanian litas"
+    ]
+}
