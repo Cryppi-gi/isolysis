@@ -1,0 +1,25 @@
+{
+    "name": "Laura Kane",
+    "age": 21,
+    "address": {
+        "street": "Justin Circle",
+        "city": "West Jacobport",
+        "state": "Pennsylvania",
+        "zip": "77399"
+    },
+    "contact": {
+        "phone": "960.504.4873x712",
+        "servicePhone": "800849709"
+    },
+    "birthday": "2004-27-07",
+    "ip": "90.183.102.19",
+    "foo": "bar",
+    "profile": {
+        "about": "Help claim author teach hold player. Traditional consumer full consumer partner worker must store. Thousand difference environmental some rest would require again.",
+        "bio": "With somebody civil think data career hair. Example minute clearly first.\nInclude serious day carry close individual. Contain affect sound while sit."
+    },
+    "currency": [
+        "ERN",
+        "Eritrean nakfa"
+    ]
+}
