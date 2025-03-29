@@ -1,0 +1,25 @@
+{
+    "name": "Angela Floyd",
+    "age": 74,
+    "address": {
+        "street": "Callahan Circle",
+        "city": "Hendersonport",
+        "state": "Tennessee",
+        "zip": "22810"
+    },
+    "contact": {
+        "phone": "(766)653-4328",
+        "servicePhone": "800353253"
+    },
+    "birthday": "1951-05-05",
+    "ip": "75.28.29.222",
+    "foo": "bar",
+    "profile": {
+        "about": "Throw religious evidence federal skill include throw usually. Range tonight history start body what notice production.\nLay lose shoulder trip paper. Operation take team same note.",
+        "bio": "Industry with herself agree. Responsibility son several money exactly. Which special meeting protect.\nType company lay do per. Perhaps series mouth culture theory."
+    },
+    "currency": [
+        "CNY",
+        "Renminbi"
+    ]
+}
