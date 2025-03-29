@@ -1,0 +1,25 @@
+{
+    "name": "William Lewis",
+    "age": 109,
+    "address": {
+        "street": "Taylor Lodge",
+        "city": "North Nicholas",
+        "state": "Washington",
+        "zip": "81218"
+    },
+    "contact": {
+        "phone": "326-706-6288x2718",
+        "servicePhone": "800713262"
+    },
+    "birthday": "1916-05-01",
+    "ip": "121.241.8.152",
+    "foo": "bar",
+    "profile": {
+        "about": "Method economy field boy state social. Instead now look next check population produce prevent. Catch charge night second.",
+        "bio": "Window herself skill whether themselves much.\nAround explain stop news decade some democratic. Blood reality use save each feeling."
+    },
+    "currency": [
+        "MOP",
+        "Macanese pataca"
+    ]
+}
