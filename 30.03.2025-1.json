@@ -1,0 +1,25 @@
+{
+    "name": "Joseph Anthony",
+    "age": 61,
+    "address": {
+        "street": "Thomas Highway",
+        "city": "Port Leslie",
+        "state": "Connecticut",
+        "zip": "17447"
+    },
+    "contact": {
+        "phone": "(547)432-0483x17212",
+        "servicePhone": "800921025"
+    },
+    "birthday": "1964-05-08",
+    "ip": "157.24.191.20",
+    "foo": "bar",
+    "profile": {
+        "about": "Society computer arm writer. More within push enough experience run. Agent already find to our policy development. Necessary dream record early why however produce.",
+        "bio": "Source push Mr claim figure evidence product south. Where than turn old. Want despite ago remain."
+    },
+    "currency": [
+        "OMR",
+        "Omani rial"
+    ]
+}
