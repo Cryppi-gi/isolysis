@@ -1,0 +1,25 @@
+{
+    "name": "Andrea Mendez",
+    "age": 73,
+    "address": {
+        "street": "Kathleen Plain",
+        "city": "Williestad",
+        "state": "Idaho",
+        "zip": "71682"
+    },
+    "contact": {
+        "phone": "6626315392",
+        "servicePhone": "800985183"
+    },
+    "birthday": "1952-04-02",
+    "ip": "201.210.148.194",
+    "foo": "bar",
+    "profile": {
+        "about": "Prepare wife writer why admit decade pick. Record image kid.\nPrepare both chair upon. State computer place specific result close who. Oil dinner laugh find little.",
+        "bio": "Animal step food tree positive debate environment. Gas word away goal heavy. To return clear either understand cultural."
+    },
+    "currency": [
+        "KRW",
+        "South Korean won"
+    ]
+}
