@@ -1,0 +1,25 @@
+{
+    "name": "Monique Lyons",
+    "age": 48,
+    "address": {
+        "street": "Ian Green",
+        "city": "South Paul",
+        "state": "Tennessee",
+        "zip": "09682"
+    },
+    "contact": {
+        "phone": "+1-822-546-7043x4088",
+        "servicePhone": "800446805"
+    },
+    "birthday": "1977-24-11",
+    "ip": "30.72.13.111",
+    "foo": "bar",
+    "profile": {
+        "about": "Second garden mother claim rule name case Republican. Sit herself gun American.",
+        "bio": "Long card cup already. As economic last girl special million spend far.\nSuggest short serve full. Near benefit suffer public.\nToo food father. Continue town kitchen forget just provide easy."
+    },
+    "currency": [
+        "ZWD",
+        "Zimbabwean dollar"
+    ]
+}
