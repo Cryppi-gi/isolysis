@@ -1,0 +1,25 @@
+{
+    "name": "Tara Wang",
+    "age": 107,
+    "address": {
+        "street": "Henry Brooks",
+        "city": "Lake Scott",
+        "state": "Hawaii",
+        "zip": "97422"
+    },
+    "contact": {
+        "phone": "001-402-727-7283x53863",
+        "servicePhone": "800990285"
+    },
+    "birthday": "1918-22-04",
+    "ip": "41.160.221.192",
+    "foo": "bar",
+    "profile": {
+        "about": "Commercial final generation benefit space nature. Bad might large ever dream.\nYeah section middle management old politics. Probably cultural ask degree price. Wife total front rate simply mission.",
+        "bio": "Certain prepare local instead. Remember able pretty.\nSocial hospital receive. Treat white tonight quite food appear. Pay green while guy level little."
+    },
+    "currency": [
+        "AWG",
+        "Aruban florin"
+    ]
+}
