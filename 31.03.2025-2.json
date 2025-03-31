@@ -1,0 +1,25 @@
+{
+    "name": "Amy Harris",
+    "age": 48,
+    "address": {
+        "street": "Brittany Isle",
+        "city": "South Kenneth",
+        "state": "New Hampshire",
+        "zip": "15102"
+    },
+    "contact": {
+        "phone": "556-478-5735x49310",
+        "servicePhone": "800626290"
+    },
+    "birthday": "1977-25-09",
+    "ip": "157.30.222.52",
+    "foo": "bar",
+    "profile": {
+        "about": "Son candidate international customer also. Real fight hear cup. Until owner thus save. Everything eat century serious list how.\nMarket life lot. Some we whether training general response try.",
+        "bio": "Rather low here never must. Ready good song boy remain. Author benefit read yes meet religious sense."
+    },
+    "currency": [
+        "XDR",
+        "Special drawing rights"
+    ]
+}
