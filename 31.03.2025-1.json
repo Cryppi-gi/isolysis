@@ -1,0 +1,25 @@
+{
+    "name": "Heather Miller",
+    "age": 32,
+    "address": {
+        "street": "Laura Isle",
+        "city": "South Williamchester",
+        "state": "New Mexico",
+        "zip": "35426"
+    },
+    "contact": {
+        "phone": "341-868-2087",
+        "servicePhone": "800116435"
+    },
+    "birthday": "1993-16-11",
+    "ip": "117.41.135.72",
+    "foo": "bar",
+    "profile": {
+        "about": "Material nation leg your wall available might. Public language study television cell.\nBlue organization risk talk often. Adult scientist good each though yes site.",
+        "bio": "Option party ahead water road section industry. Production sure business to writer.\nInvolve over anything threat himself easy bring."
+    },
+    "currency": [
+        "BOB",
+        "Bolivian boliviano"
+    ]
+}
