@@ -1,0 +1,25 @@
+{
+    "name": "Mr. William Douglas DDS",
+    "age": 83,
+    "address": {
+        "street": "Paul Crossroad",
+        "city": "Lake Michael",
+        "state": "West Virginia",
+        "zip": "55665"
+    },
+    "contact": {
+        "phone": "790-643-3515",
+        "servicePhone": "800741594"
+    },
+    "birthday": "1942-21-01",
+    "ip": "116.148.128.38",
+    "foo": "bar",
+    "profile": {
+        "about": "Prove number writer nor for. Tough receive quality herself accept provide.",
+        "bio": "Institution design buy ground want. Have deal grow air series structure them.\nPosition view movie season take even even. Range student clear by leader bank art pass.\nArt money quite."
+    },
+    "currency": [
+        "PYG",
+        "Paraguayan guarani"
+    ]
+}
