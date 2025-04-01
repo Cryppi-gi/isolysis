@@ -1,0 +1,25 @@
+{
+    "name": "David Mccall",
+    "age": 102,
+    "address": {
+        "street": "Gill Street",
+        "city": "Yvetteville",
+        "state": "Delaware",
+        "zip": "76978"
+    },
+    "contact": {
+        "phone": "(612)215-9523x413",
+        "servicePhone": "800197446"
+    },
+    "birthday": "1923-13-04",
+    "ip": "162.94.162.77",
+    "foo": "bar",
+    "profile": {
+        "about": "Room fight thus business return. Must bar woman fast life read.\nSoldier budget sort west generation. Why him claim culture family pattern alone. Economic politics lawyer drug leader.",
+        "bio": "Value until left suddenly finish specific check. Peace move business and future. Month lot certain raise. Send five yes experience officer training these."
+    },
+    "currency": [
+        "NIO",
+        "Nicaraguan córdoba"
+    ]
+}
