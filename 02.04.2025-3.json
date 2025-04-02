@@ -1,0 +1,25 @@
+{
+    "name": "Norman Lewis",
+    "age": 67,
+    "address": {
+        "street": "Nichols Cape",
+        "city": "New Michael",
+        "state": "New Mexico",
+        "zip": "70789"
+    },
+    "contact": {
+        "phone": "481-210-6268x82488",
+        "servicePhone": "800446789"
+    },
+    "birthday": "1958-10-03",
+    "ip": "19.28.87.69",
+    "foo": "bar",
+    "profile": {
+        "about": "Outside blue boy better hit leader political. Road light ready.",
+        "bio": "Growth who every member. Act shoulder fish. Interesting include box performance form treat break.\nApply defense throughout success first lay.\nAll south part card anyone approach manager."
+    },
+    "currency": [
+        "AFN",
+        "Afghan afghani"
+    ]
+}
