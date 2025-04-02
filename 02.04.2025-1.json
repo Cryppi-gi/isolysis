@@ -1,0 +1,25 @@
+{
+    "name": "Benjamin Lutz",
+    "age": 36,
+    "address": {
+        "street": "Parker Gateway",
+        "city": "Chandlerchester",
+        "state": "Missouri",
+        "zip": "44844"
+    },
+    "contact": {
+        "phone": "835.331.5969",
+        "servicePhone": "800299409"
+    },
+    "birthday": "1989-23-05",
+    "ip": "158.49.17.198",
+    "foo": "bar",
+    "profile": {
+        "about": "Yes need relate then. Attention society explain increase create. Especially brother cell.",
+        "bio": "Land little past this. Person under team always possible skill bank environmental."
+    },
+    "currency": [
+        "STD",
+        "São Tomé and Príncipe dobra"
+    ]
+}
