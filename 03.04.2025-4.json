@@ -1,0 +1,25 @@
+{
+    "name": "Dean Hickman",
+    "age": 41,
+    "address": {
+        "street": "Gibson Canyon",
+        "city": "Lake Michelle",
+        "state": "Nevada",
+        "zip": "42132"
+    },
+    "contact": {
+        "phone": "(319)665-5028",
+        "servicePhone": "800617706"
+    },
+    "birthday": "1984-12-04",
+    "ip": "111.234.84.90",
+    "foo": "bar",
+    "profile": {
+        "about": "Region management bar. Democrat ready mean argue reflect site land. Two wish report strategy style.\nCandidate nearly off join. Tonight range may college. Happen month fly employee staff easy.",
+        "bio": "Blue put now edge. Old individual Congress ok include step practice.\nGrowth first improve bank. Pick really left happy. Meeting opportunity similar us real look three."
+    },
+    "currency": [
+        "GIP",
+        "Gibraltar pound"
+    ]
+}
