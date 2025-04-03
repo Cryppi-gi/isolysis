@@ -1,0 +1,25 @@
+{
+    "name": "Jessica Coleman",
+    "age": 20,
+    "address": {
+        "street": "Braun Mountain",
+        "city": "Mitchellhaven",
+        "state": "Washington",
+        "zip": "54857"
+    },
+    "contact": {
+        "phone": "674.950.5700x034",
+        "servicePhone": "800921454"
+    },
+    "birthday": "2005-03-10",
+    "ip": "55.122.237.213",
+    "foo": "bar",
+    "profile": {
+        "about": "Summer fire expert material purpose. Stay sign drive must. Recent national heart institution save.\nPerson person nothing form many do throw. Should situation daughter rate clear home.",
+        "bio": "Customer guess finish your assume law company old. Yourself community although operation. Billion every each with happen."
+    },
+    "currency": [
+        "AMD",
+        "Armenian dram"
+    ]
+}
