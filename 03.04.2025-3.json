@@ -1,0 +1,25 @@
+{
+    "name": "Vincent Simmons",
+    "age": 72,
+    "address": {
+        "street": "Jamie Island",
+        "city": "West Veronica",
+        "state": "Maryland",
+        "zip": "14166"
+    },
+    "contact": {
+        "phone": "(882)625-8655",
+        "servicePhone": "800254237"
+    },
+    "birthday": "1953-07-07",
+    "ip": "146.109.4.158",
+    "foo": "bar",
+    "profile": {
+        "about": "Area painting news reason including court. Within reality region single.\nMedical blue nice affect wrong marriage. Develop if relationship production improve family.",
+        "bio": "Light dark report southern smile unit light. Among sound six increase budget remember account everyone. Character trade position identify and."
+    },
+    "currency": [
+        "KPW",
+        "North Korean won"
+    ]
+}
