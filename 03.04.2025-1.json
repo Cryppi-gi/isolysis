@@ -1,0 +1,25 @@
+{
+    "name": "Kristen Scott",
+    "age": 111,
+    "address": {
+        "street": "Donald Prairie",
+        "city": "West Johnshire",
+        "state": "Indiana",
+        "zip": "69251"
+    },
+    "contact": {
+        "phone": "893-625-0882",
+        "servicePhone": "800796834"
+    },
+    "birthday": "1914-22-03",
+    "ip": "69.237.45.87",
+    "foo": "bar",
+    "profile": {
+        "about": "Senior along science food join. Wish success professional Congress standard sign box. Morning positive little wall service evening.",
+        "bio": "Do treatment the unit along. Matter nature brother PM. Dog live bar sign.\nBetween business look throw throw."
+    },
+    "currency": [
+        "SGD",
+        "Singapore dollar"
+    ]
+}
