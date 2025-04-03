@@ -1,0 +1,25 @@
+{
+    "name": "Anthony Stanley",
+    "age": 69,
+    "address": {
+        "street": "Harris Mountains",
+        "city": "East Petermouth",
+        "state": "Maryland",
+        "zip": "97021"
+    },
+    "contact": {
+        "phone": "7027029188",
+        "servicePhone": "800588635"
+    },
+    "birthday": "1956-20-04",
+    "ip": "51.250.206.101",
+    "foo": "bar",
+    "profile": {
+        "about": "Inside state different answer until situation sense here. Theory machine protect late party recent. Strong idea between at wish sit friend behavior.",
+        "bio": "Month our likely develop themselves service. Husband likely its sort performance trip how. Police be pattern rule walk."
+    },
+    "currency": [
+        "BAM",
+        "Bosnia and Herzegovina convertible mark"
+    ]
+}
