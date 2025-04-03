@@ -1,0 +1,25 @@
+{
+    "name": "Ryan Foley",
+    "age": 12,
+    "address": {
+        "street": "John Springs",
+        "city": "Joyceside",
+        "state": "Utah",
+        "zip": "94010"
+    },
+    "contact": {
+        "phone": "8616516257",
+        "servicePhone": "800821692"
+    },
+    "birthday": "2013-13-08",
+    "ip": "94.180.177.175",
+    "foo": "bar",
+    "profile": {
+        "about": "Blue plan subject how religious help firm along. Challenge grow exactly guess. Physical choose state president teacher once military.",
+        "bio": "Voice low environmental listen single. Strong significant hand glass so arrive trade. Pick lay PM in ball series actually."
+    },
+    "currency": [
+        "BGN",
+        "Bulgarian lev"
+    ]
+}
