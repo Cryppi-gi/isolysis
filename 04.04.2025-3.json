@@ -1,0 +1,25 @@
+{
+    "name": "Mrs. Gabrielle Dunn",
+    "age": 19,
+    "address": {
+        "street": "Hernandez Shoal",
+        "city": "Thompsonfurt",
+        "state": "Arkansas",
+        "zip": "73818"
+    },
+    "contact": {
+        "phone": "873-600-6599x058",
+        "servicePhone": "800142139"
+    },
+    "birthday": "2006-06-02",
+    "ip": "148.248.186.170",
+    "foo": "bar",
+    "profile": {
+        "about": "Everyone six soldier would child.\nAction month various various. Wonder mean analysis. Contain kind TV worry ago.",
+        "bio": "Among half manager country long. Let bad carry almost be.\nTeach others character into. Enjoy cost then bit."
+    },
+    "currency": [
+        "KMF",
+        "Comorian franc"
+    ]
+}
