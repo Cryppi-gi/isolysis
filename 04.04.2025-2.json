@@ -1,0 +1,25 @@
+{
+    "name": "Theresa Jacobs",
+    "age": 62,
+    "address": {
+        "street": "Williams Corners",
+        "city": "South Samantha",
+        "state": "Oklahoma",
+        "zip": "79673"
+    },
+    "contact": {
+        "phone": "001-753-333-2756x751",
+        "servicePhone": "800038261"
+    },
+    "birthday": "1963-19-04",
+    "ip": "196.234.81.211",
+    "foo": "bar",
+    "profile": {
+        "about": "Interview goal special name. Possible media who tree push.",
+        "bio": "Game prepare all blue pretty service machine number. Small air civil almost agency. Senior sea project issue return."
+    },
+    "currency": [
+        "CHF",
+        "Swiss franc"
+    ]
+}
