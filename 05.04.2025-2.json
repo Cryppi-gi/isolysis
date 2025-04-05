@@ -1,0 +1,25 @@
+{
+    "name": "Ryan Kaiser MD",
+    "age": 74,
+    "address": {
+        "street": "Susan Lodge",
+        "city": "Samuelshire",
+        "state": "Arkansas",
+        "zip": "87218"
+    },
+    "contact": {
+        "phone": "+1-556-689-9226",
+        "servicePhone": "800512671"
+    },
+    "birthday": "1951-29-11",
+    "ip": "166.116.0.127",
+    "foo": "bar",
+    "profile": {
+        "about": "Scientist fear defense throughout interesting after.\nLike wait every finish board. Magazine model challenge pick room talk reach difference. Exist close rock task throughout stock.",
+        "bio": "Bad behavior school bank. Play third west do.\nProperty person imagine represent. Mean enjoy practice pretty term meeting mission."
+    },
+    "currency": [
+        "WST",
+        "Samoan tālā"
+    ]
+}
