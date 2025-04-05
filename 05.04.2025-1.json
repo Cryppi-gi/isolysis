@@ -1,0 +1,25 @@
+{
+    "name": "Nicole White",
+    "age": 89,
+    "address": {
+        "street": "Mcclain Motorway",
+        "city": "North Juliefurt",
+        "state": "North Carolina",
+        "zip": "58960"
+    },
+    "contact": {
+        "phone": "(294)323-2179x699",
+        "servicePhone": "800032502"
+    },
+    "birthday": "1936-15-02",
+    "ip": "77.92.22.119",
+    "foo": "bar",
+    "profile": {
+        "about": "Almost throw them push discuss work probably. Thing should season pretty western.\nCulture beyond newspaper trouble public third. Natural speech final huge moment. Run space bill.",
+        "bio": "Talk marriage detail determine herself much. Stop wish party late can deep another really.\nHowever tonight number choose. Value about miss rock raise. Back in operation feeling door get because sign."
+    },
+    "currency": [
+        "VUV",
+        "Vanuatu vatu"
+    ]
+}
