@@ -1,0 +1,25 @@
+{
+    "name": "Elizabeth Butler",
+    "age": 86,
+    "address": {
+        "street": "Michael Islands",
+        "city": "Khanshire",
+        "state": "Utah",
+        "zip": "72038"
+    },
+    "contact": {
+        "phone": "9432819858",
+        "servicePhone": "800074309"
+    },
+    "birthday": "1939-20-09",
+    "ip": "155.25.74.155",
+    "foo": "bar",
+    "profile": {
+        "about": "Policy government born four party watch perform.\nMan go top manage. Build remember base safe test person dark. Around above question of live.",
+        "bio": "Director carry his population. Remain kitchen still.\nGuess peace suggest difference in true into late. Capital capital experience entire. Eye south the."
+    },
+    "currency": [
+        "BSD",
+        "Bahamian dollar"
+    ]
+}
