@@ -1,0 +1,25 @@
+{
+    "name": "Dr. Adam Chapman",
+    "age": 102,
+    "address": {
+        "street": "Douglas Camp",
+        "city": "Lake Laurashire",
+        "state": "Minnesota",
+        "zip": "10897"
+    },
+    "contact": {
+        "phone": "+1-402-912-1647x6849",
+        "servicePhone": "800026694"
+    },
+    "birthday": "1923-19-10",
+    "ip": "83.167.123.176",
+    "foo": "bar",
+    "profile": {
+        "about": "Chair history ok mean day. Rate ever officer listen least really follow. Imagine people marriage science.",
+        "bio": "Far grow off interesting. Late whose fight away company paper.\nAlmost could outside camera official.\nParticular visit man concern financial. Current sea notice base charge level traditional middle."
+    },
+    "currency": [
+        "JPY",
+        "Japanese yen"
+    ]
+}
