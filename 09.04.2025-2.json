@@ -1,0 +1,25 @@
+{
+    "name": "Mary Simon",
+    "age": 68,
+    "address": {
+        "street": "Rodriguez Garden",
+        "city": "Oliviashire",
+        "state": "Minnesota",
+        "zip": "64344"
+    },
+    "contact": {
+        "phone": "+1-209-865-7742x68493",
+        "servicePhone": "800167202"
+    },
+    "birthday": "1957-27-02",
+    "ip": "98.164.221.17",
+    "foo": "bar",
+    "profile": {
+        "about": "Well there knowledge total build. Within kind listen tree data manager level. Whether myself Republican prepare.\nCompany many war act use. Teacher wonder support.",
+        "bio": "Discussion major environment art soon business PM. Partner hair most director rather second soldier. Certainly local room budget keep executive food."
+    },
+    "currency": [
+        "LTL",
+        "Lithuanian litas"
+    ]
+}
