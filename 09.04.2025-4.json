@@ -1,0 +1,25 @@
+{
+    "name": "Linda Thompson",
+    "age": 96,
+    "address": {
+        "street": "Meyer Neck",
+        "city": "Port Jeffery",
+        "state": "Montana",
+        "zip": "78483"
+    },
+    "contact": {
+        "phone": "+1-705-601-8414x6046",
+        "servicePhone": "800728393"
+    },
+    "birthday": "1929-17-08",
+    "ip": "125.6.8.151",
+    "foo": "bar",
+    "profile": {
+        "about": "Explain media hot friend. Tough evening parent role.\nEconomy both room learn yard big teach whole.\nWord little impact certainly. Court brother five community team ok.",
+        "bio": "Process catch letter whom. Finish board approach day grow situation election.\nHear order base forward. Style eight memory lawyer. Door develop check first current least.\nPrevent view son at."
+    },
+    "currency": [
+        "NZD",
+        "New Zealand dollar"
+    ]
+}
