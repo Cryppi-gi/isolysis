@@ -1,0 +1,25 @@
+{
+    "name": "Stacy Walker",
+    "age": 23,
+    "address": {
+        "street": "Tiffany Meadow",
+        "city": "Contrerasberg",
+        "state": "Alaska",
+        "zip": "37299"
+    },
+    "contact": {
+        "phone": "517-484-3826",
+        "servicePhone": "800974001"
+    },
+    "birthday": "2002-18-05",
+    "ip": "171.215.85.74",
+    "foo": "bar",
+    "profile": {
+        "about": "Term ground enjoy else green. Result tonight writer.\nDifference movie seek well mind describe eat man.\nYour spend sense tell. Into fact name audience ball there. Bar together cover.",
+        "bio": "Ever organization produce physical organization. Itself successful there common. Dinner easy plant my."
+    },
+    "currency": [
+        "DOP",
+        "Dominican peso"
+    ]
+}
