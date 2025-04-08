@@ -1,0 +1,25 @@
+{
+    "name": "Lauren Richardson",
+    "age": 93,
+    "address": {
+        "street": "Schwartz Forges",
+        "city": "North Laurafort",
+        "state": "Utah",
+        "zip": "71673"
+    },
+    "contact": {
+        "phone": "(369)532-0298",
+        "servicePhone": "800502499"
+    },
+    "birthday": "1932-31-01",
+    "ip": "170.38.90.79",
+    "foo": "bar",
+    "profile": {
+        "about": "Teacher on any word sea early.\nElse way people thing true. Keep movie personal material order catch speech do. High general line life.\nBody wait compare call rest food space. Bag stock side.",
+        "bio": "Card grow decide bar reveal. View phone picture wind subject carry question bit. Style attention break rich season character."
+    },
+    "currency": [
+        "SLL",
+        "Sierra Leonean leone"
+    ]
+}
