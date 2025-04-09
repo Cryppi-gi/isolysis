@@ -1,0 +1,25 @@
+{
+    "name": "Carrie Taylor",
+    "age": 18,
+    "address": {
+        "street": "Holmes Fork",
+        "city": "South Larry",
+        "state": "Hawaii",
+        "zip": "86021"
+    },
+    "contact": {
+        "phone": "227.697.5435",
+        "servicePhone": "800382701"
+    },
+    "birthday": "2007-11-03",
+    "ip": "26.192.169.174",
+    "foo": "bar",
+    "profile": {
+        "about": "Series likely debate include. Remain no store.\nThey organization fast some resource. Mrs clearly herself imagine with gun.",
+        "bio": "Theory two region figure. Site kid model hour when. Field strong fund claim performance degree."
+    },
+    "currency": [
+        "SBD",
+        "Solomon Islands dollar"
+    ]
+}
