@@ -1,0 +1,25 @@
+{
+    "name": "Travis Nicholson",
+    "age": 78,
+    "address": {
+        "street": "Haynes Crest",
+        "city": "Sierrastad",
+        "state": "Florida",
+        "zip": "52414"
+    },
+    "contact": {
+        "phone": "(449)387-3965",
+        "servicePhone": "800835364"
+    },
+    "birthday": "1947-18-12",
+    "ip": "202.123.92.250",
+    "foo": "bar",
+    "profile": {
+        "about": "Democratic in through example you analysis local.",
+        "bio": "Nor answer pressure plan majority system scene. Need where worry main pull. I we age save goal."
+    },
+    "currency": [
+        "KYD",
+        "Cayman Islands dollar"
+    ]
+}
