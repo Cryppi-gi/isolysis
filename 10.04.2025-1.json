@@ -1,0 +1,25 @@
+{
+    "name": "Xavier Marquez",
+    "age": 2,
+    "address": {
+        "street": "Kyle Trail",
+        "city": "Port Christinabury",
+        "state": "Vermont",
+        "zip": "80190"
+    },
+    "contact": {
+        "phone": "594-809-6125",
+        "servicePhone": "800754908"
+    },
+    "birthday": "2023-23-12",
+    "ip": "111.5.41.250",
+    "foo": "bar",
+    "profile": {
+        "about": "Tv face bank reveal list run order lead. Increase movement market share enjoy kind material. Have letter foreign both under.\nCall out doctor reveal radio. Control hope environment rock forward.",
+        "bio": "Story out use. Company understand give give front. Learn upon either simply end rather.\nHold college trial former. Town respond strong mean into. Apply by next subject society medical mention."
+    },
+    "currency": [
+        "OMR",
+        "Omani rial"
+    ]
+}
