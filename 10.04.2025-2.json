@@ -1,0 +1,25 @@
+{
+    "name": "Thomas Smith",
+    "age": 68,
+    "address": {
+        "street": "Ford Court",
+        "city": "North Kevinhaven",
+        "state": "South Dakota",
+        "zip": "37279"
+    },
+    "contact": {
+        "phone": "001-932-814-2101",
+        "servicePhone": "800848504"
+    },
+    "birthday": "1957-25-04",
+    "ip": "136.179.134.141",
+    "foo": "bar",
+    "profile": {
+        "about": "Food world value firm. Resource discuss really claim once agent. Just Democrat front owner art catch camera.",
+        "bio": "Third deal at write actually eye. Especially at school agent spring.\nAgent network wide next half yourself project. Yard business ten far president."
+    },
+    "currency": [
+        "SYP",
+        "Syrian pound"
+    ]
+}
