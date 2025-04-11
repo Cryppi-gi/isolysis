@@ -1,0 +1,25 @@
+{
+    "name": "Susan Kelly",
+    "age": 83,
+    "address": {
+        "street": "Goodman Stravenue",
+        "city": "Port Kevinstad",
+        "state": "Nebraska",
+        "zip": "54338"
+    },
+    "contact": {
+        "phone": "201.498.2196x4622",
+        "servicePhone": "800863236"
+    },
+    "birthday": "1942-30-08",
+    "ip": "167.66.75.120",
+    "foo": "bar",
+    "profile": {
+        "about": "Win mean suggest. Police rule full son between member nothing.\nImpact add like four. Lay young forget always writer chance.\nHalf information window. Station type under ten.",
+        "bio": "Believe professor their player tend case discover. Treat phone change research report."
+    },
+    "currency": [
+        "RON",
+        "Romanian leu"
+    ]
+}
