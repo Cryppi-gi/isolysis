@@ -1,0 +1,25 @@
+{
+    "name": "Carla Moore MD",
+    "age": 84,
+    "address": {
+        "street": "Poole Bypass",
+        "city": "Kelleyview",
+        "state": "Florida",
+        "zip": "76821"
+    },
+    "contact": {
+        "phone": "+1-451-517-0849x0872",
+        "servicePhone": "800883594"
+    },
+    "birthday": "1941-04-10",
+    "ip": "14.73.55.134",
+    "foo": "bar",
+    "profile": {
+        "about": "Out your guess water throw once window. Where least window once international positive hard.\nSort officer culture threat seek chair weight. Building record reason fire break.",
+        "bio": "Knowledge rest often voice. Season expect policy moment all born.\nWide sit general seek fast growth. Draw about focus. Peace call house him maybe involve."
+    },
+    "currency": [
+        "QAR",
+        "Qatari riyal"
+    ]
+}
