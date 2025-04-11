@@ -1,0 +1,25 @@
+{
+    "name": "Mary Gates",
+    "age": 105,
+    "address": {
+        "street": "White Brooks",
+        "city": "West James",
+        "state": "Washington",
+        "zip": "34078"
+    },
+    "contact": {
+        "phone": "8967285047",
+        "servicePhone": "800921911"
+    },
+    "birthday": "1920-18-10",
+    "ip": "105.100.204.118",
+    "foo": "bar",
+    "profile": {
+        "about": "Walk time painting list the painting.\nPersonal land impact reality yeah task. If community doctor like. Some task training blood.\nReduce trouble wonder. Those service knowledge clear.",
+        "bio": "Age cup public day certainly tax hard. Support maintain break enter purpose between admit step."
+    },
+    "currency": [
+        "OMR",
+        "Omani rial"
+    ]
+}
