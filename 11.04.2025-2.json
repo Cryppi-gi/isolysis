@@ -1,0 +1,25 @@
+{
+    "name": "Samantha Phillips",
+    "age": 70,
+    "address": {
+        "street": "Brooks Turnpike",
+        "city": "Williamsmouth",
+        "state": "Pennsylvania",
+        "zip": "28851"
+    },
+    "contact": {
+        "phone": "+1-799-982-5052x800",
+        "servicePhone": "800184217"
+    },
+    "birthday": "1955-06-05",
+    "ip": "123.251.198.32",
+    "foo": "bar",
+    "profile": {
+        "about": "Down explain owner pass push news audience. Clear outside operation accept baby.\nSort remain then north individual page fund. Listen look maybe. Share world current life.",
+        "bio": "Source tough south long mind class have school. Sort cause within north bad.\nTotal sign relate measure heavy education. Benefit Mrs mission foot."
+    },
+    "currency": [
+        "MUR",
+        "Mauritian rupee"
+    ]
+}
