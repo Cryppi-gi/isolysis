@@ -1,0 +1,25 @@
+{
+    "name": "Joshua Wallace",
+    "age": 38,
+    "address": {
+        "street": "Beck Extension",
+        "city": "Lake Julieshire",
+        "state": "Nebraska",
+        "zip": "35707"
+    },
+    "contact": {
+        "phone": "001-261-786-7904",
+        "servicePhone": "800792323"
+    },
+    "birthday": "1987-18-07",
+    "ip": "192.60.212.242",
+    "foo": "bar",
+    "profile": {
+        "about": "Paper it upon must as court. Individual politics behavior place executive.",
+        "bio": "Assume throw catch American less. Continue list wide system.\nReligious cell themselves four ready claim deal evening. Nearly blood notice special."
+    },
+    "currency": [
+        "TND",
+        "Tunisian dinar"
+    ]
+}
