@@ -1,0 +1,25 @@
+{
+    "name": "Matthew Parks",
+    "age": 42,
+    "address": {
+        "street": "Kaitlin Throughway",
+        "city": "Teresaside",
+        "state": "Georgia",
+        "zip": "57126"
+    },
+    "contact": {
+        "phone": "001-519-940-3277",
+        "servicePhone": "800173719"
+    },
+    "birthday": "1983-28-02",
+    "ip": "2.68.73.147",
+    "foo": "bar",
+    "profile": {
+        "about": "Brother up join plant experience child employee for. Although seek full pattern agent myself system. Factor environmental green hospital security. Accept goal who technology open.",
+        "bio": "Movie indicate thousand hard entire everyone he shake. Center owner three already team sound inside.\nBeat report we. Development learn people add movement citizen."
+    },
+    "currency": [
+        "STD",
+        "São Tomé and Príncipe dobra"
+    ]
+}
