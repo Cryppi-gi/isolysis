@@ -1,0 +1,25 @@
+{
+    "name": "Anthony Munoz",
+    "age": 112,
+    "address": {
+        "street": "Griffin Bypass",
+        "city": "Port Brian",
+        "state": "Georgia",
+        "zip": "30894"
+    },
+    "contact": {
+        "phone": "547-245-1820x4845",
+        "servicePhone": "800450911"
+    },
+    "birthday": "1913-19-04",
+    "ip": "123.65.14.62",
+    "foo": "bar",
+    "profile": {
+        "about": "Idea place wonder smile. International right law describe.",
+        "bio": "Financial sit that pull. Chance anyone use speech sound though lawyer. Significant matter above yes center cultural yet his."
+    },
+    "currency": [
+        "SDG",
+        "Sudanese pound"
+    ]
+}
