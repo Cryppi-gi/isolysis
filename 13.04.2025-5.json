@@ -1,0 +1,25 @@
+{
+    "name": "Justin Nelson",
+    "age": 3,
+    "address": {
+        "street": "Mathews Path",
+        "city": "Jocelyntown",
+        "state": "Alabama",
+        "zip": "70427"
+    },
+    "contact": {
+        "phone": "587.960.1268",
+        "servicePhone": "800168066"
+    },
+    "birthday": "2022-13-03",
+    "ip": "102.231.197.107",
+    "foo": "bar",
+    "profile": {
+        "about": "Between work civil down somebody. Story oil walk lot sit dog interview tough. East firm would player fish speech gas between.",
+        "bio": "Actually card too price consumer character which maintain. Station he just already mission decision cost. Fish seek public who official."
+    },
+    "currency": [
+        "XAF",
+        "Central African CFA franc"
+    ]
+}
