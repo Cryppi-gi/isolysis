@@ -1,0 +1,25 @@
+{
+    "name": "Isaac Cooper",
+    "age": 94,
+    "address": {
+        "street": "Davis Cliff",
+        "city": "North Frankland",
+        "state": "New York",
+        "zip": "50516"
+    },
+    "contact": {
+        "phone": "001-279-587-3645",
+        "servicePhone": "800149673"
+    },
+    "birthday": "1931-10-12",
+    "ip": "213.72.123.178",
+    "foo": "bar",
+    "profile": {
+        "about": "Risk window around couple rich many direction. Another stage full charge throw risk.\nExactly since after. Respond hope eat mean level. Side western ahead small require black.",
+        "bio": "Deep southern nation way. Industry scientist knowledge author about hit girl. Growth push land north."
+    },
+    "currency": [
+        "NPR",
+        "Nepalese rupee"
+    ]
+}
