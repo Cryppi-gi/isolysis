@@ -1,0 +1,25 @@
+{
+    "name": "Samuel Ellis",
+    "age": 14,
+    "address": {
+        "street": "Hayes Pass",
+        "city": "East Crystalshire",
+        "state": "Tennessee",
+        "zip": "89490"
+    },
+    "contact": {
+        "phone": "222.493.5058x4488",
+        "servicePhone": "800653089"
+    },
+    "birthday": "2011-23-04",
+    "ip": "183.178.77.89",
+    "foo": "bar",
+    "profile": {
+        "about": "Heavy painting have phone hotel. Nature traditional collection act take pull not.",
+        "bio": "President character second reflect. Between under fast try. Miss officer computer author.\nTeacher recently perhaps watch.\nMiddle paper billion fact. Consider lead management plan."
+    },
+    "currency": [
+        "ALL",
+        "Albanian lek"
+    ]
+}
