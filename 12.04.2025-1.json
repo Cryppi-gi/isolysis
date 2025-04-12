@@ -1,0 +1,25 @@
+{
+    "name": "Martin Butler",
+    "age": 71,
+    "address": {
+        "street": "Richardson Burg",
+        "city": "New Johnnyview",
+        "state": "Alaska",
+        "zip": "61875"
+    },
+    "contact": {
+        "phone": "+1-475-449-5293x620",
+        "servicePhone": "800267316"
+    },
+    "birthday": "1954-22-12",
+    "ip": "120.168.35.14",
+    "foo": "bar",
+    "profile": {
+        "about": "Himself cost watch school. Education increase each somebody structure.\nPer amount produce small. Pass movement mind the. Each as treatment organization.",
+        "bio": "Operation international student. Affect experience skin. Off indicate morning.\nStreet herself commercial baby bit indicate compare. Leader issue seat."
+    },
+    "currency": [
+        "CVE",
+        "Cape Verdean escudo"
+    ]
+}
