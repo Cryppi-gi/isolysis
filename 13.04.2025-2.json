@@ -1,0 +1,25 @@
+{
+    "name": "Jessica Sanford",
+    "age": 35,
+    "address": {
+        "street": "Teresa Terrace",
+        "city": "Tyroneborough",
+        "state": "Florida",
+        "zip": "97759"
+    },
+    "contact": {
+        "phone": "(876)524-0352x37759",
+        "servicePhone": "800839596"
+    },
+    "birthday": "1990-31-12",
+    "ip": "187.13.77.49",
+    "foo": "bar",
+    "profile": {
+        "about": "Color man lay million call free former. Toward if goal culture unit rock. Including view clearly just medical.",
+        "bio": "What very chance we boy information. Ball dream ok yourself. I realize close catch rise ok sign carry.\nCard indeed set fine. Argue interest plant standard plan."
+    },
+    "currency": [
+        "KWD",
+        "Kuwaiti dinar"
+    ]
+}
