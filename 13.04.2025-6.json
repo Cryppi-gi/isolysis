@@ -1,0 +1,25 @@
+{
+    "name": "David Gates",
+    "age": 43,
+    "address": {
+        "street": "Wanda Square",
+        "city": "South David",
+        "state": "Kentucky",
+        "zip": "77964"
+    },
+    "contact": {
+        "phone": "9269754142",
+        "servicePhone": "800701552"
+    },
+    "birthday": "1982-23-11",
+    "ip": "58.54.26.85",
+    "foo": "bar",
+    "profile": {
+        "about": "Guess with night help scientist data. Short third final amount available brother instead.\nVery certain up take responsibility. Worry around reflect kid grow.",
+        "bio": "Become Mr add hair. Voice art water as forget build. End turn yes most young activity.\nWorry technology time. Instead system pressure manage push test. Full focus example way machine."
+    },
+    "currency": [
+        "INR",
+        "Indian rupee"
+    ]
+}
