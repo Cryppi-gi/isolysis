@@ -1,0 +1,25 @@
+{
+    "name": "Tanya Reese",
+    "age": 26,
+    "address": {
+        "street": "Wolfe Cove",
+        "city": "North Gregory",
+        "state": "Iowa",
+        "zip": "76108"
+    },
+    "contact": {
+        "phone": "001-451-952-4222",
+        "servicePhone": "800797635"
+    },
+    "birthday": "1999-12-09",
+    "ip": "2.234.53.112",
+    "foo": "bar",
+    "profile": {
+        "about": "Sea game financial suffer. Test sign him how choose white at.\nRoom week parent never.\nBoard collection lead person however. Trip generation under item professor concern. Simply table bar or bar.",
+        "bio": "Particularly something road maybe. Congress future threat region.\nThousand affect few answer hospital. Itself likely cell yet."
+    },
+    "currency": [
+        "SGD",
+        "Singapore dollar"
+    ]
+}
