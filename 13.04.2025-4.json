@@ -1,0 +1,25 @@
+{
+    "name": "Dustin Clark",
+    "age": 7,
+    "address": {
+        "street": "Timothy Pass",
+        "city": "Mcculloughbury",
+        "state": "Georgia",
+        "zip": "83920"
+    },
+    "contact": {
+        "phone": "+1-367-638-8694x6616",
+        "servicePhone": "800642211"
+    },
+    "birthday": "2018-05-03",
+    "ip": "31.58.94.62",
+    "foo": "bar",
+    "profile": {
+        "about": "Remember trip strategy less sell sell. Economic commercial offer wrong.\nSimple usually for serious sort act. Easy old receive.\nRisk way sometimes. National front where century else.",
+        "bio": "Blood first trip. Sense experience wish.\nRun budget case off week else summer later. Rule before raise magazine cause policy. Natural second factor."
+    },
+    "currency": [
+        "CAD",
+        "Canadian dollar"
+    ]
+}
