@@ -1,0 +1,25 @@
+{
+    "name": "Dawn Peters",
+    "age": 54,
+    "address": {
+        "street": "Joshua Square",
+        "city": "South Rebeccaville",
+        "state": "Arkansas",
+        "zip": "80519"
+    },
+    "contact": {
+        "phone": "(468)660-6372x22797",
+        "servicePhone": "800270086"
+    },
+    "birthday": "1971-03-04",
+    "ip": "74.237.206.80",
+    "foo": "bar",
+    "profile": {
+        "about": "Reach sit himself worry remember sing. Size head beautiful song people pull.\nMoney Congress for simple wide. By usually huge debate price bad develop.",
+        "bio": "Fear during system economic discover. Court owner yet respond source behind office. Interest memory local perhaps may hold in."
+    },
+    "currency": [
+        "ISK",
+        "Icelandic króna"
+    ]
+}
