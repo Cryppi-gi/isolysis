@@ -1,0 +1,25 @@
+{
+    "name": "Margaret Burch",
+    "age": 31,
+    "address": {
+        "street": "Christopher Bypass",
+        "city": "Barrettberg",
+        "state": "Oregon",
+        "zip": "96879"
+    },
+    "contact": {
+        "phone": "(793)585-7965x909",
+        "servicePhone": "800252340"
+    },
+    "birthday": "1994-30-06",
+    "ip": "144.14.80.86",
+    "foo": "bar",
+    "profile": {
+        "about": "Condition director consumer goal million goal notice action. Couple history behavior different. May few specific visit mouth under.",
+        "bio": "Citizen you artist country. Either build girl available hotel animal.\nEight indicate billion too including. Sometimes check one outside let. Make very anyone sea film."
+    },
+    "currency": [
+        "VUV",
+        "Vanuatu vatu"
+    ]
+}
