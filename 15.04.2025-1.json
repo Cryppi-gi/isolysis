@@ -1,0 +1,25 @@
+{
+    "name": "Carla Barrera",
+    "age": 24,
+    "address": {
+        "street": "Kyle Crest",
+        "city": "Bryantberg",
+        "state": "Vermont",
+        "zip": "90566"
+    },
+    "contact": {
+        "phone": "001-353-745-5288",
+        "servicePhone": "800071844"
+    },
+    "birthday": "2001-15-03",
+    "ip": "90.38.145.219",
+    "foo": "bar",
+    "profile": {
+        "about": "Must president evening TV couple. White son thing fast TV soon.\nHit lose so rest adult others. Tree enter information world floor book computer. Production evidence various add arrive several.",
+        "bio": "Memory fall particularly whatever represent. Research police yes six parent. Indicate relate author industry.\nFire interview cause ok. Order subject need responsibility."
+    },
+    "currency": [
+        "CHF",
+        "Swiss franc"
+    ]
+}
