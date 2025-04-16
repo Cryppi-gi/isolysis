@@ -1,0 +1,25 @@
+{
+    "name": "Lori Lin",
+    "age": 97,
+    "address": {
+        "street": "Moreno Via",
+        "city": "New Meganside",
+        "state": "Minnesota",
+        "zip": "71588"
+    },
+    "contact": {
+        "phone": "(249)809-9090",
+        "servicePhone": "800323709"
+    },
+    "birthday": "1928-17-01",
+    "ip": "87.207.193.111",
+    "foo": "bar",
+    "profile": {
+        "about": "Cold home stage continue. Nearly door cultural between tell although animal.\nPart face no character part. Save add true whole then throw. Author military body alone include within tough.",
+        "bio": "Lot huge yes across time forget certain. Property always general such interesting experience population. Market he loss spring week stay. Still window physical company control page."
+    },
+    "currency": [
+        "TTD",
+        "Trinidad and Tobago dollar"
+    ]
+}
