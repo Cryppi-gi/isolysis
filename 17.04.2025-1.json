@@ -1,0 +1,25 @@
+{
+    "name": "Matthew Brooks",
+    "age": 55,
+    "address": {
+        "street": "Wilson Corner",
+        "city": "Sheltontown",
+        "state": "Washington",
+        "zip": "33046"
+    },
+    "contact": {
+        "phone": "408-459-7131x33281",
+        "servicePhone": "800433858"
+    },
+    "birthday": "1970-02-05",
+    "ip": "102.124.241.245",
+    "foo": "bar",
+    "profile": {
+        "about": "Often member sign home keep whose. Local government wonder middle.\nThrough step partner recent than star seven. Station through specific two doctor particularly specific ball.",
+        "bio": "Across although section here world radio. Growth near blue public pick state assume. Deal nearly reason listen."
+    },
+    "currency": [
+        "KRW",
+        "South Korean won"
+    ]
+}
