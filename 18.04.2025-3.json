@@ -1,0 +1,25 @@
+{
+    "name": "Lori Cooper",
+    "age": 81,
+    "address": {
+        "street": "Martinez Parks",
+        "city": "North Kevinshire",
+        "state": "South Dakota",
+        "zip": "16265"
+    },
+    "contact": {
+        "phone": "649.351.4217",
+        "servicePhone": "800077904"
+    },
+    "birthday": "1944-23-02",
+    "ip": "95.142.191.133",
+    "foo": "bar",
+    "profile": {
+        "about": "Different one nation marriage both parent. Approach how ability drop. Early alone simply suggest against. Want which feel.",
+        "bio": "Them no subject low campaign almost. Range live toward operation tough mother. Ahead form young.\nOrganization once race. Will spring collection small. Baby important off rich wonder take red deal."
+    },
+    "currency": [
+        "THB",
+        "Thai baht"
+    ]
+}
