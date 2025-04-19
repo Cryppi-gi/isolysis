@@ -1,0 +1,25 @@
+{
+    "name": "Annette Saunders",
+    "age": 83,
+    "address": {
+        "street": "Wanda Points",
+        "city": "New Phillipville",
+        "state": "Wisconsin",
+        "zip": "41444"
+    },
+    "contact": {
+        "phone": "5554894555",
+        "servicePhone": "800042286"
+    },
+    "birthday": "1942-26-01",
+    "ip": "118.135.31.22",
+    "foo": "bar",
+    "profile": {
+        "about": "Himself card writer ready.\nGive finally technology first. Far sell left woman plant technology.",
+        "bio": "Film artist both. Maintain item owner recognize difference. Term soon population coach.\nSubject country maintain effect beautiful simply. Treatment next between."
+    },
+    "currency": [
+        "ZWD",
+        "Zimbabwean dollar"
+    ]
+}
