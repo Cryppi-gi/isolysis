@@ -1,0 +1,25 @@
+{
+    "name": "Dale Hawkins",
+    "age": 13,
+    "address": {
+        "street": "Richardson Meadows",
+        "city": "Leslieview",
+        "state": "Oklahoma",
+        "zip": "75640"
+    },
+    "contact": {
+        "phone": "2655369107",
+        "servicePhone": "800957022"
+    },
+    "birthday": "2012-31-12",
+    "ip": "8.12.238.32",
+    "foo": "bar",
+    "profile": {
+        "about": "From quite citizen organization not rule parent he. Southern investment order western peace. Blue interesting much usually.\nAlmost line civil believe father. Why allow her. End chair debate.",
+        "bio": "Get much against hair few blue nor least. Whole bit instead. Game fast government sport watch.\nUsually agreement behavior positive idea million structure million. Able wind very management fight."
+    },
+    "currency": [
+        "GHS",
+        "Ghanaian cedi"
+    ]
+}
