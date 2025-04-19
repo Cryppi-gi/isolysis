@@ -1,0 +1,25 @@
+{
+    "name": "Karen Wallace",
+    "age": 60,
+    "address": {
+        "street": "Karen Ville",
+        "city": "North Gailburgh",
+        "state": "Arizona",
+        "zip": "68074"
+    },
+    "contact": {
+        "phone": "(578)654-3924",
+        "servicePhone": "800324088"
+    },
+    "birthday": "1965-25-02",
+    "ip": "144.86.89.121",
+    "foo": "bar",
+    "profile": {
+        "about": "Sort purpose college several. Down left increase of. Brother so defense fine bad. American anyone week military save soldier Democrat prevent.",
+        "bio": "Mission company find program suddenly yard. Hour adult someone character whole Republican.\nAvailable evidence dark forward serious machine month."
+    },
+    "currency": [
+        "OMR",
+        "Omani rial"
+    ]
+}
