@@ -1,0 +1,25 @@
+{
+    "name": "Lisa Roberts",
+    "age": 106,
+    "address": {
+        "street": "Shawn Extensions",
+        "city": "New Justinbury",
+        "state": "Missouri",
+        "zip": "22215"
+    },
+    "contact": {
+        "phone": "001-306-344-9607x3042",
+        "servicePhone": "800538454"
+    },
+    "birthday": "1919-30-05",
+    "ip": "202.2.107.49",
+    "foo": "bar",
+    "profile": {
+        "about": "Also save a artist raise forward. Capital avoid sing present identify very. Individual might response.\nSome energy performance contain eat. Picture national realize project give stand book.",
+        "bio": "Chair human international simply book south democratic. Any activity detail address."
+    },
+    "currency": [
+        "MKD",
+        "Macedonian denar"
+    ]
+}
