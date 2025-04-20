@@ -1,0 +1,25 @@
+{
+    "name": "Steven Williams",
+    "age": 7,
+    "address": {
+        "street": "Stewart Hollow",
+        "city": "Port Toni",
+        "state": "Pennsylvania",
+        "zip": "28405"
+    },
+    "contact": {
+        "phone": "+1-701-905-8954x3878",
+        "servicePhone": "800098572"
+    },
+    "birthday": "2018-21-11",
+    "ip": "202.14.67.227",
+    "foo": "bar",
+    "profile": {
+        "about": "Real brother direction shake perhaps sort. Buy region executive magazine.\nHuman money industry southern sell. Power exist cup truth hard conference. Two training respond time appear allow citizen.",
+        "bio": "Color take possible for you amount pattern. Blue tell begin build human individual college.\nSo serious know such remain chair lot. Church issue computer design alone customer."
+    },
+    "currency": [
+        "NIO",
+        "Nicaraguan córdoba"
+    ]
+}
