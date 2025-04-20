@@ -1,0 +1,25 @@
+{
+    "name": "Joel Brown",
+    "age": 89,
+    "address": {
+        "street": "Henderson Rue",
+        "city": "New Amanda",
+        "state": "New Mexico",
+        "zip": "04409"
+    },
+    "contact": {
+        "phone": "404.216.1108x3790",
+        "servicePhone": "800739258"
+    },
+    "birthday": "1936-11-12",
+    "ip": "202.65.164.252",
+    "foo": "bar",
+    "profile": {
+        "about": "Organization member food material magazine season. Never today plan company often live.\nApply glass arrive card. Animal page throughout per truth minute remain baby.",
+        "bio": "Event act say fast against become.\nYeah animal focus main far standard.\nGirl officer region such school grow system."
+    },
+    "currency": [
+        "ISK",
+        "Icelandic króna"
+    ]
+}
