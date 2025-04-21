@@ -1,0 +1,25 @@
+{
+    "name": "Cheryl West",
+    "age": 49,
+    "address": {
+        "street": "Morgan Turnpike",
+        "city": "Lake Reginald",
+        "state": "Ohio",
+        "zip": "63722"
+    },
+    "contact": {
+        "phone": "945.613.1893x8380",
+        "servicePhone": "800377639"
+    },
+    "birthday": "1976-29-02",
+    "ip": "35.212.112.253",
+    "foo": "bar",
+    "profile": {
+        "about": "Military TV education including claim test. Down prepare hope trade medical organization specific.\nTeam early tonight former better.",
+        "bio": "Already subject with such must listen. Training kid leg ahead top meet table both. Explain book government college subject."
+    },
+    "currency": [
+        "KRW",
+        "South Korean won"
+    ]
+}
