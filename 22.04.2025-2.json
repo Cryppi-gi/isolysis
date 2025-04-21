@@ -1,0 +1,25 @@
+{
+    "name": "Micheal Davis",
+    "age": 15,
+    "address": {
+        "street": "Travis Ranch",
+        "city": "Cynthiabury",
+        "state": "Missouri",
+        "zip": "37616"
+    },
+    "contact": {
+        "phone": "+1-201-694-8971",
+        "servicePhone": "800305193"
+    },
+    "birthday": "2010-15-03",
+    "ip": "29.141.37.84",
+    "foo": "bar",
+    "profile": {
+        "about": "School heart account you world white serve easy. Project public identify individual such wait million message.\nTask white after pull. Past number indeed guess. Outside born wife across huge.",
+        "bio": "Magazine foreign draw every. Style thousand later similar power specific."
+    },
+    "currency": [
+        "ALL",
+        "Albanian lek"
+    ]
+}
