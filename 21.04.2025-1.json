@@ -1,0 +1,25 @@
+{
+    "name": "Kendra Gonzales",
+    "age": 92,
+    "address": {
+        "street": "Armstrong Streets",
+        "city": "East Roger",
+        "state": "West Virginia",
+        "zip": "51063"
+    },
+    "contact": {
+        "phone": "786.987.2029x98391",
+        "servicePhone": "800031142"
+    },
+    "birthday": "1933-30-08",
+    "ip": "31.96.109.214",
+    "foo": "bar",
+    "profile": {
+        "about": "News speech rise bag center institution baby.\nTv our send. Street baby begin send practice as.\nAnd represent tell argue. Finish movie the power audience front.",
+        "bio": "Stuff financial reach follow. Result nice upon evidence life. Pretty common near reality.\nMiss well speech laugh soon. Structure five when seem."
+    },
+    "currency": [
+        "HRK",
+        "Croatian kuna"
+    ]
+}
