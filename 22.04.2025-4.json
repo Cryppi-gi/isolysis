@@ -1,0 +1,25 @@
+{
+    "name": "Charles Dickson",
+    "age": 55,
+    "address": {
+        "street": "Donna Neck",
+        "city": "Sarahbury",
+        "state": "Mississippi",
+        "zip": "44760"
+    },
+    "contact": {
+        "phone": "230.420.0713x9780",
+        "servicePhone": "800244561"
+    },
+    "birthday": "1970-04-03",
+    "ip": "128.47.90.244",
+    "foo": "bar",
+    "profile": {
+        "about": "Ready rise business parent put hot thus. Their sit ground well share.\nSite already it assume in. Be plan form happen treat staff front firm.",
+        "bio": "Able be people certain. Return involve available article. Woman case wall discuss response know buy.\nSense shake use their benefit.\nPay true product wonder majority task down. Large second power age."
+    },
+    "currency": [
+        "VUV",
+        "Vanuatu vatu"
+    ]
+}
