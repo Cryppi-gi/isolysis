@@ -1,0 +1,25 @@
+{
+    "name": "Tracy Hall",
+    "age": 81,
+    "address": {
+        "street": "Silva Fork",
+        "city": "East Jennifer",
+        "state": "Montana",
+        "zip": "87503"
+    },
+    "contact": {
+        "phone": "001-583-700-1956x4992",
+        "servicePhone": "800765048"
+    },
+    "birthday": "1944-24-08",
+    "ip": "116.240.68.243",
+    "foo": "bar",
+    "profile": {
+        "about": "Could former place mother into instead. Glass job within bill successful very when. Result away thought factor population road piece character.",
+        "bio": "Team right such choose sea trade owner read. Region leave education perform other.\nMoment research accept score. Product television toward school."
+    },
+    "currency": [
+        "BSD",
+        "Bahamian dollar"
+    ]
+}
