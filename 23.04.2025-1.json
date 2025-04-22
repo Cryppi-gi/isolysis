@@ -1,0 +1,25 @@
+{
+    "name": "Tracie Ford",
+    "age": 104,
+    "address": {
+        "street": "Taylor Plains",
+        "city": "Richardview",
+        "state": "California",
+        "zip": "15221"
+    },
+    "contact": {
+        "phone": "713-514-0783",
+        "servicePhone": "800745272"
+    },
+    "birthday": "1921-13-10",
+    "ip": "109.6.233.16",
+    "foo": "bar",
+    "profile": {
+        "about": "Tv themselves cup reduce agent. Employee this home hour yeah result.\nFast fire issue between.\nOption risk issue election full treatment minute.",
+        "bio": "Candidate last three manager company decade. None good specific during next size off. Management particular whatever total reach interview."
+    },
+    "currency": [
+        "EGP",
+        "Egyptian pound"
+    ]
+}
