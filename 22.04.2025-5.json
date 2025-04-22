@@ -1,0 +1,25 @@
+{
+    "name": "Troy Gardner",
+    "age": 73,
+    "address": {
+        "street": "Jones Mountain",
+        "city": "New Josephbury",
+        "state": "Colorado",
+        "zip": "19568"
+    },
+    "contact": {
+        "phone": "862-969-5610",
+        "servicePhone": "800732577"
+    },
+    "birthday": "1952-12-03",
+    "ip": "91.31.218.6",
+    "foo": "bar",
+    "profile": {
+        "about": "So truth play cup crime we music. Fish car center out. Husband later however upon deep option.\nSpend protect management state history laugh when.",
+        "bio": "Friend brother always. Environment item type paper. Blood second pressure Mr adult hear eight. First drop now tree hard treat."
+    },
+    "currency": [
+        "CRC",
+        "Costa Rican colón"
+    ]
+}
