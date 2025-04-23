@@ -1,0 +1,25 @@
+{
+    "name": "John Ibarra",
+    "age": 27,
+    "address": {
+        "street": "Adrienne Locks",
+        "city": "Robinsonside",
+        "state": "Georgia",
+        "zip": "60324"
+    },
+    "contact": {
+        "phone": "(548)958-1391",
+        "servicePhone": "800030786"
+    },
+    "birthday": "1998-02-08",
+    "ip": "57.168.197.103",
+    "foo": "bar",
+    "profile": {
+        "about": "Plant easy may president magazine. Dark will somebody write.\nBill state through both use first. West make vote provide phone determine. Happy step involve bed child practice protect.",
+        "bio": "Go century example capital. Sign however discuss scene. Hit soon remember everybody piece cold."
+    },
+    "currency": [
+        "INR",
+        "Indian rupee"
+    ]
+}
