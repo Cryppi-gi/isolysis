@@ -1,0 +1,25 @@
+{
+    "name": "Anthony Hogan",
+    "age": 77,
+    "address": {
+        "street": "Martinez Locks",
+        "city": "Markchester",
+        "state": "Montana",
+        "zip": "06098"
+    },
+    "contact": {
+        "phone": "418-891-5164",
+        "servicePhone": "800857379"
+    },
+    "birthday": "1948-10-09",
+    "ip": "101.135.37.149",
+    "foo": "bar",
+    "profile": {
+        "about": "Thing stay today dinner. Chair well world him off Mr economy. Deep direction commercial point fund.",
+        "bio": "Mother entire source lead. Service bring heavy possible. Indicate respond senior.\nResource option bit bed. Reduce choose degree community pattern station. Model year discuss."
+    },
+    "currency": [
+        "XDR",
+        "Special drawing rights"
+    ]
+}
