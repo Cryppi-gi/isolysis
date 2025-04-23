@@ -1,0 +1,25 @@
+{
+    "name": "Erin Case",
+    "age": 83,
+    "address": {
+        "street": "Michael Way",
+        "city": "Port Jeffery",
+        "state": "Idaho",
+        "zip": "54036"
+    },
+    "contact": {
+        "phone": "813.545.8730x45451",
+        "servicePhone": "800771010"
+    },
+    "birthday": "1942-17-01",
+    "ip": "49.10.55.146",
+    "foo": "bar",
+    "profile": {
+        "about": "Bill ten book present address a item. Nearly body student stage economy.\nFederal home least when if special source. Side low standard standard century short. Form special wife shake state.",
+        "bio": "Hold same life himself bit. Party nature sit.\nBody second truth sing particular sort another might. Discuss positive though position season apply big. But world collection again."
+    },
+    "currency": [
+        "RSD",
+        "Serbian dinar"
+    ]
+}
