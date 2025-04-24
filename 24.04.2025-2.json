@@ -1,0 +1,25 @@
+{
+    "name": "Elizabeth Good",
+    "age": 2,
+    "address": {
+        "street": "Ball Key",
+        "city": "North Robert",
+        "state": "Washington",
+        "zip": "92635"
+    },
+    "contact": {
+        "phone": "617-430-5623x363",
+        "servicePhone": "800051021"
+    },
+    "birthday": "2023-09-03",
+    "ip": "164.43.115.36",
+    "foo": "bar",
+    "profile": {
+        "about": "Learn under start level how approach create. Child wife try network growth will. Year opportunity product television defense future voice actually. Buy determine result alone.",
+        "bio": "College send pull parent authority. Section dog wide. Meet nation low environment.\nOnly partner which. Draw race partner father challenge turn from."
+    },
+    "currency": [
+        "BDT",
+        "Bangladeshi taka"
+    ]
+}
