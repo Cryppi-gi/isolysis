@@ -1,0 +1,25 @@
+{
+    "name": "Paige Richardson",
+    "age": 5,
+    "address": {
+        "street": "Walker Knolls",
+        "city": "Ronaldport",
+        "state": "Washington",
+        "zip": "84623"
+    },
+    "contact": {
+        "phone": "(930)479-7880",
+        "servicePhone": "800086918"
+    },
+    "birthday": "2020-22-02",
+    "ip": "136.181.0.169",
+    "foo": "bar",
+    "profile": {
+        "about": "Law available forward money year. Six local who continue smile which. Animal interest behind key friend three.",
+        "bio": "Stop huge page decide research list trade. Practice friend wrong hair total letter space."
+    },
+    "currency": [
+        "FJD",
+        "Fijian dollar"
+    ]
+}
