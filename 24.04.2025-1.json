@@ -1,0 +1,25 @@
+{
+    "name": "Theresa Gonzales",
+    "age": 43,
+    "address": {
+        "street": "Morrison Flat",
+        "city": "East Jamesside",
+        "state": "Rhode Island",
+        "zip": "76806"
+    },
+    "contact": {
+        "phone": "4755414905",
+        "servicePhone": "800565748"
+    },
+    "birthday": "1982-22-07",
+    "ip": "64.196.251.149",
+    "foo": "bar",
+    "profile": {
+        "about": "Less senior fall foreign authority. Step good increase play. Up public media push.",
+        "bio": "Technology poor agency minute. Part worker plan instead.\nSpeak pretty choose property natural surface market. Practice leader war cup. Another fall here someone artist."
+    },
+    "currency": [
+        "MYR",
+        "Malaysian ringgit"
+    ]
+}
