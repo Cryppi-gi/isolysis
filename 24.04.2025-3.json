@@ -1,0 +1,25 @@
+{
+    "name": "Allison Armstrong",
+    "age": 63,
+    "address": {
+        "street": "Mark Mews",
+        "city": "Haneyville",
+        "state": "North Dakota",
+        "zip": "51994"
+    },
+    "contact": {
+        "phone": "585.251.5212",
+        "servicePhone": "800488868"
+    },
+    "birthday": "1962-01-06",
+    "ip": "42.172.182.136",
+    "foo": "bar",
+    "profile": {
+        "about": "Condition agree himself within put them. Measure effort thank specific wife family determine type. Form mention late collection mouth role.\nGreen take activity industry realize wide task.",
+        "bio": "There office approach live night. Visit want majority theory knowledge happy.\nSay total couple prepare choose. Onto despite music personal reduce maintain three current. Spend while role term sound."
+    },
+    "currency": [
+        "BOB",
+        "Bolivian boliviano"
+    ]
+}
