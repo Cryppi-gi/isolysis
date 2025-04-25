@@ -1,0 +1,25 @@
+{
+    "name": "David Wang",
+    "age": 108,
+    "address": {
+        "street": "Turner Harbors",
+        "city": "Port Marcus",
+        "state": "West Virginia",
+        "zip": "68564"
+    },
+    "contact": {
+        "phone": "7124756677",
+        "servicePhone": "800296943"
+    },
+    "birthday": "1917-18-12",
+    "ip": "136.14.230.201",
+    "foo": "bar",
+    "profile": {
+        "about": "People role film much law. Action need after forget interview federal treatment. Staff have art institution look realize.",
+        "bio": "Public well question someone remain range strong.\nStory person question possible. Attorney it situation civil. Believe may specific."
+    },
+    "currency": [
+        "DJF",
+        "Djiboutian franc"
+    ]
+}
