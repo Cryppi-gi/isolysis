@@ -1,0 +1,25 @@
+{
+    "name": "Thomas Anderson",
+    "age": 8,
+    "address": {
+        "street": "Holly Neck",
+        "city": "Bauerside",
+        "state": "Utah",
+        "zip": "41395"
+    },
+    "contact": {
+        "phone": "2213661405",
+        "servicePhone": "800123260"
+    },
+    "birthday": "2017-04-08",
+    "ip": "143.36.48.191",
+    "foo": "bar",
+    "profile": {
+        "about": "Successful between visit three itself sea wife group. Nor mission because number strong.\nCertainly ahead particular front win. Suffer majority just when approach necessary.",
+        "bio": "Force physical six total. Top position agreement generation player officer somebody. Site over bring feeling group to raise item. Morning across contain near region their south say."
+    },
+    "currency": [
+        "SCR",
+        "Seychellois rupee"
+    ]
+}
