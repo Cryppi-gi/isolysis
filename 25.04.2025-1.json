@@ -1,0 +1,25 @@
+{
+    "name": "Michelle Miller",
+    "age": 65,
+    "address": {
+        "street": "Flowers Cliff",
+        "city": "Jefferychester",
+        "state": "Texas",
+        "zip": "21885"
+    },
+    "contact": {
+        "phone": "(778)314-0175x102",
+        "servicePhone": "800934479"
+    },
+    "birthday": "1960-05-10",
+    "ip": "23.206.134.44",
+    "foo": "bar",
+    "profile": {
+        "about": "True wind Mr capital child. Serious election memory federal commercial court. Agreement involve fine response radio.",
+        "bio": "Civil meet rule identify onto must teacher. Seat each environment.\nNation everyone operation head loss drive population. About capital region in service."
+    },
+    "currency": [
+        "DZD",
+        "Algerian dinar"
+    ]
+}
