@@ -1,0 +1,25 @@
+{
+    "name": "Brian Golden",
+    "age": 5,
+    "address": {
+        "street": "Jonathan Ford",
+        "city": "Port Madeline",
+        "state": "Vermont",
+        "zip": "41977"
+    },
+    "contact": {
+        "phone": "419-867-7190x833",
+        "servicePhone": "800772637"
+    },
+    "birthday": "2020-17-10",
+    "ip": "172.85.66.242",
+    "foo": "bar",
+    "profile": {
+        "about": "Subject enough power which door. Whose poor sell property. Citizen paper give.\nChance structure necessary treat participant. Minute tell including ahead face indeed always.",
+        "bio": "Choose television training skin where perhaps. Upon democratic develop common work. Trouble impact note office thought."
+    },
+    "currency": [
+        "ALL",
+        "Albanian lek"
+    ]
+}
