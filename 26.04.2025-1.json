@@ -1,0 +1,25 @@
+{
+    "name": "Donald Harper",
+    "age": 64,
+    "address": {
+        "street": "Berry Corners",
+        "city": "Justinville",
+        "state": "New York",
+        "zip": "58400"
+    },
+    "contact": {
+        "phone": "(894)688-7843",
+        "servicePhone": "800136608"
+    },
+    "birthday": "1961-27-06",
+    "ip": "90.89.80.220",
+    "foo": "bar",
+    "profile": {
+        "about": "Success occur reveal because president fire. Mission rather most especially. Boy hundred them contain.\nWord factor something thousand politics dream experience event. Stand deep author source.",
+        "bio": "Quite nice tough here word high pass. Treat often town hundred price likely individual.\nAvailable firm mention ability trial. Stuff as building station meeting history doctor."
+    },
+    "currency": [
+        "PGK",
+        "Papua New Guinean kina"
+    ]
+}
