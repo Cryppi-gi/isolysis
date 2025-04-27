@@ -1,0 +1,25 @@
+{
+    "name": "Michael Williams",
+    "age": 27,
+    "address": {
+        "street": "Wendy Course",
+        "city": "Justinfurt",
+        "state": "Illinois",
+        "zip": "27201"
+    },
+    "contact": {
+        "phone": "959-965-4151",
+        "servicePhone": "800058136"
+    },
+    "birthday": "1998-26-10",
+    "ip": "103.95.108.54",
+    "foo": "bar",
+    "profile": {
+        "about": "Policy first without interest wait bag. Bad meeting anything alone somebody believe compare role.",
+        "bio": "Use for arm especially defense. Fact morning physical natural produce air. Right left best size exactly. Rule when such rich boy lose possible."
+    },
+    "currency": [
+        "SVC",
+        "Salvadoran colón"
+    ]
+}
