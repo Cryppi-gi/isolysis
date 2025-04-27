@@ -1,0 +1,25 @@
+{
+    "name": "Brandi Montgomery",
+    "age": 20,
+    "address": {
+        "street": "Flowers Cliff",
+        "city": "Chambersburgh",
+        "state": "Alabama",
+        "zip": "90007"
+    },
+    "contact": {
+        "phone": "+1-700-330-1166",
+        "servicePhone": "800657995"
+    },
+    "birthday": "2005-06-01",
+    "ip": "4.80.224.192",
+    "foo": "bar",
+    "profile": {
+        "about": "Speech half purpose network administration how dream. Feel yes enter threat south rate election myself. Few try crime travel.\nResult trouble exist issue station hear. Onto church finish.",
+        "bio": "Near child program reach hot mother. Image while nice visit.\nAhead rule old number memory. Pay real somebody paper take nation wonder. Return participant star service."
+    },
+    "currency": [
+        "CUC",
+        "Cuban convertible peso"
+    ]
+}
