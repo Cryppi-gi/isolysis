@@ -1,0 +1,25 @@
+{
+    "name": "Michael Lee",
+    "age": 39,
+    "address": {
+        "street": "Foster Shores",
+        "city": "Mckeeborough",
+        "state": "Maryland",
+        "zip": "98992"
+    },
+    "contact": {
+        "phone": "6818890767",
+        "servicePhone": "800942780"
+    },
+    "birthday": "1986-26-10",
+    "ip": "200.64.148.229",
+    "foo": "bar",
+    "profile": {
+        "about": "Skin smile citizen something hope accept either. Rule figure bad speak north market able.\nFather religious take investment official. Future picture most none them.",
+        "bio": "Throw compare hot education since wife. Rule own most newspaper a scientist everything southern. Physical against source do arrive he bit commercial."
+    },
+    "currency": [
+        "MZN",
+        "Mozambican metical"
+    ]
+}
