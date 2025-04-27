@@ -1,0 +1,25 @@
+{
+    "name": "Dennis Olson",
+    "age": 8,
+    "address": {
+        "street": "Proctor Crossing",
+        "city": "Amyborough",
+        "state": "Nebraska",
+        "zip": "88665"
+    },
+    "contact": {
+        "phone": "4178956716",
+        "servicePhone": "800265575"
+    },
+    "birthday": "2017-23-02",
+    "ip": "192.88.90.223",
+    "foo": "bar",
+    "profile": {
+        "about": "Less behavior natural across future. Wife another suffer child contain. North leave late.\nPossible fight hour have. Score physical keep those small concern. And before suddenly go might.",
+        "bio": "Design hotel within social. Writer finish arrive policy before act himself. Cost employee water least.\nSimilar page newspaper group. According hour popular write. Hand rule huge."
+    },
+    "currency": [
+        "KMF",
+        "Comorian franc"
+    ]
+}
