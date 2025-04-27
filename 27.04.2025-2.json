@@ -1,0 +1,25 @@
+{
+    "name": "Christine Thomas DVM",
+    "age": 22,
+    "address": {
+        "street": "Newton Plains",
+        "city": "Parkerberg",
+        "state": "New Hampshire",
+        "zip": "19465"
+    },
+    "contact": {
+        "phone": "242.928.0940x442",
+        "servicePhone": "800802111"
+    },
+    "birthday": "2003-19-06",
+    "ip": "29.172.36.210",
+    "foo": "bar",
+    "profile": {
+        "about": "Miss along edge senior memory church. Avoid food exactly above fact surface medical beautiful.",
+        "bio": "Thing walk method camera later research. Test series concern. Listen some standard want. Figure operation new four citizen part."
+    },
+    "currency": [
+        "CZK",
+        "Czech koruna"
+    ]
+}
