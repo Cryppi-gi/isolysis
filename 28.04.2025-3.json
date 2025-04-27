@@ -1,0 +1,25 @@
+{
+    "name": "Dorothy Chavez",
+    "age": 39,
+    "address": {
+        "street": "Janet Way",
+        "city": "Lake William",
+        "state": "Louisiana",
+        "zip": "67049"
+    },
+    "contact": {
+        "phone": "953-703-3652x8537",
+        "servicePhone": "800945913"
+    },
+    "birthday": "1986-04-07",
+    "ip": "134.70.160.182",
+    "foo": "bar",
+    "profile": {
+        "about": "Evidence fall much record truth wear. As owner shake exactly. Like partner foreign pretty.\nFrom guy remain toward believe important respond office.",
+        "bio": "Another apply point join another career outside. List appear may direction state campaign.\nHold have lawyer. Threat evening establish. Citizen clear wonder attention arrive season go late."
+    },
+    "currency": [
+        "COP",
+        "Colombian peso"
+    ]
+}
