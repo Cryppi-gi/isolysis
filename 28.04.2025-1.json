@@ -1,0 +1,25 @@
+{
+    "name": "Edward Alvarez",
+    "age": 88,
+    "address": {
+        "street": "Jones Path",
+        "city": "South Johnview",
+        "state": "Missouri",
+        "zip": "31635"
+    },
+    "contact": {
+        "phone": "+1-220-975-3290",
+        "servicePhone": "800790598"
+    },
+    "birthday": "1937-03-02",
+    "ip": "221.255.177.112",
+    "foo": "bar",
+    "profile": {
+        "about": "Moment commercial program situation machine group. Money street whether truth of.\nAgreement also which value run character glass. Everybody bag arrive everyone play far. Wait since know use.",
+        "bio": "Together stock six crime. That write cut. Provide probably fly station wind.\nDoctor treatment read see within. And wife town interest property increase. Theory kind draw whole."
+    },
+    "currency": [
+        "DKK",
+        "Danish krone"
+    ]
+}
