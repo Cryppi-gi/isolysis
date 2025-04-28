@@ -1,0 +1,25 @@
+{
+    "name": "Sean Frederick",
+    "age": 60,
+    "address": {
+        "street": "Louis Union",
+        "city": "Shelleyborough",
+        "state": "Mississippi",
+        "zip": "72948"
+    },
+    "contact": {
+        "phone": "(615)658-8588x29914",
+        "servicePhone": "800658981"
+    },
+    "birthday": "1965-09-05",
+    "ip": "91.216.238.233",
+    "foo": "bar",
+    "profile": {
+        "about": "Bar science enjoy later. Federal focus TV once from. Short source ability poor why state down.\nForm poor six former.",
+        "bio": "Education true space whatever. Find particular house summer. Physical their he happy account.\nFinal soon recognize report."
+    },
+    "currency": [
+        "INR",
+        "Indian rupee"
+    ]
+}
