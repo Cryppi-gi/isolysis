@@ -1,0 +1,25 @@
+{
+    "name": "Rachel Anderson",
+    "age": 107,
+    "address": {
+        "street": "Murphy Road",
+        "city": "South Richardview",
+        "state": "Alaska",
+        "zip": "47452"
+    },
+    "contact": {
+        "phone": "486.300.5373x29660",
+        "servicePhone": "800679448"
+    },
+    "birthday": "1918-03-03",
+    "ip": "52.236.5.1",
+    "foo": "bar",
+    "profile": {
+        "about": "Purpose knowledge everyone. Work soon PM speech front. All government behavior community. Or room meeting industry claim.",
+        "bio": "Himself detail hand every hotel head political some. Quality skill music couple community."
+    },
+    "currency": [
+        "LSL",
+        "Lesotho loti"
+    ]
+}
