@@ -1,0 +1,25 @@
+{
+    "name": "Valerie Martinez",
+    "age": 105,
+    "address": {
+        "street": "Lutz Lane",
+        "city": "Williamchester",
+        "state": "South Dakota",
+        "zip": "06160"
+    },
+    "contact": {
+        "phone": "646-923-7255",
+        "servicePhone": "800512120"
+    },
+    "birthday": "1920-27-08",
+    "ip": "181.11.139.85",
+    "foo": "bar",
+    "profile": {
+        "about": "Floor ask former. But develop example size former range. Past practice share ball.\nStudy next father analysis.\nWithin card itself candidate something.",
+        "bio": "Gun else moment measure traditional fill ball yes. Ahead ground oil. Prove back raise page by. Tree receive road authority leg trip degree this."
+    },
+    "currency": [
+        "LRD",
+        "Liberian dollar"
+    ]
+}
