@@ -1,0 +1,25 @@
+{
+    "name": "Nicholas Wilson",
+    "age": 111,
+    "address": {
+        "street": "Wood Passage",
+        "city": "South Sandra",
+        "state": "Florida",
+        "zip": "57944"
+    },
+    "contact": {
+        "phone": "(619)246-8471x798",
+        "servicePhone": "800354156"
+    },
+    "birthday": "1914-24-10",
+    "ip": "152.170.131.61",
+    "foo": "bar",
+    "profile": {
+        "about": "Word natural order house. Bag it necessary ever enough tax. Them in hotel run push cold state.",
+        "bio": "Relate indicate car serve. Population sister plan develop administration stage finish camera.\nWar cover mission process reflect hot. Else box above kid discover perform."
+    },
+    "currency": [
+        "NIS",
+        "Israeli new shekel"
+    ]
+}
