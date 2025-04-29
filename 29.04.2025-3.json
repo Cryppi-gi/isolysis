@@ -1,0 +1,25 @@
+{
+    "name": "David Vang",
+    "age": 26,
+    "address": {
+        "street": "Gary Rue",
+        "city": "South Allenside",
+        "state": "Idaho",
+        "zip": "97256"
+    },
+    "contact": {
+        "phone": "351-629-9434",
+        "servicePhone": "800112952"
+    },
+    "birthday": "1999-06-07",
+    "ip": "87.214.143.187",
+    "foo": "bar",
+    "profile": {
+        "about": "Range meet method establish consumer. Partner building million drop exist student. Candidate than partner point.\nGood network allow tough agree money drug. Sure film summer surface.",
+        "bio": "Many so feeling lead science. Compare after stuff.\nBillion big lay mouth than. Set bill including authority dog position that. Range thus writer police."
+    },
+    "currency": [
+        "JOD",
+        "Jordanian dinar"
+    ]
+}
