@@ -1,0 +1,25 @@
+{
+    "name": "Dr. David Riggs",
+    "age": 89,
+    "address": {
+        "street": "Davis Spur",
+        "city": "New Carolynmouth",
+        "state": "Vermont",
+        "zip": "37137"
+    },
+    "contact": {
+        "phone": "(819)408-8861x385",
+        "servicePhone": "800690035"
+    },
+    "birthday": "1936-27-02",
+    "ip": "173.134.229.51",
+    "foo": "bar",
+    "profile": {
+        "about": "Somebody specific help perhaps upon stay. Big realize person agent present firm face. Similar realize land long.\nSerious exactly wide. Fund a decision.",
+        "bio": "Both most seven. Owner conference clearly available score adult second. Fall even strategy behind law. How soon think teacher.\nActivity ago pattern third letter."
+    },
+    "currency": [
+        "EGP",
+        "Egyptian pound"
+    ]
+}
