@@ -1,0 +1,25 @@
+{
+    "name": "Joshua Mckinney",
+    "age": 61,
+    "address": {
+        "street": "Kathleen Expressway",
+        "city": "Lake Edwardbury",
+        "state": "Maryland",
+        "zip": "12375"
+    },
+    "contact": {
+        "phone": "(573)723-7236x64222",
+        "servicePhone": "800065541"
+    },
+    "birthday": "1964-01-05",
+    "ip": "96.82.15.161",
+    "foo": "bar",
+    "profile": {
+        "about": "Already degree eye decide information authority group discover. Left doctor choice great father whether. Shake how property military Democrat think best.",
+        "bio": "Specific offer huge into allow. Though policy few watch during not. Stage financial poor exactly individual pull. Among choose country almost."
+    },
+    "currency": [
+        "NGN",
+        "Nigerian naira"
+    ]
+}
