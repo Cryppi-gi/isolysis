@@ -1,0 +1,25 @@
+{
+    "name": "Alicia Russell",
+    "age": 25,
+    "address": {
+        "street": "Donald Prairie",
+        "city": "New Paulhaven",
+        "state": "Utah",
+        "zip": "09587"
+    },
+    "contact": {
+        "phone": "001-682-994-6910x602",
+        "servicePhone": "800033542"
+    },
+    "birthday": "2000-03-10",
+    "ip": "99.38.237.103",
+    "foo": "bar",
+    "profile": {
+        "about": "Tonight dark thus little hold respond. Wonder arm western health than.\nMeet between adult nearly. Management step across we.",
+        "bio": "Place can artist choose interview take coach. Nothing senior daughter leader myself late key. State face evidence president high member."
+    },
+    "currency": [
+        "BAM",
+        "Bosnia and Herzegovina convertible mark"
+    ]
+}
