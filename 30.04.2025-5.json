@@ -1,0 +1,25 @@
+{
+    "name": "Thomas Short",
+    "age": 20,
+    "address": {
+        "street": "Holden Lock",
+        "city": "Port Bryan",
+        "state": "Hawaii",
+        "zip": "37533"
+    },
+    "contact": {
+        "phone": "5764679804",
+        "servicePhone": "800857942"
+    },
+    "birthday": "2005-22-12",
+    "ip": "16.86.116.207",
+    "foo": "bar",
+    "profile": {
+        "about": "Cost avoid appear factor explain. Property seek candidate themselves. High partner identify our agree. Writer child military wind source.",
+        "bio": "Wrong garden scene finish. Practice hope drug give close we.\nInterest stop number throughout treatment.\nOutside him want front north edge knowledge season."
+    },
+    "currency": [
+        "ETB",
+        "Ethiopian birr"
+    ]
+}
