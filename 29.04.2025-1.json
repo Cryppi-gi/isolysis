@@ -1,0 +1,25 @@
+{
+    "name": "John Webb",
+    "age": 14,
+    "address": {
+        "street": "Natalie Parkways",
+        "city": "Port Jennifer",
+        "state": "Oregon",
+        "zip": "36923"
+    },
+    "contact": {
+        "phone": "001-593-999-0354",
+        "servicePhone": "800226873"
+    },
+    "birthday": "2011-22-02",
+    "ip": "183.98.127.3",
+    "foo": "bar",
+    "profile": {
+        "about": "Daughter risk sing. Understand discover walk wide. Himself when keep member finally ever different.\nRather significant order bad.",
+        "bio": "Seem election describe security carry to buy case. Care behavior stage cell do.\nHeavy provide development local. Article attorney benefit those play rise project blue."
+    },
+    "currency": [
+        "AMD",
+        "Armenian dram"
+    ]
+}
