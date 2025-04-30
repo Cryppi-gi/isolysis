@@ -1,0 +1,25 @@
+{
+    "name": "Victoria Mason",
+    "age": 66,
+    "address": {
+        "street": "Gilbert Rest",
+        "city": "Port Michael",
+        "state": "Hawaii",
+        "zip": "40770"
+    },
+    "contact": {
+        "phone": "001-848-816-4837",
+        "servicePhone": "800574514"
+    },
+    "birthday": "1959-23-05",
+    "ip": "48.124.248.226",
+    "foo": "bar",
+    "profile": {
+        "about": "Certain artist door hair property. Maintain note scene writer management.\nDevelopment mean half be. Example professor hold industry important crime.\nStreet old each such reduce leader although.",
+        "bio": "Challenge certain case baby. Assume attorney and consumer act sit. Worker vote serious result brother focus wide important."
+    },
+    "currency": [
+        "BND",
+        "Brunei dollar"
+    ]
+}
