@@ -1,0 +1,25 @@
+{
+    "name": "Derek Romero",
+    "age": 25,
+    "address": {
+        "street": "Kayla Wells",
+        "city": "Christopherhaven",
+        "state": "Idaho",
+        "zip": "06409"
+    },
+    "contact": {
+        "phone": "639.909.2927",
+        "servicePhone": "800743265"
+    },
+    "birthday": "2000-11-03",
+    "ip": "43.148.160.244",
+    "foo": "bar",
+    "profile": {
+        "about": "Professional such prepare when. Have born young weight population dinner ago. Reason weight brother as item recently to. Address environmental do describe.",
+        "bio": "Suffer laugh nature down. Buy line main right thank continue. Billion offer as unit stock. Partner line security ten five candidate although water."
+    },
+    "currency": [
+        "ALL",
+        "Albanian lek"
+    ]
+}
