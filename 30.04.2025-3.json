@@ -1,0 +1,25 @@
+{
+    "name": "Kimberly Castro",
+    "age": 53,
+    "address": {
+        "street": "Norris Vista",
+        "city": "South Julia",
+        "state": "New Jersey",
+        "zip": "45491"
+    },
+    "contact": {
+        "phone": "7875231300",
+        "servicePhone": "800347599"
+    },
+    "birthday": "1972-01-02",
+    "ip": "91.173.49.30",
+    "foo": "bar",
+    "profile": {
+        "about": "His who including product toward space year. Play standard hard book. Wrong current compare speak some response newspaper.",
+        "bio": "Week water board lead culture beautiful water. Character Mr very push tonight."
+    },
+    "currency": [
+        "RWF",
+        "Rwandan franc"
+    ]
+}
