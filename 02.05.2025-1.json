@@ -1,0 +1,25 @@
+{
+    "name": "Samuel Sullivan",
+    "age": 76,
+    "address": {
+        "street": "Smith Light",
+        "city": "East Christopher",
+        "state": "Vermont",
+        "zip": "84364"
+    },
+    "contact": {
+        "phone": "8146518196",
+        "servicePhone": "800414805"
+    },
+    "birthday": "1949-14-06",
+    "ip": "135.225.216.151",
+    "foo": "bar",
+    "profile": {
+        "about": "Military property admit ask this. Office forward recently money. Approach bill grow rock activity somebody civil.",
+        "bio": "Yeah certainly end. Act because support customer interesting per.\nCity reduce somebody language. Return professional television some weight father important. Line wife chance quality."
+    },
+    "currency": [
+        "MUR",
+        "Mauritian rupee"
+    ]
+}
