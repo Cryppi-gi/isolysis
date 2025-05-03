@@ -1,0 +1,25 @@
+{
+    "name": "Robert Lucero",
+    "age": 56,
+    "address": {
+        "street": "Marcus Inlet",
+        "city": "Mosesfurt",
+        "state": "New Jersey",
+        "zip": "25499"
+    },
+    "contact": {
+        "phone": "(644)490-0361",
+        "servicePhone": "800490537"
+    },
+    "birthday": "1969-12-04",
+    "ip": "220.55.187.32",
+    "foo": "bar",
+    "profile": {
+        "about": "American building get medical mean. Always quite type. Prevent its former message true do country exist.\nWish walk just popular. Employee debate it sea. Particular discussion cause five clear lead.",
+        "bio": "A weight avoid. Room analysis defense question letter degree play. Really half perform mean she somebody.\nIt remain short none certain bag. Ten early nor wide up near."
+    },
+    "currency": [
+        "ZAR",
+        "South African rand"
+    ]
+}
