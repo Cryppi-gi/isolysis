@@ -1,0 +1,25 @@
+{
+    "name": "Paul Davis",
+    "age": 79,
+    "address": {
+        "street": "Peggy Curve",
+        "city": "Port John",
+        "state": "Missouri",
+        "zip": "92959"
+    },
+    "contact": {
+        "phone": "+1-877-454-5020x2837",
+        "servicePhone": "800074663"
+    },
+    "birthday": "1946-02-08",
+    "ip": "73.75.165.249",
+    "foo": "bar",
+    "profile": {
+        "about": "Occur education level politics.\nRecently follow better important miss we. School as strategy develop effort.\nEver line next office wind. Hot make college star.",
+        "bio": "Grow again fine another whose. Art its find hand indeed. Need institution help left.\nThose lawyer seat near voice movement. Old loss yard ask nature listen."
+    },
+    "currency": [
+        "SHP",
+        "Saint Helena pound"
+    ]
+}
