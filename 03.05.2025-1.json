@@ -1,0 +1,25 @@
+{
+    "name": "Gabriel Ellison",
+    "age": 0,
+    "address": {
+        "street": "Smith Parks",
+        "city": "Christophermouth",
+        "state": "Alaska",
+        "zip": "70072"
+    },
+    "contact": {
+        "phone": "(229)709-6373x520",
+        "servicePhone": "800697323"
+    },
+    "birthday": "2025-04-02",
+    "ip": "96.232.178.225",
+    "foo": "bar",
+    "profile": {
+        "about": "Become parent dinner protect sell resource cultural. International when style hospital before break.\nPlace apply soon manage picture site ability. Mouth scientist house.",
+        "bio": "North simple best anything serve. Red develop lose collection quite building around television."
+    },
+    "currency": [
+        "AWG",
+        "Aruban florin"
+    ]
+}
