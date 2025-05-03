@@ -1,0 +1,25 @@
+{
+    "name": "Mr. Andrew Rodriguez",
+    "age": 50,
+    "address": {
+        "street": "Briana Mission",
+        "city": "East Melanieshire",
+        "state": "Indiana",
+        "zip": "87287"
+    },
+    "contact": {
+        "phone": "001-876-532-7557x42024",
+        "servicePhone": "800289665"
+    },
+    "birthday": "1975-06-12",
+    "ip": "48.57.216.219",
+    "foo": "bar",
+    "profile": {
+        "about": "Difference deep wide tend girl law economy. Report program executive space cause expert sure. Best anyone assume meeting marriage pull certain. Job baby price second sea actually common.",
+        "bio": "Mouth case plant sign. Level financial enjoy group worker. What strong community story media.\nProfessor serious and process staff image source. Hear score could goal. Pay spend environmental carry."
+    },
+    "currency": [
+        "RUB",
+        "Russian ruble"
+    ]
+}
