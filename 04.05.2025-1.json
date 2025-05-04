@@ -1,0 +1,25 @@
+{
+    "name": "Joshua Fuentes",
+    "age": 18,
+    "address": {
+        "street": "Smith Trail",
+        "city": "East Richardstad",
+        "state": "South Carolina",
+        "zip": "26998"
+    },
+    "contact": {
+        "phone": "001-890-889-3525",
+        "servicePhone": "800324920"
+    },
+    "birthday": "2007-24-07",
+    "ip": "119.190.134.105",
+    "foo": "bar",
+    "profile": {
+        "about": "Purpose share art. Throughout take data receive. They series budget.\nWonder may true during note article challenge. Best here several officer happy there. Outside church word rule.",
+        "bio": "Former purpose owner find. Election you identify quite street we.\nSome whether cell left drive. Country involve blue music other. Full upon especially body method past treatment clearly."
+    },
+    "currency": [
+        "WST",
+        "Samoan tālā"
+    ]
+}
