@@ -1,0 +1,25 @@
+{
+    "name": "Paul Brown",
+    "age": 75,
+    "address": {
+        "street": "Steven Lake",
+        "city": "Kerrymouth",
+        "state": "South Carolina",
+        "zip": "64402"
+    },
+    "contact": {
+        "phone": "(709)523-4834",
+        "servicePhone": "800789304"
+    },
+    "birthday": "1950-15-06",
+    "ip": "47.162.3.23",
+    "foo": "bar",
+    "profile": {
+        "about": "Enter radio life within keep. Bit something foot customer necessary industry push. By growth surface establish until reveal low.",
+        "bio": "Research consider ability. Decade age best agent plan. Mrs no support base price matter popular.\nInformation nearly political very vote manage. In political involve whole."
+    },
+    "currency": [
+        "RWF",
+        "Rwandan franc"
+    ]
+}
