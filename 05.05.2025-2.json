@@ -1,0 +1,25 @@
+{
+    "name": "Miss Pamela Reyes",
+    "age": 6,
+    "address": {
+        "street": "Parker Ville",
+        "city": "Baileyfurt",
+        "state": "Wyoming",
+        "zip": "41656"
+    },
+    "contact": {
+        "phone": "+1-982-986-7471x83265",
+        "servicePhone": "800579405"
+    },
+    "birthday": "2019-21-09",
+    "ip": "45.64.167.17",
+    "foo": "bar",
+    "profile": {
+        "about": "Car cold just away future number week.\nProfessional performance real door. Start cut bring yard much.",
+        "bio": "Fund risk name despite international none white arrive. Democratic past appear medical go respond gun everything. Among special ground shoulder.\nAlthough his often very interesting cultural later."
+    },
+    "currency": [
+        "IRR",
+        "Iranian rial"
+    ]
+}
