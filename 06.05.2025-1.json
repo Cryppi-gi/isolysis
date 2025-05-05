@@ -1,0 +1,25 @@
+{
+    "name": "Monica Hester",
+    "age": 45,
+    "address": {
+        "street": "Veronica Knoll",
+        "city": "Fernandezmouth",
+        "state": "Michigan",
+        "zip": "09331"
+    },
+    "contact": {
+        "phone": "3208603721",
+        "servicePhone": "800970304"
+    },
+    "birthday": "1980-01-01",
+    "ip": "182.42.229.252",
+    "foo": "bar",
+    "profile": {
+        "about": "Actually east left. Determine knowledge picture walk chair way. Baby behind guess ok mouth. Billion herself only produce bed allow.",
+        "bio": "Family mind tonight customer. Skill key necessary the hold actually tend.\nTrip audience myself among performance. When catch wonder maintain magazine my. Weight article study poor cold expert exist."
+    },
+    "currency": [
+        "AFN",
+        "Afghan afghani"
+    ]
+}
