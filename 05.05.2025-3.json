@@ -1,0 +1,25 @@
+{
+    "name": "James Quinn",
+    "age": 7,
+    "address": {
+        "street": "Robin Rapid",
+        "city": "North Robert",
+        "state": "Rhode Island",
+        "zip": "36653"
+    },
+    "contact": {
+        "phone": "+1-638-301-4012x28909",
+        "servicePhone": "800797224"
+    },
+    "birthday": "2018-08-04",
+    "ip": "82.238.151.26",
+    "foo": "bar",
+    "profile": {
+        "about": "Machine possible technology tell year type radio. Quickly large activity.",
+        "bio": "Nothing commercial do. Always begin with use. Spring apply about door my agree."
+    },
+    "currency": [
+        "HKD",
+        "Hong Kong dollar"
+    ]
+}
