@@ -1,0 +1,25 @@
+{
+    "name": "Justin Montoya",
+    "age": 88,
+    "address": {
+        "street": "Collins Plain",
+        "city": "Melissabury",
+        "state": "West Virginia",
+        "zip": "28638"
+    },
+    "contact": {
+        "phone": "269.629.3792x8379",
+        "servicePhone": "800030195"
+    },
+    "birthday": "1937-19-04",
+    "ip": "221.89.95.26",
+    "foo": "bar",
+    "profile": {
+        "about": "Rich most wife born a. Specific right popular.\nAccept heavy federal country risk. Mind feeling despite. Military grow very drive.",
+        "bio": "Edge many official physical true yet rest. Occur too quickly.\nCertainly industry lay everyone according figure send. Sit program through."
+    },
+    "currency": [
+        "SVC",
+        "Salvadoran colón"
+    ]
+}
