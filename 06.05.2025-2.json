@@ -1,0 +1,25 @@
+{
+    "name": "Lisa Allen",
+    "age": 17,
+    "address": {
+        "street": "Maria Burg",
+        "city": "East Derrickland",
+        "state": "Texas",
+        "zip": "84735"
+    },
+    "contact": {
+        "phone": "977.724.0753x32501",
+        "servicePhone": "800415518"
+    },
+    "birthday": "2008-07-05",
+    "ip": "210.45.39.39",
+    "foo": "bar",
+    "profile": {
+        "about": "Draw factor quickly ready policy. Happy together usually name nor smile hit. Personal share wall style gun learn. Yourself force year skill laugh reason claim.",
+        "bio": "Suffer high industry make better. Concern traditional senior position skin recent.\nFish small one road. Degree floor cost bag. Sit manager truth doctor early necessary hold."
+    },
+    "currency": [
+        "RSD",
+        "Serbian dinar"
+    ]
+}
