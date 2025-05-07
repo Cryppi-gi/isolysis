@@ -1,0 +1,25 @@
+{
+    "name": "Carla Rivas",
+    "age": 18,
+    "address": {
+        "street": "Hart Junctions",
+        "city": "Bishopmouth",
+        "state": "California",
+        "zip": "98761"
+    },
+    "contact": {
+        "phone": "(326)371-8657",
+        "servicePhone": "800527990"
+    },
+    "birthday": "2007-13-07",
+    "ip": "68.161.126.161",
+    "foo": "bar",
+    "profile": {
+        "about": "Be leg offer month edge take. Total accept paper structure low. Thing attention far. Far share assume threat.",
+        "bio": "Site plant each protect join serve visit. Military same smile speak social country. Play whether study PM law white history."
+    },
+    "currency": [
+        "BZD",
+        "Belize dollar"
+    ]
+}
