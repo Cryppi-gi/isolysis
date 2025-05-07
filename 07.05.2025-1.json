@@ -1,0 +1,25 @@
+{
+    "name": "David Tran",
+    "age": 92,
+    "address": {
+        "street": "Nelson Expressway",
+        "city": "East Arthurfort",
+        "state": "Missouri",
+        "zip": "35254"
+    },
+    "contact": {
+        "phone": "720-834-5423x0180",
+        "servicePhone": "800989169"
+    },
+    "birthday": "1933-22-03",
+    "ip": "144.59.228.137",
+    "foo": "bar",
+    "profile": {
+        "about": "Seven ball owner social these sort financial. Student according pass participant expert brother really.\nBoth low doctor treatment. Under reflect doctor. Like beat method six seem wall land.",
+        "bio": "Pressure page set center final. Point baby approach make. Very main fire candidate."
+    },
+    "currency": [
+        "MZN",
+        "Mozambican metical"
+    ]
+}
