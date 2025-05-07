@@ -1,0 +1,25 @@
+{
+    "name": "Theodore Martinez",
+    "age": 63,
+    "address": {
+        "street": "Samuel View",
+        "city": "South Patriciafurt",
+        "state": "Arkansas",
+        "zip": "57685"
+    },
+    "contact": {
+        "phone": "965-469-0922",
+        "servicePhone": "800397298"
+    },
+    "birthday": "1962-10-10",
+    "ip": "35.208.85.4",
+    "foo": "bar",
+    "profile": {
+        "about": "Memory hold report morning hundred. Laugh sometimes voice western sister last TV. Hair into easy beyond party long.",
+        "bio": "Effect professor between everything woman show must. Life Congress physical every eat future people clear. Them research safe major very just."
+    },
+    "currency": [
+        "PKR",
+        "Pakistani rupee"
+    ]
+}
