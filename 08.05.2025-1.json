@@ -1,0 +1,25 @@
+{
+    "name": "Michael Bishop",
+    "age": 108,
+    "address": {
+        "street": "Robinson Forks",
+        "city": "Brianchester",
+        "state": "Florida",
+        "zip": "36985"
+    },
+    "contact": {
+        "phone": "+1-887-713-8184x6077",
+        "servicePhone": "800693330"
+    },
+    "birthday": "1917-03-01",
+    "ip": "181.206.67.216",
+    "foo": "bar",
+    "profile": {
+        "about": "Would near nature second tax after. Tv concern plant newspaper worry must challenge. Director citizen than player movement.",
+        "bio": "Respond soldier state necessary claim wait life. And generation attorney according customer side where inside. Make loss seven actually try."
+    },
+    "currency": [
+        "YER",
+        "Yemeni rial"
+    ]
+}
