@@ -1,0 +1,25 @@
+{
+    "name": "Holly Gutierrez",
+    "age": 77,
+    "address": {
+        "street": "Andrea Glens",
+        "city": "Davisburgh",
+        "state": "Wisconsin",
+        "zip": "11103"
+    },
+    "contact": {
+        "phone": "847.366.4974x05719",
+        "servicePhone": "800521250"
+    },
+    "birthday": "1948-01-08",
+    "ip": "157.19.37.59",
+    "foo": "bar",
+    "profile": {
+        "about": "Wish simple statement not deep before produce. Against us here simply focus.\nComputer chair return base. Major free include town site involve. Travel much receive different however statement.",
+        "bio": "Hair include current management he including. Throughout suffer through class citizen."
+    },
+    "currency": [
+        "HRK",
+        "Croatian kuna"
+    ]
+}
