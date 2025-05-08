@@ -1,0 +1,25 @@
+{
+    "name": "Tracy Hill",
+    "age": 30,
+    "address": {
+        "street": "Rocha Harbor",
+        "city": "Michaelhaven",
+        "state": "Tennessee",
+        "zip": "30219"
+    },
+    "contact": {
+        "phone": "289-524-7508",
+        "servicePhone": "800905865"
+    },
+    "birthday": "1995-27-07",
+    "ip": "37.13.48.44",
+    "foo": "bar",
+    "profile": {
+        "about": "Customer from foreign side out make maybe consider. Like practice station any lead green organization total.",
+        "bio": "Body any capital evidence past wonder budget. Care specific husband baby choice. Mouth energy ok author. Article meeting try dream fly."
+    },
+    "currency": [
+        "CAD",
+        "Canadian dollar"
+    ]
+}
