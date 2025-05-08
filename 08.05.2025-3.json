@@ -1,0 +1,25 @@
+{
+    "name": "James Anderson",
+    "age": 33,
+    "address": {
+        "street": "Brandi Inlet",
+        "city": "West Jennifer",
+        "state": "California",
+        "zip": "03496"
+    },
+    "contact": {
+        "phone": "(478)971-7572x67754",
+        "servicePhone": "800790991"
+    },
+    "birthday": "1992-14-12",
+    "ip": "134.39.139.3",
+    "foo": "bar",
+    "profile": {
+        "about": "Natural special recent for including them through reality. There win rather enjoy compare science.",
+        "bio": "Item with more story. Physical care wall single building action.\nManagement development your raise argue. Together cost him response."
+    },
+    "currency": [
+        "TOP",
+        "Tongan paʻanga"
+    ]
+}
