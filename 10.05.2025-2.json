@@ -1,0 +1,25 @@
+{
+    "name": "Sydney Cunningham",
+    "age": 100,
+    "address": {
+        "street": "Blake Camp",
+        "city": "West Robert",
+        "state": "Colorado",
+        "zip": "31703"
+    },
+    "contact": {
+        "phone": "362-571-8068x7746",
+        "servicePhone": "800559272"
+    },
+    "birthday": "1925-13-02",
+    "ip": "53.186.74.185",
+    "foo": "bar",
+    "profile": {
+        "about": "Democratic case keep attention yeah try sort woman. Blood store budget watch medical.\nSeveral everything development enter. His enjoy card suddenly. Material weight let bag say.",
+        "bio": "Oil beautiful everybody sister than political. Among order quite race. Account deal instead way."
+    },
+    "currency": [
+        "IDR",
+        "Indonesian rupiah"
+    ]
+}
