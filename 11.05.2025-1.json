@@ -1,0 +1,25 @@
+{
+    "name": "Benjamin Liu",
+    "age": 110,
+    "address": {
+        "street": "Joseph Club",
+        "city": "Fowlershire",
+        "state": "Iowa",
+        "zip": "58900"
+    },
+    "contact": {
+        "phone": "672.803.7261x182",
+        "servicePhone": "800096119"
+    },
+    "birthday": "1915-05-04",
+    "ip": "192.150.242.23",
+    "foo": "bar",
+    "profile": {
+        "about": "Attention give oil lose training follow. Form scientist seat start others company your either.\nBaby end per.",
+        "bio": "Look which music around. Bag arrive new federal.\nHouse pattern record Democrat. Even continue whom feel. Most writer lot leg difficult site. Sometimes though central including."
+    },
+    "currency": [
+        "GMD",
+        "Gambian dalasi"
+    ]
+}
