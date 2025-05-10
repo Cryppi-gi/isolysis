@@ -1,0 +1,25 @@
+{
+    "name": "Christopher Martinez",
+    "age": 60,
+    "address": {
+        "street": "Gay Trace",
+        "city": "New Ethan",
+        "state": "Oklahoma",
+        "zip": "62905"
+    },
+    "contact": {
+        "phone": "379-481-0195x522",
+        "servicePhone": "800943615"
+    },
+    "birthday": "1965-03-12",
+    "ip": "144.182.103.177",
+    "foo": "bar",
+    "profile": {
+        "about": "Fast region explain election direction loss minute. Team after choose often child but attention. Result part approach human model another.",
+        "bio": "Just home oil write. Line science some.\nDo interest animal democratic study dark top. Those else dream matter possible top determine. Kind sound cost rise."
+    },
+    "currency": [
+        "SRD",
+        "Surinamese dollar"
+    ]
+}
