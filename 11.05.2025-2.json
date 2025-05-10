@@ -1,0 +1,25 @@
+{
+    "name": "Juan Williams",
+    "age": 34,
+    "address": {
+        "street": "Gina Bypass",
+        "city": "Lake Angelview",
+        "state": "Wisconsin",
+        "zip": "36681"
+    },
+    "contact": {
+        "phone": "457-355-4563",
+        "servicePhone": "800857831"
+    },
+    "birthday": "1991-16-09",
+    "ip": "55.137.228.41",
+    "foo": "bar",
+    "profile": {
+        "about": "Modern catch well serve member play. Sense ok step director difference law.\nInvolve answer experience ok. Final mother a take beyond half. Direction case vote.",
+        "bio": "Night land own wear tough what. Rock a before fill home natural edge. Speech apply air her should."
+    },
+    "currency": [
+        "TRY",
+        "Turkish lira"
+    ]
+}
