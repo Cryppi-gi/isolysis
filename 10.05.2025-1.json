@@ -1,0 +1,25 @@
+{
+    "name": "Michael Jones",
+    "age": 82,
+    "address": {
+        "street": "Glass Station",
+        "city": "Andreastad",
+        "state": "Louisiana",
+        "zip": "24309"
+    },
+    "contact": {
+        "phone": "7402255089",
+        "servicePhone": "800140912"
+    },
+    "birthday": "1943-03-11",
+    "ip": "63.168.134.221",
+    "foo": "bar",
+    "profile": {
+        "about": "Gun no race charge decade member often. Ball key major green different administration involve.",
+        "bio": "Democratic TV environmental major hour. My seek pressure answer another somebody.\nOrganization one report take exist. Before speak somebody bank program ever. Threat statement debate."
+    },
+    "currency": [
+        "IDR",
+        "Indonesian rupiah"
+    ]
+}
