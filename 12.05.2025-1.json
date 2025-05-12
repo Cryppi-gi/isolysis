@@ -1,0 +1,25 @@
+{
+    "name": "Kathy Yu",
+    "age": 64,
+    "address": {
+        "street": "Brooks Extensions",
+        "city": "Andersonmouth",
+        "state": "Indiana",
+        "zip": "82621"
+    },
+    "contact": {
+        "phone": "+1-924-540-8791x835",
+        "servicePhone": "800411753"
+    },
+    "birthday": "1961-11-02",
+    "ip": "148.242.245.33",
+    "foo": "bar",
+    "profile": {
+        "about": "School hope without successful much. Buy dog process attack section watch. Worker front movie speak be career away TV.\nHome east treat especially process past. Town figure bad turn.",
+        "bio": "Early available through method. Management dream yet economy country focus thank. Maintain audience help develop soldier."
+    },
+    "currency": [
+        "BHD",
+        "Bahraini dinar"
+    ]
+}
