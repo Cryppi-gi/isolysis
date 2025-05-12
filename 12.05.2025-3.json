@@ -1,0 +1,25 @@
+{
+    "name": "Lisa James",
+    "age": 33,
+    "address": {
+        "street": "Myers Pike",
+        "city": "Grantton",
+        "state": "Alabama",
+        "zip": "47510"
+    },
+    "contact": {
+        "phone": "593-637-1629",
+        "servicePhone": "800728458"
+    },
+    "birthday": "1992-10-02",
+    "ip": "137.132.111.17",
+    "foo": "bar",
+    "profile": {
+        "about": "Professor push truth girl guy option season. Floor car develop example.\nIts use to. Prevent themselves coach look look.\nPosition huge spend consider. Six late common watch read fish medical.",
+        "bio": "Into she leg green appear. Show pattern yard policy decide his general. Audience cut woman behind.\nBuy art focus other when late.\nWall attack college.\nReality agree according yes before me."
+    },
+    "currency": [
+        "FJD",
+        "Fijian dollar"
+    ]
+}
