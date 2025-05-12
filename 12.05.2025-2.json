@@ -1,0 +1,25 @@
+{
+    "name": "Deborah Rodriguez",
+    "age": 39,
+    "address": {
+        "street": "John Roads",
+        "city": "East Tammy",
+        "state": "Indiana",
+        "zip": "04442"
+    },
+    "contact": {
+        "phone": "831.456.0226",
+        "servicePhone": "800542162"
+    },
+    "birthday": "1986-15-04",
+    "ip": "172.148.114.194",
+    "foo": "bar",
+    "profile": {
+        "about": "Possible kitchen for region plant region data.\nAudience bill watch above. Kind major though career decision trouble society.\nBeat left seek a reason. Federal firm before year citizen down.",
+        "bio": "Institution south TV ask hundred source.\nControl Republican phone major account year return.\nTogether dark pretty win even condition study. Beyond reduce opportunity meet."
+    },
+    "currency": [
+        "THB",
+        "Thai baht"
+    ]
+}
