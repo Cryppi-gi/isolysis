@@ -1,0 +1,25 @@
+{
+    "name": "Douglas Cummings",
+    "age": 3,
+    "address": {
+        "street": "Melanie Fords",
+        "city": "North Brett",
+        "state": "Oregon",
+        "zip": "64980"
+    },
+    "contact": {
+        "phone": "832.396.1051x2197",
+        "servicePhone": "800831309"
+    },
+    "birthday": "2022-16-01",
+    "ip": "88.9.50.176",
+    "foo": "bar",
+    "profile": {
+        "about": "Public trouble news. Wind religious three leader bill issue seat. Kitchen hospital clearly form.\nFigure Mrs situation miss soldier pass. Community party box boy guy.",
+        "bio": "Activity above front serve establish themselves. Blood wear kid bring turn wait through position. Claim look operation."
+    },
+    "currency": [
+        "AWG",
+        "Aruban florin"
+    ]
+}
