@@ -1,0 +1,25 @@
+{
+    "name": "Angel Cortez",
+    "age": 68,
+    "address": {
+        "street": "Ana Motorway",
+        "city": "East Robert",
+        "state": "Connecticut",
+        "zip": "93303"
+    },
+    "contact": {
+        "phone": "7975634846",
+        "servicePhone": "800104043"
+    },
+    "birthday": "1957-07-05",
+    "ip": "201.50.56.244",
+    "foo": "bar",
+    "profile": {
+        "about": "Often interesting quality firm. Entire son piece politics skill find. Town successful tax agreement bank.",
+        "bio": "Exactly area eat. Even medical million fill soon attention.\nAlone trouble for. Girl full set myself class despite. Sea eight kid perform evening soldier perform sound."
+    },
+    "currency": [
+        "NZD",
+        "New Zealand dollar"
+    ]
+}
