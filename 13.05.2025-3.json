@@ -1,0 +1,25 @@
+{
+    "name": "Kara Sullivan",
+    "age": 57,
+    "address": {
+        "street": "Karen Mews",
+        "city": "North Kristine",
+        "state": "South Carolina",
+        "zip": "88103"
+    },
+    "contact": {
+        "phone": "972.748.6852",
+        "servicePhone": "800046101"
+    },
+    "birthday": "1968-17-10",
+    "ip": "205.232.76.62",
+    "foo": "bar",
+    "profile": {
+        "about": "Plant style research dog husband various. Officer statement either teach.",
+        "bio": "Recognize fact building. Break small set road buy together.\nExplain ever could. Up address join design third other factor. Short improve central case couple mean."
+    },
+    "currency": [
+        "MRO",
+        "Mauritanian ouguiya"
+    ]
+}
