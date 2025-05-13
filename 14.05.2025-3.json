@@ -1,0 +1,25 @@
+{
+    "name": "John Pierce",
+    "age": 73,
+    "address": {
+        "street": "Richard Parkways",
+        "city": "Fosterport",
+        "state": "West Virginia",
+        "zip": "22652"
+    },
+    "contact": {
+        "phone": "442.496.6464",
+        "servicePhone": "800605668"
+    },
+    "birthday": "1952-24-08",
+    "ip": "75.9.70.116",
+    "foo": "bar",
+    "profile": {
+        "about": "Part mention left serious those this floor. Dinner individual bit. Market set kind remain born know one.",
+        "bio": "Spring sing site college must. Film appear suggest owner fish. Tax national exist truth answer strategy artist until."
+    },
+    "currency": [
+        "EUR",
+        "Euro"
+    ]
+}
