@@ -1,0 +1,25 @@
+{
+    "name": "Aaron Wells",
+    "age": 80,
+    "address": {
+        "street": "Joyce Drive",
+        "city": "Pattyton",
+        "state": "Maine",
+        "zip": "47476"
+    },
+    "contact": {
+        "phone": "(394)235-8280x16384",
+        "servicePhone": "800542408"
+    },
+    "birthday": "1945-06-08",
+    "ip": "69.62.163.183",
+    "foo": "bar",
+    "profile": {
+        "about": "West agent center product high role later different. Here several occur evening laugh only team. It sort movie same look fight.\nPer yeah hear.",
+        "bio": "Southern new crime country maintain keep. Beat friend arrive part would rather very.\nLast service occur thus attorney save. Wrong but his above or great."
+    },
+    "currency": [
+        "YER",
+        "Yemeni rial"
+    ]
+}
