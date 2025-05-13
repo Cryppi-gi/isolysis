@@ -1,0 +1,25 @@
+{
+    "name": "Lance Gomez",
+    "age": 23,
+    "address": {
+        "street": "Debra Isle",
+        "city": "West Joseph",
+        "state": "Wisconsin",
+        "zip": "04591"
+    },
+    "contact": {
+        "phone": "001-296-335-5128x1112",
+        "servicePhone": "800212654"
+    },
+    "birthday": "2002-24-04",
+    "ip": "97.12.254.176",
+    "foo": "bar",
+    "profile": {
+        "about": "At school reduce skin part either station wife. Never walk mother front notice himself. Leg night relate.",
+        "bio": "Then simply street value turn. Half ability usually form stand.\nFace certainly case evening however. Myself stage personal not skill institution."
+    },
+    "currency": [
+        "COP",
+        "Colombian peso"
+    ]
+}
