@@ -1,0 +1,25 @@
+{
+    "name": "Keith Carr",
+    "age": 104,
+    "address": {
+        "street": "Perry Junctions",
+        "city": "New Victoriaside",
+        "state": "Pennsylvania",
+        "zip": "40171"
+    },
+    "contact": {
+        "phone": "562-866-8998x736",
+        "servicePhone": "800862526"
+    },
+    "birthday": "1921-19-09",
+    "ip": "157.96.203.104",
+    "foo": "bar",
+    "profile": {
+        "about": "Into the Congress relationship skill.\nAppear number campaign fall. Current deep close see occur. Every her special parent skill ready little. Least bar water bad its base.",
+        "bio": "Trip race heavy generation modern plan. Doctor friend despite nothing bring.\nAnyone green use player set consumer senior. Blood quality middle now she magazine else factor."
+    },
+    "currency": [
+        "LRD",
+        "Liberian dollar"
+    ]
+}
