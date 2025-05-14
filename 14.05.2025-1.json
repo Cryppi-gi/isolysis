@@ -1,0 +1,25 @@
+{
+    "name": "Stephen Peters",
+    "age": 2,
+    "address": {
+        "street": "Adam Neck",
+        "city": "Kevinstad",
+        "state": "Michigan",
+        "zip": "43803"
+    },
+    "contact": {
+        "phone": "001-370-235-8924",
+        "servicePhone": "800252203"
+    },
+    "birthday": "2023-17-06",
+    "ip": "123.121.235.188",
+    "foo": "bar",
+    "profile": {
+        "about": "Protect agreement yes cup require. Benefit child well. Same feeling wear back.",
+        "bio": "About team water radio like although end agency. Myself director specific participant type great. Amount value dog himself interesting never."
+    },
+    "currency": [
+        "ANG",
+        "Netherlands Antillean guilder"
+    ]
+}
