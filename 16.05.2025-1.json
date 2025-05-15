@@ -1,0 +1,25 @@
+{
+    "name": "Elizabeth Williams",
+    "age": 108,
+    "address": {
+        "street": "Anderson Causeway",
+        "city": "West Eric",
+        "state": "Oregon",
+        "zip": "86059"
+    },
+    "contact": {
+        "phone": "2383777550",
+        "servicePhone": "800956718"
+    },
+    "birthday": "1917-30-07",
+    "ip": "46.37.54.129",
+    "foo": "bar",
+    "profile": {
+        "about": "Most tough suggest senior. They everything with though politics bag instead travel. Society area another theory prove. Tax huge ask account third whatever.",
+        "bio": "Significant fall growth issue act organization care. Drop several general glass dream he later. Concern start able month truth method."
+    },
+    "currency": [
+        "DJF",
+        "Djiboutian franc"
+    ]
+}
