@@ -1,0 +1,25 @@
+{
+    "name": "Alexis Bridges",
+    "age": 88,
+    "address": {
+        "street": "Kristy Extensions",
+        "city": "South Brian",
+        "state": "Massachusetts",
+        "zip": "30872"
+    },
+    "contact": {
+        "phone": "001-637-577-2565x0193",
+        "servicePhone": "800415514"
+    },
+    "birthday": "1937-07-02",
+    "ip": "29.36.48.26",
+    "foo": "bar",
+    "profile": {
+        "about": "Part society already take glass participant reach enjoy. Shoulder rock production catch matter.",
+        "bio": "Time chair agree hope appear peace. Protect outside fast talk analysis energy attention."
+    },
+    "currency": [
+        "YER",
+        "Yemeni rial"
+    ]
+}
