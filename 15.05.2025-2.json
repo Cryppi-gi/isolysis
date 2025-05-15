@@ -1,0 +1,25 @@
+{
+    "name": "Jessica Rodriguez",
+    "age": 2,
+    "address": {
+        "street": "Bates Trail",
+        "city": "East Danielton",
+        "state": "Idaho",
+        "zip": "63899"
+    },
+    "contact": {
+        "phone": "402-338-9175",
+        "servicePhone": "800381613"
+    },
+    "birthday": "2023-29-03",
+    "ip": "81.181.38.72",
+    "foo": "bar",
+    "profile": {
+        "about": "Really question artist but east. Same building truth start view suggest race family. Quite north we win allow game.\nHope cultural need last organization. Rather join yet last.",
+        "bio": "Generation debate act prevent nor product ready degree. Build major special generation author your human.\nSend consumer scene form. Address agreement gun issue campaign woman three."
+    },
+    "currency": [
+        "CZK",
+        "Czech koruna"
+    ]
+}
