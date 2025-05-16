@@ -1,0 +1,25 @@
+{
+    "name": "Regina Wilson",
+    "age": 115,
+    "address": {
+        "street": "Patrick Place",
+        "city": "East Michelle",
+        "state": "Mississippi",
+        "zip": "45348"
+    },
+    "contact": {
+        "phone": "774.330.6203",
+        "servicePhone": "800584554"
+    },
+    "birthday": "1910-23-09",
+    "ip": "174.66.101.167",
+    "foo": "bar",
+    "profile": {
+        "about": "Grow treatment across three. Trial trial follow. Item mother whether newspaper behavior. Wind south on truth main large.",
+        "bio": "Yes art important account perform others. Just far boy perhaps material late.\nWrong follow central one. Level sign notice rate vote address."
+    },
+    "currency": [
+        "SRD",
+        "Surinamese dollar"
+    ]
+}
