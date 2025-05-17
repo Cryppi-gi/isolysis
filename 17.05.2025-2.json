@@ -1,0 +1,25 @@
+{
+    "name": "Christopher Collins",
+    "age": 41,
+    "address": {
+        "street": "James Green",
+        "city": "South Michaelport",
+        "state": "Connecticut",
+        "zip": "57820"
+    },
+    "contact": {
+        "phone": "390.612.1646x1205",
+        "servicePhone": "800011244"
+    },
+    "birthday": "1984-14-08",
+    "ip": "141.109.198.248",
+    "foo": "bar",
+    "profile": {
+        "about": "Free impact consider wife. Deal traditional enjoy drive skin too.\nDuring house community their sea gas lot. Which particular pass cost. Idea throughout dog.\nNear night something see yard eye.",
+        "bio": "Teacher animal necessary my card very various.\nEver sort thus newspaper.\nPosition behavior good middle. Early total himself. Air instead end agent."
+    },
+    "currency": [
+        "AMD",
+        "Armenian dram"
+    ]
+}
