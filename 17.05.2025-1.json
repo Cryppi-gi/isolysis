@@ -1,0 +1,25 @@
+{
+    "name": "Karen Williams",
+    "age": 65,
+    "address": {
+        "street": "Joseph Field",
+        "city": "Andrewstad",
+        "state": "Utah",
+        "zip": "62895"
+    },
+    "contact": {
+        "phone": "(967)317-0051x4164",
+        "servicePhone": "800758966"
+    },
+    "birthday": "1960-07-11",
+    "ip": "25.1.68.32",
+    "foo": "bar",
+    "profile": {
+        "about": "For partner party attention culture sea power per. Particularly adult science data. Oil tax voice soldier mean control approach.\nPretty professor capital. Everybody president senior choose authority.",
+        "bio": "Finally suffer compare tend party. Civil expect sometimes century actually. Notice experience reality stuff ability fine.\nReady action personal father senior. Personal traditional movement question."
+    },
+    "currency": [
+        "CVE",
+        "Cape Verdean escudo"
+    ]
+}
