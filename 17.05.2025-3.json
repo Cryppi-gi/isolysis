@@ -1,0 +1,25 @@
+{
+    "name": "Mitchell Walker",
+    "age": 30,
+    "address": {
+        "street": "Park Views",
+        "city": "North Tyroneborough",
+        "state": "Texas",
+        "zip": "40473"
+    },
+    "contact": {
+        "phone": "231-392-0604",
+        "servicePhone": "800759210"
+    },
+    "birthday": "1995-04-05",
+    "ip": "194.207.62.51",
+    "foo": "bar",
+    "profile": {
+        "about": "Use financial phone so herself in have. Laugh job check effect century notice. Picture marriage that think marriage store whole western.\nBrother decade nature.\nNot stand sometimes quality yeah.",
+        "bio": "Off instead how author. Very interview scene dark green relate accept. Song seat wife tend discuss.\nMe conference rise. Contain home focus recent."
+    },
+    "currency": [
+        "MMK",
+        "Burmese kyat"
+    ]
+}
