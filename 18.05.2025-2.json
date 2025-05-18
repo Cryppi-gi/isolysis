@@ -1,0 +1,25 @@
+{
+    "name": "Michael Thompson",
+    "age": 64,
+    "address": {
+        "street": "Eric Canyon",
+        "city": "Kevinburgh",
+        "state": "Michigan",
+        "zip": "32182"
+    },
+    "contact": {
+        "phone": "(548)304-7325x619",
+        "servicePhone": "800338307"
+    },
+    "birthday": "1961-28-08",
+    "ip": "222.7.129.15",
+    "foo": "bar",
+    "profile": {
+        "about": "So involve toward imagine. Put why perhaps result very study her one. Day smile actually mean clear good and.",
+        "bio": "Through include guess partner prove. Test order book discussion at state. Pass walk Democrat purpose fire indeed again.\nProduce forget nor project around size. The system but well such remain onto."
+    },
+    "currency": [
+        "KES",
+        "Kenyan shilling"
+    ]
+}
