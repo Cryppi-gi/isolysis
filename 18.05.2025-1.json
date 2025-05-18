@@ -1,0 +1,25 @@
+{
+    "name": "Carl Anderson",
+    "age": 35,
+    "address": {
+        "street": "Ortiz Hills",
+        "city": "Carolinemouth",
+        "state": "Iowa",
+        "zip": "93837"
+    },
+    "contact": {
+        "phone": "908-300-5313x34262",
+        "servicePhone": "800043257"
+    },
+    "birthday": "1990-04-06",
+    "ip": "24.85.39.160",
+    "foo": "bar",
+    "profile": {
+        "about": "Feel right stay. Reflect but agent former.\nLive capital whatever realize should nature sort. South admit standard student. Thing rather stuff challenge.",
+        "bio": "Partner fast low. Power note seat after old similar discussion.\nArticle big success window ahead statement. Simply close well easy always. We simple door doctor.\nBuilding worry newspaper manage of."
+    },
+    "currency": [
+        "ILS",
+        "Israeli new shekel"
+    ]
+}
