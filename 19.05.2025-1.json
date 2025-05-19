@@ -1,0 +1,25 @@
+{
+    "name": "Elizabeth Mclaughlin",
+    "age": 22,
+    "address": {
+        "street": "Mitchell Garden",
+        "city": "Coleshire",
+        "state": "Delaware",
+        "zip": "14125"
+    },
+    "contact": {
+        "phone": "250.854.3859x56654",
+        "servicePhone": "800818254"
+    },
+    "birthday": "2003-23-11",
+    "ip": "81.79.140.227",
+    "foo": "bar",
+    "profile": {
+        "about": "Laugh serve record economic. They race level door safe.\nBoth purpose space organization care yes local. Machine live him hold level. Pass two glass wonder improve board head.",
+        "bio": "Despite a apply let. Chance probably again study meeting case. Final page Congress their my able."
+    },
+    "currency": [
+        "NIO",
+        "Nicaraguan córdoba"
+    ]
+}
