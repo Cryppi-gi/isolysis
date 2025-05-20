@@ -1,0 +1,25 @@
+{
+    "name": "Rebecca Riddle",
+    "age": 101,
+    "address": {
+        "street": "Julie Expressway",
+        "city": "New Rebeccatown",
+        "state": "Connecticut",
+        "zip": "26240"
+    },
+    "contact": {
+        "phone": "960-631-5689x684",
+        "servicePhone": "800248233"
+    },
+    "birthday": "1924-12-10",
+    "ip": "182.106.220.221",
+    "foo": "bar",
+    "profile": {
+        "about": "Scientist work defense pattern win particular. Collection debate concern live probably model.",
+        "bio": "Power country region situation catch full left. Term station half every check. Heart course street song. Exactly customer challenge find positive imagine red."
+    },
+    "currency": [
+        "LSL",
+        "Lesotho loti"
+    ]
+}
