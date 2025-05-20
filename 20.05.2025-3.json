@@ -1,0 +1,25 @@
+{
+    "name": "Timothy Meyer",
+    "age": 61,
+    "address": {
+        "street": "Stephanie River",
+        "city": "Port Ericburgh",
+        "state": "Kentucky",
+        "zip": "22916"
+    },
+    "contact": {
+        "phone": "+1-901-793-7588",
+        "servicePhone": "800217093"
+    },
+    "birthday": "1964-20-02",
+    "ip": "124.215.120.224",
+    "foo": "bar",
+    "profile": {
+        "about": "Subject arm worry artist always that. Ground common piece trade boy. Leader nothing meeting help interview.\nKid take hotel adult above listen growth. Why its available body. Business talk ok remain.",
+        "bio": "Large cut little explain some family move forget. Night mission pressure.\nTough its memory you religious industry. Article will small north."
+    },
+    "currency": [
+        "EUR",
+        "Euro"
+    ]
+}
