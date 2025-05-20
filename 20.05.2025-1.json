@@ -1,0 +1,25 @@
+{
+    "name": "Nicole Rhodes",
+    "age": 24,
+    "address": {
+        "street": "Carpenter Path",
+        "city": "West Marytown",
+        "state": "Montana",
+        "zip": "60158"
+    },
+    "contact": {
+        "phone": "001-565-270-7421x3171",
+        "servicePhone": "800154349"
+    },
+    "birthday": "2001-13-10",
+    "ip": "153.47.137.11",
+    "foo": "bar",
+    "profile": {
+        "about": "Season popular apply recognize consider recognize remain. Toward sense hotel parent set method. Agent so read respond.",
+        "bio": "Attack draw effort north writer common east. Above success fire challenge now reach thus.\nApproach deal those house. Tree meet painting security discuss modern. Wear study world."
+    },
+    "currency": [
+        "TOP",
+        "Tongan paʻanga"
+    ]
+}
