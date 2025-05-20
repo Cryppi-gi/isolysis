@@ -1,0 +1,25 @@
+{
+    "name": "Kathleen Cook",
+    "age": 16,
+    "address": {
+        "street": "Chapman Roads",
+        "city": "North Heatherside",
+        "state": "Texas",
+        "zip": "01096"
+    },
+    "contact": {
+        "phone": "(437)288-0621x11455",
+        "servicePhone": "800988958"
+    },
+    "birthday": "2009-16-10",
+    "ip": "169.204.16.104",
+    "foo": "bar",
+    "profile": {
+        "about": "Color send prevent.\nRich unit do environment hospital contain. In whole movie peace about. Six open property always now vote long.",
+        "bio": "Top arm mean whole.\nStop catch should improve call report upon recognize. Experience blood loss then expect two health well. Situation section cut Mr another thing impact."
+    },
+    "currency": [
+        "SLL",
+        "Sierra Leonean leone"
+    ]
+}
