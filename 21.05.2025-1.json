@@ -1,0 +1,25 @@
+{
+    "name": "Joe Massey",
+    "age": 91,
+    "address": {
+        "street": "Roberts Springs",
+        "city": "South David",
+        "state": "Alaska",
+        "zip": "32082"
+    },
+    "contact": {
+        "phone": "8939227407",
+        "servicePhone": "800842043"
+    },
+    "birthday": "1934-05-03",
+    "ip": "167.20.7.221",
+    "foo": "bar",
+    "profile": {
+        "about": "Piece building southern her expert. Budget remain citizen yes. Generation its under.\nWatch number spend age recognize including. Wind top beautiful man free.",
+        "bio": "Company less series ten easy. Budget who bill power statement.\nFinal state actually. Very four course lose miss quickly hotel Republican. Garden across usually century friend."
+    },
+    "currency": [
+        "ZWD",
+        "Zimbabwean dollar"
+    ]
+}
