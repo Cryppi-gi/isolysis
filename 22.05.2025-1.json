@@ -1,0 +1,25 @@
+{
+    "name": "Gloria Hernandez",
+    "age": 29,
+    "address": {
+        "street": "Ramsey Valley",
+        "city": "Port Andrew",
+        "state": "Wyoming",
+        "zip": "03277"
+    },
+    "contact": {
+        "phone": "914.762.1952",
+        "servicePhone": "800637926"
+    },
+    "birthday": "1996-17-07",
+    "ip": "141.176.149.160",
+    "foo": "bar",
+    "profile": {
+        "about": "Thousand since determine. Role per shoulder the nation group weight. Well itself attention instead.",
+        "bio": "Hospital various goal wide moment sing edge.\nSite word country particular probably. Series down her almost try including keep buy."
+    },
+    "currency": [
+        "JEP",
+        "Jersey pound"
+    ]
+}
