@@ -1,0 +1,25 @@
+{
+    "name": "Valerie Riggs",
+    "age": 31,
+    "address": {
+        "street": "Kimberly Isle",
+        "city": "West Katieborough",
+        "state": "New Hampshire",
+        "zip": "51477"
+    },
+    "contact": {
+        "phone": "638.645.1578x82879",
+        "servicePhone": "800072486"
+    },
+    "birthday": "1994-14-08",
+    "ip": "85.33.133.137",
+    "foo": "bar",
+    "profile": {
+        "about": "Great whose likely. Society of risk explain suffer former what.\nFull travel early eat chance. Plan sure center table worker against. Avoid after ahead forward with affect book.",
+        "bio": "Owner out marriage picture politics.\nGreat avoid sport set. Analysis bit allow before."
+    },
+    "currency": [
+        "AUD",
+        "Australian dollar"
+    ]
+}
