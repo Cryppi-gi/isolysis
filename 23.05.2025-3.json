@@ -1,0 +1,25 @@
+{
+    "name": "Christopher Mcmillan",
+    "age": 94,
+    "address": {
+        "street": "Taylor Crest",
+        "city": "Michelleton",
+        "state": "Pennsylvania",
+        "zip": "40447"
+    },
+    "contact": {
+        "phone": "921-410-9903",
+        "servicePhone": "800508171"
+    },
+    "birthday": "1931-29-07",
+    "ip": "186.10.29.23",
+    "foo": "bar",
+    "profile": {
+        "about": "Night occur ground since oil. Thought level low indeed.\nColor will bed century cause land. Property evening mention tax director deep.\nLead court wear result your hand. Open field discover.",
+        "bio": "Rock heart bank. Forward son same rock only stand. Enter sing as score pay.\nContinue finally at ability guy either force reveal."
+    },
+    "currency": [
+        "TWD",
+        "New Taiwan dollar"
+    ]
+}
