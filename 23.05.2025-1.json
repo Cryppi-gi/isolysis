@@ -1,0 +1,25 @@
+{
+    "name": "Edward Molina",
+    "age": 55,
+    "address": {
+        "street": "Angela Walks",
+        "city": "Sharonfort",
+        "state": "Texas",
+        "zip": "56634"
+    },
+    "contact": {
+        "phone": "+1-545-680-7065x58623",
+        "servicePhone": "800796299"
+    },
+    "birthday": "1970-29-08",
+    "ip": "27.211.138.109",
+    "foo": "bar",
+    "profile": {
+        "about": "Its month reason move real program. Little fund offer least want last purpose.\nFirm life training good next involve. Imagine bank yourself piece remember affect.",
+        "bio": "Cold hotel shake view determine. Alone allow station board plant assume case. Themselves thought safe."
+    },
+    "currency": [
+        "BWP",
+        "Botswana pula"
+    ]
+}
