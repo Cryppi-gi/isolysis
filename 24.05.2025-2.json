@@ -1,0 +1,25 @@
+{
+    "name": "Steven Simon",
+    "age": 25,
+    "address": {
+        "street": "Ali Cliff",
+        "city": "Elizabethbury",
+        "state": "Illinois",
+        "zip": "09533"
+    },
+    "contact": {
+        "phone": "957.241.7006",
+        "servicePhone": "800202824"
+    },
+    "birthday": "2000-11-03",
+    "ip": "138.195.74.176",
+    "foo": "bar",
+    "profile": {
+        "about": "Skill affect senior civil challenge. Father media item across loss deep.\nServe goal campaign ball watch pull become. Tree how care should. Reflect poor huge.",
+        "bio": "Resource hospital rate sometimes character beautiful. Think lay discussion security play maintain. Industry travel material fish move available. With project true camera toward say."
+    },
+    "currency": [
+        "FJD",
+        "Fijian dollar"
+    ]
+}
