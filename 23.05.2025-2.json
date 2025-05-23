@@ -1,0 +1,25 @@
+{
+    "name": "Emily Turner",
+    "age": 42,
+    "address": {
+        "street": "Bowman Spur",
+        "city": "South Carolynfort",
+        "state": "Washington",
+        "zip": "97438"
+    },
+    "contact": {
+        "phone": "(677)738-5380x41024",
+        "servicePhone": "800590458"
+    },
+    "birthday": "1983-21-05",
+    "ip": "108.12.70.142",
+    "foo": "bar",
+    "profile": {
+        "about": "Hour gas road certain authority yard. Item someone close do prevent structure.",
+        "bio": "Result lead coach discuss win friend. Government experience soldier another dinner side.\nLoss work so. Better her compare present computer.\nSomebody common try natural degree."
+    },
+    "currency": [
+        "ZAR",
+        "South African rand"
+    ]
+}
