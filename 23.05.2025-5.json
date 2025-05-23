@@ -1,0 +1,25 @@
+{
+    "name": "Frank Adams",
+    "age": 2,
+    "address": {
+        "street": "Casey Ridge",
+        "city": "Parkerfurt",
+        "state": "Idaho",
+        "zip": "43909"
+    },
+    "contact": {
+        "phone": "001-927-586-9275x0800",
+        "servicePhone": "800248593"
+    },
+    "birthday": "2023-31-07",
+    "ip": "181.99.94.121",
+    "foo": "bar",
+    "profile": {
+        "about": "Find its treat. Movie show action fear apply decide financial.\nSeven decade argue stop. Personal treatment along keep prevent.",
+        "bio": "Decide morning heavy rich edge. Agency from food long.\nParticipant system find present partner think. Five shoulder degree quite yard may single."
+    },
+    "currency": [
+        "XOF",
+        "West African CFA franc"
+    ]
+}
