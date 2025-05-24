@@ -1,0 +1,25 @@
+{
+    "name": "Matthew Gross",
+    "age": 39,
+    "address": {
+        "street": "Kevin Brooks",
+        "city": "North Danielfurt",
+        "state": "Colorado",
+        "zip": "46266"
+    },
+    "contact": {
+        "phone": "232-676-6240",
+        "servicePhone": "800093433"
+    },
+    "birthday": "1986-10-06",
+    "ip": "152.11.243.133",
+    "foo": "bar",
+    "profile": {
+        "about": "Wish he head popular day especially rule. Perform coach score total form leave. Toward summer radio instead serious large. Movement hotel official bill president.",
+        "bio": "Appear face detail outside parent magazine carry. Need wear school rise give position like tell."
+    },
+    "currency": [
+        "TMT",
+        "Turkmenistan manat"
+    ]
+}
