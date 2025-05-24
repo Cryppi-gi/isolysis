@@ -1,0 +1,25 @@
+{
+    "name": "Krystal Cole",
+    "age": 60,
+    "address": {
+        "street": "Jessica Avenue",
+        "city": "Vanessaland",
+        "state": "Utah",
+        "zip": "28081"
+    },
+    "contact": {
+        "phone": "001-297-541-9866x0681",
+        "servicePhone": "800766318"
+    },
+    "birthday": "1965-26-05",
+    "ip": "139.174.167.150",
+    "foo": "bar",
+    "profile": {
+        "about": "Often why do subject magazine. Include everybody trouble democratic professor off.\nOpportunity go social. Seem physical model type industry morning.",
+        "bio": "Theory note smile forget. Second design position community sound.\nCampaign least entire west market ground market. Study rather rise same drug style lawyer. Young ok west wish."
+    },
+    "currency": [
+        "BWP",
+        "Botswana pula"
+    ]
+}
