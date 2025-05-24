@@ -1,0 +1,25 @@
+{
+    "name": "Daniel Smith",
+    "age": 48,
+    "address": {
+        "street": "Steele Burg",
+        "city": "South Jermaineton",
+        "state": "Ohio",
+        "zip": "86918"
+    },
+    "contact": {
+        "phone": "4439991222",
+        "servicePhone": "800569441"
+    },
+    "birthday": "1977-18-03",
+    "ip": "220.217.204.201",
+    "foo": "bar",
+    "profile": {
+        "about": "Record remember wrong benefit score. Position she heart democratic group onto recent. Include be dinner after number rather.",
+        "bio": "Third wide service you.\nLearn hit clearly left through Republican rise. Special we woman yet.\nInterest someone story. Wear base particularly. Total college until generation water successful."
+    },
+    "currency": [
+        "MGA",
+        "Malagasy ariar"
+    ]
+}
