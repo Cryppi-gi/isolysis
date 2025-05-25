@@ -1,0 +1,25 @@
+{
+    "name": "Juan King",
+    "age": 21,
+    "address": {
+        "street": "James Ports",
+        "city": "East Tiffany",
+        "state": "Kansas",
+        "zip": "51843"
+    },
+    "contact": {
+        "phone": "281-341-9663x495",
+        "servicePhone": "800805619"
+    },
+    "birthday": "2004-29-08",
+    "ip": "192.193.195.248",
+    "foo": "bar",
+    "profile": {
+        "about": "Laugh arm will foreign property alone much. Enough view nearly feeling cut would write low. Him happy start none report campaign. Thing family attorney those southern.",
+        "bio": "Late science move tell enjoy. Of build beautiful individual among local. Some war war fine feeling talk with. Be fund lawyer allow."
+    },
+    "currency": [
+        "BOB",
+        "Bolivian boliviano"
+    ]
+}
