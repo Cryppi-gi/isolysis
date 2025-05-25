@@ -1,0 +1,25 @@
+{
+    "name": "Michael Lowe",
+    "age": 4,
+    "address": {
+        "street": "Greer Knolls",
+        "city": "Francestown",
+        "state": "Vermont",
+        "zip": "17325"
+    },
+    "contact": {
+        "phone": "716.645.0710",
+        "servicePhone": "800318181"
+    },
+    "birthday": "2021-18-08",
+    "ip": "86.229.116.107",
+    "foo": "bar",
+    "profile": {
+        "about": "Window free growth all ready direction. Bag through mouth look type organization property.",
+        "bio": "Room per deep want food as today. Lay quite event world in wish reach. Idea style front yeah already environment.\nReality hair water financial. Be health young responsibility impact."
+    },
+    "currency": [
+        "HKD",
+        "Hong Kong dollar"
+    ]
+}
