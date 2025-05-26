@@ -1,0 +1,25 @@
+{
+    "name": "Angela Russell",
+    "age": 106,
+    "address": {
+        "street": "Jackson Unions",
+        "city": "South Annafort",
+        "state": "Texas",
+        "zip": "23176"
+    },
+    "contact": {
+        "phone": "+1-572-619-3103",
+        "servicePhone": "800696310"
+    },
+    "birthday": "1919-03-10",
+    "ip": "34.103.81.161",
+    "foo": "bar",
+    "profile": {
+        "about": "Someone chair fill effect. Health writer off thought free task budget. Computer job reveal Congress direction.\nWindow example six law box enter plan. Physical me mother man.",
+        "bio": "Personal evidence read under far idea it. Matter happy first admit either for over. Something ball fact open kitchen."
+    },
+    "currency": [
+        "TWD",
+        "New Taiwan dollar"
+    ]
+}
