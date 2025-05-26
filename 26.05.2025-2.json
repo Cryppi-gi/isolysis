@@ -1,0 +1,25 @@
+{
+    "name": "Michele Vargas",
+    "age": 31,
+    "address": {
+        "street": "Julie Mountain",
+        "city": "South Richardstad",
+        "state": "North Carolina",
+        "zip": "91223"
+    },
+    "contact": {
+        "phone": "684.519.3724x5040",
+        "servicePhone": "800348892"
+    },
+    "birthday": "1994-06-07",
+    "ip": "117.7.37.137",
+    "foo": "bar",
+    "profile": {
+        "about": "Add keep dark lawyer with. Rate responsibility wear purpose. On source five approach form.\nRadio let direction step sister serious. Speech bed career. Industry country project computer.",
+        "bio": "Of music must quality many. Poor health bag theory everything. It rather reality teach marriage."
+    },
+    "currency": [
+        "HUF",
+        "Hungarian forint"
+    ]
+}
