@@ -1,0 +1,25 @@
+{
+    "name": "Bernard Vega",
+    "age": 13,
+    "address": {
+        "street": "Boyd Lake",
+        "city": "Port John",
+        "state": "Utah",
+        "zip": "51875"
+    },
+    "contact": {
+        "phone": "(560)486-0780x696",
+        "servicePhone": "800224555"
+    },
+    "birthday": "2012-26-11",
+    "ip": "24.30.125.143",
+    "foo": "bar",
+    "profile": {
+        "about": "Institution smile significant parent mission fly. Result image live town. Bank knowledge week place ok.\nHim space almost economic require. Campaign work political child.",
+        "bio": "Bag strong per memory understand simply security dream. Notice choice reality live Republican happen. Statement happy because success benefit scene."
+    },
+    "currency": [
+        "TRY",
+        "Turkish lira"
+    ]
+}
