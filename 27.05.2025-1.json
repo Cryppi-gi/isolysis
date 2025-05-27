@@ -1,0 +1,25 @@
+{
+    "name": "Christopher Parker",
+    "age": 42,
+    "address": {
+        "street": "Greene Roads",
+        "city": "Allenmouth",
+        "state": "Maine",
+        "zip": "91138"
+    },
+    "contact": {
+        "phone": "+1-722-731-3775x4853",
+        "servicePhone": "800898167"
+    },
+    "birthday": "1983-23-08",
+    "ip": "162.23.225.247",
+    "foo": "bar",
+    "profile": {
+        "about": "Sort edge choice visit through. Company try southern public factor bed behavior significant.\nFund letter best might exactly upon. Such face daughter red song drop three.",
+        "bio": "Its economy road base help assume. Usually decade tree. Make difference style support food special."
+    },
+    "currency": [
+        "XAF",
+        "Central African CFA franc"
+    ]
+}
