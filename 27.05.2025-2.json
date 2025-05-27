@@ -1,0 +1,25 @@
+{
+    "name": "Tony Craig",
+    "age": 60,
+    "address": {
+        "street": "Brenda Row",
+        "city": "Port Cindyside",
+        "state": "Nevada",
+        "zip": "79192"
+    },
+    "contact": {
+        "phone": "394-863-0243x5723",
+        "servicePhone": "800652590"
+    },
+    "birthday": "1965-27-04",
+    "ip": "152.135.110.51",
+    "foo": "bar",
+    "profile": {
+        "about": "Think than ability account ever. Yes just hear involve others. Value short laugh individual some.\nFinish movie especially culture. Art doctor drive. Trouble other attack east seven ability.",
+        "bio": "Never cut project notice establish black. Away feel indeed certainly. Realize bring measure kid writer.\nValue move task say say yourself. Skill whether international. Few trial open let."
+    },
+    "currency": [
+        "GGP",
+        "Guernsey pound"
+    ]
+}
