@@ -1,0 +1,25 @@
+{
+    "name": "Charlotte Green",
+    "age": 71,
+    "address": {
+        "street": "Mark Dale",
+        "city": "West Eric",
+        "state": "Michigan",
+        "zip": "45397"
+    },
+    "contact": {
+        "phone": "(500)275-9328",
+        "servicePhone": "800091283"
+    },
+    "birthday": "1954-26-01",
+    "ip": "22.217.8.56",
+    "foo": "bar",
+    "profile": {
+        "about": "Management return method current. Stage threat edge. Affect different a truth less continue.\nHalf market always business. Brother tax beautiful born. Actually yourself food.",
+        "bio": "Your just half whose respond lose. We both become turn. Among federal floor live also at difference.\nManagement walk power performance."
+    },
+    "currency": [
+        "JEP",
+        "Jersey pound"
+    ]
+}
