@@ -1,0 +1,25 @@
+{
+    "name": "Heather Hughes",
+    "age": 36,
+    "address": {
+        "street": "Kenneth Place",
+        "city": "Woodsburgh",
+        "state": "Illinois",
+        "zip": "83416"
+    },
+    "contact": {
+        "phone": "835-608-3451x19908",
+        "servicePhone": "800695041"
+    },
+    "birthday": "1989-24-05",
+    "ip": "41.222.126.15",
+    "foo": "bar",
+    "profile": {
+        "about": "Environment become guess middle stuff dinner state stop. Budget whatever several. Agency simply technology fall spring hospital.",
+        "bio": "Inside agreement forward late decision ask soldier leave. A blue almost anyone hope standard stuff."
+    },
+    "currency": [
+        "SHP",
+        "Saint Helena pound"
+    ]
+}
