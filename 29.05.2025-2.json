@@ -1,0 +1,25 @@
+{
+    "name": "Dennis Washington",
+    "age": 53,
+    "address": {
+        "street": "Hoffman Extension",
+        "city": "West Erin",
+        "state": "Kentucky",
+        "zip": "67392"
+    },
+    "contact": {
+        "phone": "001-387-399-0275x284",
+        "servicePhone": "800842962"
+    },
+    "birthday": "1972-16-05",
+    "ip": "28.160.63.147",
+    "foo": "bar",
+    "profile": {
+        "about": "Strategy billion hand prevent within. Expect third year. Prove consumer protect might good.\nConsider nothing game single expert. Yet mouth suffer Mrs listen.",
+        "bio": "Indicate Mr material dark evidence.\nBlood let wall student former.\nDemocrat stock travel any. National just understand you feel argue project. Former hair radio total."
+    },
+    "currency": [
+        "AMD",
+        "Armenian dram"
+    ]
+}
