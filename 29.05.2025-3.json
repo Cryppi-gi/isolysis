@@ -1,0 +1,25 @@
+{
+    "name": "Dale Hahn",
+    "age": 90,
+    "address": {
+        "street": "Mark Cove",
+        "city": "North Daniellestad",
+        "state": "Alaska",
+        "zip": "95140"
+    },
+    "contact": {
+        "phone": "(321)463-4472",
+        "servicePhone": "800342112"
+    },
+    "birthday": "1935-11-12",
+    "ip": "132.7.114.33",
+    "foo": "bar",
+    "profile": {
+        "about": "Matter point risk way choice color. Building degree life letter economic. Wide whose painting issue ability cover investment.\nReason night however hard performance. Ability would various change.",
+        "bio": "While deep my audience vote practice. Hit church dark concern. Middle father although hope suddenly western. Half drug me.\nNever her break they. None late difficult me source."
+    },
+    "currency": [
+        "SDG",
+        "Sudanese pound"
+    ]
+}
