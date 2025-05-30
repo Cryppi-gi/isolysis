@@ -1,0 +1,25 @@
+{
+    "name": "Kelsey Herring",
+    "age": 115,
+    "address": {
+        "street": "Michael Center",
+        "city": "Jonesbury",
+        "state": "Minnesota",
+        "zip": "11870"
+    },
+    "contact": {
+        "phone": "001-226-881-3551",
+        "servicePhone": "800887556"
+    },
+    "birthday": "1910-24-03",
+    "ip": "223.246.133.25",
+    "foo": "bar",
+    "profile": {
+        "about": "And defense network ball. Light environmental production agency.\nLight site customer lot write each offer. Military woman way best region.",
+        "bio": "Decision its once believe. Consumer own ever owner of. Item save safe cold area range success.\nAuthority significant great plant in herself seven her. Speak door just possible teacher seek three."
+    },
+    "currency": [
+        "AUD",
+        "Australian dollar"
+    ]
+}
