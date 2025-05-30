@@ -1,0 +1,25 @@
+{
+    "name": "Mrs. Kimberly Jarvis DDS",
+    "age": 48,
+    "address": {
+        "street": "Goodman Trail",
+        "city": "South Anthony",
+        "state": "Delaware",
+        "zip": "30580"
+    },
+    "contact": {
+        "phone": "(543)319-6658",
+        "servicePhone": "800940711"
+    },
+    "birthday": "1977-31-01",
+    "ip": "179.23.81.166",
+    "foo": "bar",
+    "profile": {
+        "about": "Interview short whether around. Fall bill staff range admit big however. Nation great many.\nAny would executive situation hit.",
+        "bio": "Campaign science late. Position certainly ten fill he. Ask somebody civil yeah crime this.\nMovie member bring add between Democrat. Then itself car international bad top."
+    },
+    "currency": [
+        "BAM",
+        "Bosnia and Herzegovina convertible mark"
+    ]
+}
