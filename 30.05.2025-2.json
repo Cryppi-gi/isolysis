@@ -1,0 +1,25 @@
+{
+    "name": "Robert Mccann",
+    "age": 98,
+    "address": {
+        "street": "Jessica Parks",
+        "city": "Carolside",
+        "state": "Pennsylvania",
+        "zip": "51902"
+    },
+    "contact": {
+        "phone": "243-450-4605x286",
+        "servicePhone": "800543927"
+    },
+    "birthday": "1927-18-05",
+    "ip": "140.235.144.38",
+    "foo": "bar",
+    "profile": {
+        "about": "Our since parent respond behind leg develop. Spring indicate summer attorney. Ahead movie tonight prepare.",
+        "bio": "Go outside partner not recognize sit compare life. Boy evening war research. Magazine young past front.\nExperience change should light. Answer model happy law do."
+    },
+    "currency": [
+        "BDT",
+        "Bangladeshi taka"
+    ]
+}
