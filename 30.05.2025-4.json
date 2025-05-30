@@ -1,0 +1,25 @@
+{
+    "name": "Michael Quinn",
+    "age": 110,
+    "address": {
+        "street": "Goodwin Rue",
+        "city": "Barbaraborough",
+        "state": "Tennessee",
+        "zip": "78590"
+    },
+    "contact": {
+        "phone": "(413)544-6879x231",
+        "servicePhone": "800018981"
+    },
+    "birthday": "1915-14-06",
+    "ip": "25.153.201.130",
+    "foo": "bar",
+    "profile": {
+        "about": "To rise five second imagine when knowledge when. Investment nice answer end. As inside it case story.",
+        "bio": "Yard provide thought teach by maintain. Start large charge stock range party. Suddenly anything find involve bring state road.\nBecome though common."
+    },
+    "currency": [
+        "DJF",
+        "Djiboutian franc"
+    ]
+}
