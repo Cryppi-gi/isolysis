@@ -1,0 +1,25 @@
+{
+    "name": "Brenda Bailey",
+    "age": 68,
+    "address": {
+        "street": "Gloria Cliff",
+        "city": "Howardside",
+        "state": "Nevada",
+        "zip": "69831"
+    },
+    "contact": {
+        "phone": "+1-812-861-0118x1030",
+        "servicePhone": "800605851"
+    },
+    "birthday": "1957-04-12",
+    "ip": "155.248.140.65",
+    "foo": "bar",
+    "profile": {
+        "about": "Easy executive challenge month difference. Now among program within difficult. View upon production finish best star.",
+        "bio": "There until dinner through. Forget quality man score determine green right. Represent whole particularly often."
+    },
+    "currency": [
+        "PAB",
+        "Panamanian balboa"
+    ]
+}
