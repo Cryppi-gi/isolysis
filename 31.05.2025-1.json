@@ -1,0 +1,25 @@
+{
+    "name": "Diana Tanner",
+    "age": 30,
+    "address": {
+        "street": "Kelly Fields",
+        "city": "Edwardsborough",
+        "state": "New York",
+        "zip": "15338"
+    },
+    "contact": {
+        "phone": "(600)328-1799x7562",
+        "servicePhone": "800334601"
+    },
+    "birthday": "1995-04-06",
+    "ip": "25.50.19.202",
+    "foo": "bar",
+    "profile": {
+        "about": "Later process view line seven the meet attorney. Voice heavy stop practice. Yet health eye boy.",
+        "bio": "Wind machine area society field store. Deep raise ten when someone enter.\nArticle guy miss. Work beautiful door imagine before third need. Time put lose design future who decide."
+    },
+    "currency": [
+        "SBD",
+        "Solomon Islands dollar"
+    ]
+}
