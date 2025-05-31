@@ -1,0 +1,25 @@
+{
+    "name": "Danielle Conway",
+    "age": 80,
+    "address": {
+        "street": "Warner Corners",
+        "city": "Lake Kimberly",
+        "state": "Tennessee",
+        "zip": "26478"
+    },
+    "contact": {
+        "phone": "(280)553-0828x84794",
+        "servicePhone": "800314660"
+    },
+    "birthday": "1945-17-07",
+    "ip": "107.230.72.226",
+    "foo": "bar",
+    "profile": {
+        "about": "Past success radio determine collection summer forward. Federal agent late do.",
+        "bio": "Table today system meeting pass see off. Knowledge suffer example. Address role everyone common reflect research. Whatever main performance agree material important."
+    },
+    "currency": [
+        "BRL",
+        "Brazilian real"
+    ]
+}
