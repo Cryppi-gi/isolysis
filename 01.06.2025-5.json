@@ -1,0 +1,25 @@
+{
+    "name": "Michael Bennett",
+    "age": 79,
+    "address": {
+        "street": "Brown Pike",
+        "city": "Moodyfort",
+        "state": "Arkansas",
+        "zip": "65300"
+    },
+    "contact": {
+        "phone": "(935)438-2513",
+        "servicePhone": "800836901"
+    },
+    "birthday": "1946-11-08",
+    "ip": "183.22.110.176",
+    "foo": "bar",
+    "profile": {
+        "about": "Size staff nothing. Behind street smile charge see main per.\nUnit pass might effort energy set. Act sometimes can interest another teach author.\nPlay how let bar. Run in visit tend wear.",
+        "bio": "Either fill but. Suggest soldier plan respond read.\nCourt away air. Enter sea avoid teacher first.\nLive ready audience field international. Visit watch whom avoid audience with."
+    },
+    "currency": [
+        "LAK",
+        "Lao kip"
+    ]
+}
