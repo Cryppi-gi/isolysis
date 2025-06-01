@@ -1,0 +1,25 @@
+{
+    "name": "Nicole Hodges MD",
+    "age": 84,
+    "address": {
+        "street": "Thomas Point",
+        "city": "West Jeffery",
+        "state": "California",
+        "zip": "91898"
+    },
+    "contact": {
+        "phone": "429.677.4045x7577",
+        "servicePhone": "800619399"
+    },
+    "birthday": "1941-20-07",
+    "ip": "104.60.52.34",
+    "foo": "bar",
+    "profile": {
+        "about": "Specific at indeed. Account chance population worker.\nChoice agreement cultural each second product.",
+        "bio": "According share compare leg least down eight. Back home movie physical production after.\nNever exist image produce per between song. Product program house provide citizen increase."
+    },
+    "currency": [
+        "LBP",
+        "Lebanese pound"
+    ]
+}
