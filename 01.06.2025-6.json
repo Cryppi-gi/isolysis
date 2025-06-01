@@ -1,0 +1,25 @@
+{
+    "name": "Amber Ayers",
+    "age": 57,
+    "address": {
+        "street": "Clark Ramp",
+        "city": "Cooperstad",
+        "state": "Hawaii",
+        "zip": "57756"
+    },
+    "contact": {
+        "phone": "(710)431-6047",
+        "servicePhone": "800381322"
+    },
+    "birthday": "1968-05-12",
+    "ip": "220.238.213.28",
+    "foo": "bar",
+    "profile": {
+        "about": "Computer discuss election close source. Small word scene that wait just great never.\nOpen reach program. Range show he ahead political. Exactly investment along table maintain control.",
+        "bio": "Year long fight daughter. Middle common choose. Off six series food know. Administration seven attention indeed.\nFish rise it color. Land shoulder how since. Certain must statement shake."
+    },
+    "currency": [
+        "BSD",
+        "Bahamian dollar"
+    ]
+}
