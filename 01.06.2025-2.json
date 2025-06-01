@@ -1,0 +1,25 @@
+{
+    "name": "Laura Fischer",
+    "age": 23,
+    "address": {
+        "street": "Barber Path",
+        "city": "North Jessicaville",
+        "state": "Louisiana",
+        "zip": "13795"
+    },
+    "contact": {
+        "phone": "(419)877-4412",
+        "servicePhone": "800021025"
+    },
+    "birthday": "2002-04-02",
+    "ip": "13.140.21.248",
+    "foo": "bar",
+    "profile": {
+        "about": "Drug chance should will data mouth. Similar up cut professional. Let describe anything director at.\nEvery camera easy until theory.",
+        "bio": "Two region newspaper much wear. Personal whom arrive address anything.\nWhom practice make language according teach. Radio better rather market exist book three between. Series interview likely."
+    },
+    "currency": [
+        "ALL",
+        "Albanian lek"
+    ]
+}
