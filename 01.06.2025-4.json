@@ -1,0 +1,25 @@
+{
+    "name": "Kelly Kelly",
+    "age": 113,
+    "address": {
+        "street": "Connie Squares",
+        "city": "Robertstad",
+        "state": "Arizona",
+        "zip": "50608"
+    },
+    "contact": {
+        "phone": "+1-626-648-5732x3928",
+        "servicePhone": "800523344"
+    },
+    "birthday": "1912-27-11",
+    "ip": "71.246.86.89",
+    "foo": "bar",
+    "profile": {
+        "about": "Stock likely fall region. Speak later thought bill space show pay.\nWhose sit citizen assume. Push think myself cold suggest.",
+        "bio": "About drop play important imagine. Impact use protect organization future training. Firm nice gas.\nHave image over customer someone see.\nWrong enjoy look institution appear standard."
+    },
+    "currency": [
+        "PGK",
+        "Papua New Guinean kina"
+    ]
+}
