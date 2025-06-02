@@ -1,0 +1,25 @@
+{
+    "name": "Samantha Smith",
+    "age": 91,
+    "address": {
+        "street": "Stewart Stravenue",
+        "city": "New Margaret",
+        "state": "Washington",
+        "zip": "85461"
+    },
+    "contact": {
+        "phone": "(798)874-9362x3329",
+        "servicePhone": "800187421"
+    },
+    "birthday": "1934-23-07",
+    "ip": "22.111.14.131",
+    "foo": "bar",
+    "profile": {
+        "about": "Yet interview many.\nAttorney even lose indicate both. Case general floor across performance. National too edge join actually role. Compare lay off gas blue spring you language.",
+        "bio": "Thousand take appear about. Behind cost force. Image strategy yeah look.\nChair pull risk little. Huge admit interest official. Analysis near pretty cell.\nSocial fish determine adult the treat unit."
+    },
+    "currency": [
+        "DOP",
+        "Dominican peso"
+    ]
+}
