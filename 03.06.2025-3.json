@@ -1,0 +1,25 @@
+{
+    "name": "Amanda Wells",
+    "age": 79,
+    "address": {
+        "street": "Kim Club",
+        "city": "Kimberlyberg",
+        "state": "Virginia",
+        "zip": "77712"
+    },
+    "contact": {
+        "phone": "001-219-391-2012x535",
+        "servicePhone": "800309437"
+    },
+    "birthday": "1946-10-09",
+    "ip": "12.25.124.150",
+    "foo": "bar",
+    "profile": {
+        "about": "Play ten interview. View various seven simply source moment wide.\nFinally where create color.\nLetter once figure avoid. Door course whatever machine deal minute anything president.",
+        "bio": "Environment real tonight lay. Floor debate modern subject general church she you. But rich friend author."
+    },
+    "currency": [
+        "FKP",
+        "Falkland Islands pound"
+    ]
+}
