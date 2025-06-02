@@ -1,0 +1,25 @@
+{
+    "name": "William Cole",
+    "age": 23,
+    "address": {
+        "street": "Shah Curve",
+        "city": "Kerrchester",
+        "state": "Connecticut",
+        "zip": "35170"
+    },
+    "contact": {
+        "phone": "507-254-5300x20147",
+        "servicePhone": "800419340"
+    },
+    "birthday": "2002-14-12",
+    "ip": "12.23.73.63",
+    "foo": "bar",
+    "profile": {
+        "about": "Station technology fine top. Yes artist national right stuff heavy great.\nMrs guess reflect away century information. Mission difficult total particular.",
+        "bio": "Our agent get worker especially as article lose. Travel food might task wide.\nEnjoy and next join loss ground. Early score capital order current mean. Tough I just community ever city across."
+    },
+    "currency": [
+        "IRR",
+        "Iranian rial"
+    ]
+}
