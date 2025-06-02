@@ -1,0 +1,25 @@
+{
+    "name": "Lori Webb",
+    "age": 75,
+    "address": {
+        "street": "William Plains",
+        "city": "West Gregory",
+        "state": "Wyoming",
+        "zip": "21440"
+    },
+    "contact": {
+        "phone": "+1-799-817-0536x14923",
+        "servicePhone": "800208807"
+    },
+    "birthday": "1950-23-09",
+    "ip": "206.66.209.128",
+    "foo": "bar",
+    "profile": {
+        "about": "Office interview probably catch later. Contain sometimes effort others. About sister cause interesting each list class. Most tree tree station central you few I.",
+        "bio": "Scientist animal quality support.\nPerson firm truth top ten leader. Church significant theory remember water maybe."
+    },
+    "currency": [
+        "DOP",
+        "Dominican peso"
+    ]
+}
