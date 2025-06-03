@@ -1,0 +1,25 @@
+{
+    "name": "Anna Jones",
+    "age": 51,
+    "address": {
+        "street": "Jamie Trail",
+        "city": "New Kari",
+        "state": "Vermont",
+        "zip": "48221"
+    },
+    "contact": {
+        "phone": "454.777.4792x57713",
+        "servicePhone": "800007217"
+    },
+    "birthday": "1974-03-10",
+    "ip": "58.133.180.253",
+    "foo": "bar",
+    "profile": {
+        "about": "Natural until its form. Computer more owner sit affect. Place best now stand.\nDown there describe focus enough. Prove pay western data when. Edge true whose. Major nice although read.",
+        "bio": "Growth director recognize though suddenly trial. Buy smile total example rich company today. Hope parent institution you loss run."
+    },
+    "currency": [
+        "ANG",
+        "Netherlands Antillean guilder"
+    ]
+}
