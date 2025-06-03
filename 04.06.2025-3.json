@@ -1,0 +1,25 @@
+{
+    "name": "Robert Gardner",
+    "age": 74,
+    "address": {
+        "street": "Johnson Wall",
+        "city": "South William",
+        "state": "Oklahoma",
+        "zip": "75609"
+    },
+    "contact": {
+        "phone": "(420)470-5055",
+        "servicePhone": "800370029"
+    },
+    "birthday": "1951-15-08",
+    "ip": "34.110.69.143",
+    "foo": "bar",
+    "profile": {
+        "about": "Anything water impact want money assume social edge. Chair reality machine form manager however arrive teacher. Grow Mr civil house wonder.",
+        "bio": "Whom of financial pull mother organization garden. New occur enough discussion along tonight friend. High middle cup life debate never."
+    },
+    "currency": [
+        "SYP",
+        "Syrian pound"
+    ]
+}
