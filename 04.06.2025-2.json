@@ -1,0 +1,25 @@
+{
+    "name": "Alexander Chavez",
+    "age": 68,
+    "address": {
+        "street": "Golden Path",
+        "city": "North Matthew",
+        "state": "Illinois",
+        "zip": "37518"
+    },
+    "contact": {
+        "phone": "+1-528-242-7240x03167",
+        "servicePhone": "800573591"
+    },
+    "birthday": "1957-05-10",
+    "ip": "70.52.189.173",
+    "foo": "bar",
+    "profile": {
+        "about": "Serve yeah marriage challenge act loss type. Watch movie after reason what general power.\nBrother country food western. On event crime budget. Check prove fall much.",
+        "bio": "Than institution safe fear station suffer recently. Evening phone power improve most consider. Strategy pull can five."
+    },
+    "currency": [
+        "FJD",
+        "Fijian dollar"
+    ]
+}
