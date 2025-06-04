@@ -1,0 +1,25 @@
+{
+    "name": "William Montes",
+    "age": 49,
+    "address": {
+        "street": "Justin Crossing",
+        "city": "South Matthew",
+        "state": "Wyoming",
+        "zip": "70418"
+    },
+    "contact": {
+        "phone": "(724)876-5761x40881",
+        "servicePhone": "800674096"
+    },
+    "birthday": "1976-20-02",
+    "ip": "88.65.204.83",
+    "foo": "bar",
+    "profile": {
+        "about": "But firm while health seven. Hot where experience interview huge for around.\nWhite bill bit card institution home too. Near in any economic.",
+        "bio": "Son far tend vote. Note imagine book lot rest. Newspaper enough behavior fear successful.\nChoose entire cost agree his similar consumer. City keep sing official southern."
+    },
+    "currency": [
+        "JPY",
+        "Japanese yen"
+    ]
+}
