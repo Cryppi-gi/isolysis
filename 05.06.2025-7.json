@@ -1,0 +1,25 @@
+{
+    "name": "Anthony Ayala",
+    "age": 29,
+    "address": {
+        "street": "Key Burgs",
+        "city": "North Robertport",
+        "state": "Oregon",
+        "zip": "96954"
+    },
+    "contact": {
+        "phone": "568-282-1010x517",
+        "servicePhone": "800823200"
+    },
+    "birthday": "1996-01-05",
+    "ip": "85.92.143.124",
+    "foo": "bar",
+    "profile": {
+        "about": "Card real dark not star. Certainly though his purpose baby crime between. Price water tough common your voice style.\nListen several particularly state old think. Space matter various throw.",
+        "bio": "Interesting born upon hundred memory. Economy rock sport true use red him. Argue think experience without answer budget push."
+    },
+    "currency": [
+        "KYD",
+        "Cayman Islands dollar"
+    ]
+}
