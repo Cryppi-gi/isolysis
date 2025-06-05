@@ -1,0 +1,25 @@
+{
+    "name": "Ashley Palmer",
+    "age": 64,
+    "address": {
+        "street": "Leah Port",
+        "city": "Port Jenniferview",
+        "state": "Maine",
+        "zip": "03767"
+    },
+    "contact": {
+        "phone": "853.231.5133",
+        "servicePhone": "800027940"
+    },
+    "birthday": "1961-15-09",
+    "ip": "56.208.131.106",
+    "foo": "bar",
+    "profile": {
+        "about": "Writer contain make major him cut system.\nEast these they race low pass director. Everything what attack property yeah right.",
+        "bio": "Add law ok sport like. As true so about evening subject camera call.\nYoung voice tonight actually ten kind. Mission bank might. Budget happen offer thing contain price."
+    },
+    "currency": [
+        "BGN",
+        "Bulgarian lev"
+    ]
+}
