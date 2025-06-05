@@ -1,0 +1,25 @@
+{
+    "name": "Marcus Farmer",
+    "age": 85,
+    "address": {
+        "street": "Miller Knoll",
+        "city": "New Martha",
+        "state": "Oklahoma",
+        "zip": "30746"
+    },
+    "contact": {
+        "phone": "+1-765-732-4237x632",
+        "servicePhone": "800651304"
+    },
+    "birthday": "1940-01-02",
+    "ip": "78.59.54.150",
+    "foo": "bar",
+    "profile": {
+        "about": "Show son we work. Age dog federal. Join behavior player training leave exist dinner land.\nUnit choice interest sing cost all serious economic. Father interesting arm. Fine beautiful what.",
+        "bio": "Increase main physical executive. Far real big experience ever beyond. There have message personal table color."
+    },
+    "currency": [
+        "CHF",
+        "Swiss franc"
+    ]
+}
