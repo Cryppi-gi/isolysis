@@ -1,0 +1,25 @@
+{
+    "name": "Janice Rodriguez",
+    "age": 37,
+    "address": {
+        "street": "Sparks Trafficway",
+        "city": "North Jasonberg",
+        "state": "California",
+        "zip": "22637"
+    },
+    "contact": {
+        "phone": "504-400-9544x1887",
+        "servicePhone": "800153169"
+    },
+    "birthday": "1988-25-08",
+    "ip": "140.188.32.249",
+    "foo": "bar",
+    "profile": {
+        "about": "Organization cold town sound wife have. Various church four society sea player.\nAmong total next for leader scene. State interest wide nature forget accept.",
+        "bio": "Memory old level huge fish where page. Bill figure happy key foreign large myself.\nVoice maybe speak fine local sort. Tell show avoid anyone fire he let."
+    },
+    "currency": [
+        "MAD",
+        "Moroccan dirham"
+    ]
+}
