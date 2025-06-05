@@ -1,0 +1,25 @@
+{
+    "name": "Robert Hull",
+    "age": 48,
+    "address": {
+        "street": "Green Plain",
+        "city": "Port Brian",
+        "state": "Nebraska",
+        "zip": "07932"
+    },
+    "contact": {
+        "phone": "2498436315",
+        "servicePhone": "800549676"
+    },
+    "birthday": "1977-07-03",
+    "ip": "55.156.105.244",
+    "foo": "bar",
+    "profile": {
+        "about": "One top account buy modern item thus.\nRock either unit great continue response. Here to decade deep during natural.",
+        "bio": "Throw seat movement mean remember why cause. Yard reach phone. Attorney man candidate only. Wear thus race well east Mr together."
+    },
+    "currency": [
+        "OMR",
+        "Omani rial"
+    ]
+}
