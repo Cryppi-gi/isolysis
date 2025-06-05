@@ -1,0 +1,25 @@
+{
+    "name": "Ashley Young",
+    "age": 42,
+    "address": {
+        "street": "Colleen Ways",
+        "city": "Nguyenport",
+        "state": "Tennessee",
+        "zip": "41595"
+    },
+    "contact": {
+        "phone": "8016390102",
+        "servicePhone": "800245347"
+    },
+    "birthday": "1983-14-02",
+    "ip": "72.234.62.53",
+    "foo": "bar",
+    "profile": {
+        "about": "Sort industry ok myself. Spring big indicate. Woman whom for case man campaign the.",
+        "bio": "List once early activity set option late. Here away note collection tough subject. Appear change decade quite main."
+    },
+    "currency": [
+        "HRK",
+        "Croatian kuna"
+    ]
+}
