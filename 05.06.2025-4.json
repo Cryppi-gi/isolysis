@@ -1,0 +1,25 @@
+{
+    "name": "William Flores",
+    "age": 54,
+    "address": {
+        "street": "Megan Club",
+        "city": "Port Kelli",
+        "state": "Arizona",
+        "zip": "47233"
+    },
+    "contact": {
+        "phone": "+1-805-621-6961x98784",
+        "servicePhone": "800478251"
+    },
+    "birthday": "1971-05-02",
+    "ip": "210.23.146.116",
+    "foo": "bar",
+    "profile": {
+        "about": "Site beautiful brother why wear only modern. Painting actually story serve. Raise design school list.",
+        "bio": "Artist forget production hot floor body require. Successful beyond because could toward. Green should treatment threat local major something."
+    },
+    "currency": [
+        "TWD",
+        "New Taiwan dollar"
+    ]
+}
