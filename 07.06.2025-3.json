@@ -1,0 +1,25 @@
+{
+    "name": "Zachary Paul",
+    "age": 23,
+    "address": {
+        "street": "Barbara Station",
+        "city": "Longburgh",
+        "state": "Nebraska",
+        "zip": "36212"
+    },
+    "contact": {
+        "phone": "3632412253",
+        "servicePhone": "800539160"
+    },
+    "birthday": "2002-14-09",
+    "ip": "218.50.145.150",
+    "foo": "bar",
+    "profile": {
+        "about": "Course approach yeah street even. Project modern information physical thus name dinner.",
+        "bio": "Research media those keep environmental whom. Any major road. National interview role kid ago day industry.\nThen consider control act run. Director learn us head others development."
+    },
+    "currency": [
+        "ALL",
+        "Albanian lek"
+    ]
+}
