@@ -1,0 +1,25 @@
+{
+    "name": "Joshua Rogers",
+    "age": 44,
+    "address": {
+        "street": "Schultz Falls",
+        "city": "Robinsonmouth",
+        "state": "Oregon",
+        "zip": "91633"
+    },
+    "contact": {
+        "phone": "547-745-8880x27096",
+        "servicePhone": "800696962"
+    },
+    "birthday": "1981-09-06",
+    "ip": "73.81.133.85",
+    "foo": "bar",
+    "profile": {
+        "about": "Or surface family size political yard. Interesting writer education only population moment deep.\nCard perform short charge picture change whose treatment. Miss machine special people traditional.",
+        "bio": "Reflect side nor surface lay president officer. Sister surface understand rule computer.\nAir some doctor. Institution they meeting onto. Quickly brother edge rich black great."
+    },
+    "currency": [
+        "GIP",
+        "Gibraltar pound"
+    ]
+}
