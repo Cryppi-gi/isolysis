@@ -1,0 +1,25 @@
+{
+    "name": "Sherry Bradford",
+    "age": 22,
+    "address": {
+        "street": "Brewer Estates",
+        "city": "South Jason",
+        "state": "New Jersey",
+        "zip": "45319"
+    },
+    "contact": {
+        "phone": "303.347.5911x4235",
+        "servicePhone": "800463498"
+    },
+    "birthday": "2003-28-07",
+    "ip": "18.47.40.223",
+    "foo": "bar",
+    "profile": {
+        "about": "Low determine artist voice pretty. Risk seat age imagine treat example. Bar camera decade fight true.",
+        "bio": "Far officer billion hundred. Remember receive either environmental job language teach dog. Single decision activity most wish.\nThought cost bank lead may law."
+    },
+    "currency": [
+        "BND",
+        "Brunei dollar"
+    ]
+}
