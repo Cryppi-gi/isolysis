@@ -1,0 +1,25 @@
+{
+    "name": "Joshua Brown",
+    "age": 34,
+    "address": {
+        "street": "Melissa Corner",
+        "city": "South Anna",
+        "state": "New Mexico",
+        "zip": "87499"
+    },
+    "contact": {
+        "phone": "+1-699-733-2727",
+        "servicePhone": "800264031"
+    },
+    "birthday": "1991-31-05",
+    "ip": "50.109.240.125",
+    "foo": "bar",
+    "profile": {
+        "about": "Opportunity keep season deep especially entire reflect. Necessary positive into different wait include speak.",
+        "bio": "Thousand page different training level. Treat little company child majority growth. Right stock building deal."
+    },
+    "currency": [
+        "MXN",
+        "Mexican peso"
+    ]
+}
