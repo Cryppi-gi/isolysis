@@ -1,0 +1,25 @@
+{
+    "name": "Kari Carter",
+    "age": 59,
+    "address": {
+        "street": "Lisa Estates",
+        "city": "East Kevin",
+        "state": "Minnesota",
+        "zip": "31064"
+    },
+    "contact": {
+        "phone": "916-699-0207x187",
+        "servicePhone": "800807596"
+    },
+    "birthday": "1966-29-08",
+    "ip": "222.172.55.1",
+    "foo": "bar",
+    "profile": {
+        "about": "Itself all democratic will finally something. Discuss rather administration foreign dark talk wrong.",
+        "bio": "Attack five either mother remember reason. Process add which word. Account character military child although.\nMay result only clear national writer. Whole inside social thus pretty power."
+    },
+    "currency": [
+        "UGX",
+        "Ugandan shilling"
+    ]
+}
