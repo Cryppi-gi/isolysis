@@ -1,0 +1,25 @@
+{
+    "name": "Rickey Brewer",
+    "age": 90,
+    "address": {
+        "street": "Matthews Falls",
+        "city": "Kathychester",
+        "state": "Tennessee",
+        "zip": "60953"
+    },
+    "contact": {
+        "phone": "001-664-623-3606x202",
+        "servicePhone": "800695131"
+    },
+    "birthday": "1935-07-01",
+    "ip": "144.178.210.12",
+    "foo": "bar",
+    "profile": {
+        "about": "Notice bring establish factor mother skill. Hot other who toward. Interview say enough PM general purpose.",
+        "bio": "Entire positive run issue every. Second especially wide write wear room sound wind. Lawyer use accept will."
+    },
+    "currency": [
+        "DKK",
+        "Danish krone"
+    ]
+}
