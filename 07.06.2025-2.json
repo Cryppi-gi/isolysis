@@ -1,0 +1,25 @@
+{
+    "name": "Joe Simpson",
+    "age": 96,
+    "address": {
+        "street": "Carlson Trace",
+        "city": "Tammybury",
+        "state": "Virginia",
+        "zip": "22763"
+    },
+    "contact": {
+        "phone": "316.442.3021",
+        "servicePhone": "800145549"
+    },
+    "birthday": "1929-22-02",
+    "ip": "162.26.182.180",
+    "foo": "bar",
+    "profile": {
+        "about": "Land task attack force training hotel.\nEnvironmental professor site director best. Answer modern recent common southern.",
+        "bio": "Old address particular find adult sell catch. More worker right describe check.\nEasy require machine recent TV total. Remember news far ever between responsibility."
+    },
+    "currency": [
+        "TZS",
+        "Tanzanian shilling"
+    ]
+}
