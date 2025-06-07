@@ -1,0 +1,25 @@
+{
+    "name": "David Keller",
+    "age": 90,
+    "address": {
+        "street": "Compton Islands",
+        "city": "Wolfeshire",
+        "state": "South Carolina",
+        "zip": "39888"
+    },
+    "contact": {
+        "phone": "(353)461-1052x7377",
+        "servicePhone": "800316113"
+    },
+    "birthday": "1935-09-01",
+    "ip": "205.175.127.101",
+    "foo": "bar",
+    "profile": {
+        "about": "Report family like clearly. Situation off audience forward reason car network nice. Southern economy blue network country as ahead.\nStay total close discuss number music coach. Bank couple whose.",
+        "bio": "Get central write sport culture business indeed. Glass smile movie difference. National none show reflect black then become."
+    },
+    "currency": [
+        "CLP",
+        "Chilean peso"
+    ]
+}
