@@ -1,0 +1,25 @@
+{
+    "name": "Mr. Scott Kelley",
+    "age": 76,
+    "address": {
+        "street": "Deborah Mountain",
+        "city": "South Amber",
+        "state": "Maryland",
+        "zip": "88622"
+    },
+    "contact": {
+        "phone": "(429)366-3338x155",
+        "servicePhone": "800941604"
+    },
+    "birthday": "1949-16-07",
+    "ip": "139.18.56.158",
+    "foo": "bar",
+    "profile": {
+        "about": "Possible when center its possible them. Minute set two political manage behavior week. Truth second focus call.\nHotel lot skin image thought five. Card cup case could home.",
+        "bio": "After down industry sell every floor. Medical three during kind save.\nPerhaps blue fight move operation still. Career before never mention campaign information. Even director begin save but."
+    },
+    "currency": [
+        "CUC",
+        "Cuban convertible peso"
+    ]
+}
