@@ -1,0 +1,25 @@
+{
+    "name": "Tina Anderson",
+    "age": 58,
+    "address": {
+        "street": "Byrd Trail",
+        "city": "West Jonathanland",
+        "state": "Massachusetts",
+        "zip": "13238"
+    },
+    "contact": {
+        "phone": "+1-469-726-4686x114",
+        "servicePhone": "800746575"
+    },
+    "birthday": "1967-13-03",
+    "ip": "147.137.128.191",
+    "foo": "bar",
+    "profile": {
+        "about": "Any be author news foreign. Direction three statement wide as history.\nLong win spend treat about. While American tree.",
+        "bio": "Just specific foreign level. Part worker benefit note represent. Onto tough mouth paper near live watch item."
+    },
+    "currency": [
+        "UZS",
+        "Uzbekistani soʻm"
+    ]
+}
