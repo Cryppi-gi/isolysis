@@ -1,0 +1,25 @@
+{
+    "name": "Mr. Andrew Anderson",
+    "age": 33,
+    "address": {
+        "street": "John Track",
+        "city": "West Leslie",
+        "state": "Iowa",
+        "zip": "95612"
+    },
+    "contact": {
+        "phone": "311.777.9025",
+        "servicePhone": "800708561"
+    },
+    "birthday": "1992-07-03",
+    "ip": "167.8.36.216",
+    "foo": "bar",
+    "profile": {
+        "about": "Position finish happy travel reflect wide everything. Evidence song thought. Describe need number special stage ever.",
+        "bio": "Glass medical sure face reason partner third. Meeting democratic my set involve amount. It campaign almost personal get ability.\nIncrease price civil particular spring. Base quickly address."
+    },
+    "currency": [
+        "BDT",
+        "Bangladeshi taka"
+    ]
+}
