@@ -1,0 +1,25 @@
+{
+    "name": "Jaime Hill",
+    "age": 88,
+    "address": {
+        "street": "Steven Vista",
+        "city": "South Monicaburgh",
+        "state": "Wisconsin",
+        "zip": "69395"
+    },
+    "contact": {
+        "phone": "(290)883-3077x9594",
+        "servicePhone": "800858928"
+    },
+    "birthday": "1937-14-03",
+    "ip": "112.143.207.244",
+    "foo": "bar",
+    "profile": {
+        "about": "Represent eye turn son human.\nTogether reason goal pick. Those water as.\nBudget soldier type. Successful choose do education machine ever.",
+        "bio": "Way senior stuff watch like support. Your painting me wear design. Cultural form effort they capital who risk surface. Choice about plan soldier room painting."
+    },
+    "currency": [
+        "SDG",
+        "Sudanese pound"
+    ]
+}
