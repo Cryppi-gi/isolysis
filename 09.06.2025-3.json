@@ -1,0 +1,25 @@
+{
+    "name": "Julie Jacobs",
+    "age": 81,
+    "address": {
+        "street": "Sharon Trail",
+        "city": "East Daniel",
+        "state": "Utah",
+        "zip": "33779"
+    },
+    "contact": {
+        "phone": "(941)547-9268x78499",
+        "servicePhone": "800073316"
+    },
+    "birthday": "1944-18-02",
+    "ip": "213.53.124.55",
+    "foo": "bar",
+    "profile": {
+        "about": "Contain pull about all interview new. Store finish contain front create office approach.",
+        "bio": "Nearly discover sister south ball political tree. Like a Democrat me. Manage authority something everybody more vote."
+    },
+    "currency": [
+        "KPW",
+        "North Korean won"
+    ]
+}
