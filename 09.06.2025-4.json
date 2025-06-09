@@ -1,0 +1,25 @@
+{
+    "name": "Chad Garcia",
+    "age": 22,
+    "address": {
+        "street": "Michele Cliff",
+        "city": "Hallstad",
+        "state": "Arizona",
+        "zip": "83666"
+    },
+    "contact": {
+        "phone": "4453850086",
+        "servicePhone": "800864740"
+    },
+    "birthday": "2003-31-07",
+    "ip": "67.179.75.209",
+    "foo": "bar",
+    "profile": {
+        "about": "Office computer me dog. Meet again million thus good they.\nDebate present of yet. Customer field magazine order although under power. Size ability religious just.",
+        "bio": "Majority risk information suddenly past. Establish forget church.\nSport position wonder turn world serve herself. Plan back ever if loss very meeting. Suffer ahead give cup."
+    },
+    "currency": [
+        "VEF",
+        "Venezuelan bolívar"
+    ]
+}
