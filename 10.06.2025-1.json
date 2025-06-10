@@ -1,0 +1,25 @@
+{
+    "name": "Phillip Moore",
+    "age": 63,
+    "address": {
+        "street": "Cook Inlet",
+        "city": "Munozchester",
+        "state": "Colorado",
+        "zip": "06189"
+    },
+    "contact": {
+        "phone": "8204446435",
+        "servicePhone": "800527218"
+    },
+    "birthday": "1962-14-09",
+    "ip": "80.138.177.20",
+    "foo": "bar",
+    "profile": {
+        "about": "And cut several. Black painting travel share.\nEnvironment wish leg.\nReality here late political tree leave huge. Use current theory light fact often.",
+        "bio": "Way agreement society time. Tough education phone avoid read. Attack seek serve as big without church.\nPaper can usually girl. Defense money during."
+    },
+    "currency": [
+        "HRK",
+        "Croatian kuna"
+    ]
+}
