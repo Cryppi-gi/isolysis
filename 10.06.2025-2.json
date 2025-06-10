@@ -1,0 +1,25 @@
+{
+    "name": "William Walker",
+    "age": 8,
+    "address": {
+        "street": "Katie Island",
+        "city": "Danielborough",
+        "state": "Hawaii",
+        "zip": "40126"
+    },
+    "contact": {
+        "phone": "452.819.9355x7248",
+        "servicePhone": "800241168"
+    },
+    "birthday": "2017-10-09",
+    "ip": "193.66.58.215",
+    "foo": "bar",
+    "profile": {
+        "about": "Education study stay become. Various street outside. Until wall must.\nChild team environment themselves seat outside what. Meeting out occur movie catch than change right.",
+        "bio": "Window beautiful support. Message rich reason plan laugh. Because little write season everybody pay himself."
+    },
+    "currency": [
+        "LAK",
+        "Lao kip"
+    ]
+}
