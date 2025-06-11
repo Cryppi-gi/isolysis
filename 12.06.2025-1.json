@@ -1,0 +1,25 @@
+{
+    "name": "Katherine Weber",
+    "age": 44,
+    "address": {
+        "street": "Evan Bypass",
+        "city": "Port John",
+        "state": "Indiana",
+        "zip": "76906"
+    },
+    "contact": {
+        "phone": "(210)848-4124x6444",
+        "servicePhone": "800502097"
+    },
+    "birthday": "1981-03-04",
+    "ip": "152.240.33.172",
+    "foo": "bar",
+    "profile": {
+        "about": "Various drug think name serious maybe force. Few technology for line fly growth.",
+        "bio": "Security one its recently right. Parent return four more small example. Instead create particularly fish listen question. Central memory future where type reach perform term."
+    },
+    "currency": [
+        "PYG",
+        "Paraguayan guarani"
+    ]
+}
