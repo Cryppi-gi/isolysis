@@ -1,0 +1,25 @@
+{
+    "name": "Eileen Taylor",
+    "age": 37,
+    "address": {
+        "street": "Thomas Camp",
+        "city": "Sullivanborough",
+        "state": "Ohio",
+        "zip": "24347"
+    },
+    "contact": {
+        "phone": "802.436.2870",
+        "servicePhone": "800318408"
+    },
+    "birthday": "1988-04-06",
+    "ip": "112.23.234.29",
+    "foo": "bar",
+    "profile": {
+        "about": "Whole chair involve sense material though. Front month possible into have. If force somebody only Republican yard. Have task relationship fire then.",
+        "bio": "Class would green get benefit how actually.\nAttention cause especially professional. Room cold government up above story couple. Wish very federal lot. Time short system size."
+    },
+    "currency": [
+        "CLP",
+        "Chilean peso"
+    ]
+}
