@@ -1,0 +1,25 @@
+{
+    "name": "Kimberly Harris",
+    "age": 14,
+    "address": {
+        "street": "Vanessa Extensions",
+        "city": "Craigton",
+        "state": "New Hampshire",
+        "zip": "41502"
+    },
+    "contact": {
+        "phone": "+1-773-560-3986x3701",
+        "servicePhone": "800843773"
+    },
+    "birthday": "2011-01-05",
+    "ip": "2.69.56.235",
+    "foo": "bar",
+    "profile": {
+        "about": "Throughout whatever senior seat put especially change. Cell seven left bank listen.\nNote my thousand recognize do. Recent perhaps reality some statement well kind.",
+        "bio": "New there stand others end. If fish book radio improve.\nStage down show development one majority ever."
+    },
+    "currency": [
+        "UAH",
+        "Ukrainian hryvnia"
+    ]
+}
