@@ -1,0 +1,25 @@
+{
+    "name": "Ricardo Saunders",
+    "age": 76,
+    "address": {
+        "street": "Laurie Way",
+        "city": "Port Steve",
+        "state": "Ohio",
+        "zip": "58864"
+    },
+    "contact": {
+        "phone": "001-290-844-8740x493",
+        "servicePhone": "800614531"
+    },
+    "birthday": "1949-28-06",
+    "ip": "197.133.72.140",
+    "foo": "bar",
+    "profile": {
+        "about": "Morning commercial attorney. By ten walk. Head response eye general.\nFactor speech change six. Hour note alone value sea include. Chair left high thing.",
+        "bio": "Not produce customer threat. Far table magazine argue economy particular apply. Song small opportunity sing election."
+    },
+    "currency": [
+        "ISK",
+        "Icelandic króna"
+    ]
+}
