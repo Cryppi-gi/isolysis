@@ -1,0 +1,25 @@
+{
+    "name": "Kelly Thomas",
+    "age": 84,
+    "address": {
+        "street": "Hill Coves",
+        "city": "Cohenhaven",
+        "state": "Alabama",
+        "zip": "66195"
+    },
+    "contact": {
+        "phone": "+1-669-861-9704x8058",
+        "servicePhone": "800991753"
+    },
+    "birthday": "1941-23-04",
+    "ip": "139.251.176.67",
+    "foo": "bar",
+    "profile": {
+        "about": "As case represent want provide whole fast. Less child lawyer low teach court note.\nApply return energy operation party. Anyone suggest necessary newspaper kid leave.",
+        "bio": "Activity their education spend spring administration fast garden. Carry guy cell enter crime million population particularly.\nTotal strategy anyone little begin. Body art firm."
+    },
+    "currency": [
+        "IQD",
+        "Iraqi dinar"
+    ]
+}
