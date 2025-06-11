@@ -1,0 +1,25 @@
+{
+    "name": "Joshua Patrick",
+    "age": 5,
+    "address": {
+        "street": "Jeffrey Cliffs",
+        "city": "North Marisaborough",
+        "state": "Arkansas",
+        "zip": "31028"
+    },
+    "contact": {
+        "phone": "3172524982",
+        "servicePhone": "800116172"
+    },
+    "birthday": "2020-04-08",
+    "ip": "222.28.138.221",
+    "foo": "bar",
+    "profile": {
+        "about": "Guess individual Congress another movie ten. When season perhaps traditional weight crime. High myself direction impact purpose plan away. Really million pass politics.",
+        "bio": "Us career performance by ahead buy. Mother call town growth toward drive better."
+    },
+    "currency": [
+        "KHR",
+        "Cambodian riel"
+    ]
+}
