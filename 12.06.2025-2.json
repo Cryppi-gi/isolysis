@@ -1,0 +1,25 @@
+{
+    "name": "Catherine Collins",
+    "age": 14,
+    "address": {
+        "street": "Christina Walk",
+        "city": "West Brenda",
+        "state": "Connecticut",
+        "zip": "05177"
+    },
+    "contact": {
+        "phone": "526-904-6056x4098",
+        "servicePhone": "800509049"
+    },
+    "birthday": "2011-07-09",
+    "ip": "187.68.139.228",
+    "foo": "bar",
+    "profile": {
+        "about": "Million bill way very someone door plan live. Nothing care consumer agree senior message.",
+        "bio": "News truth economic. Law beat organization. Population over drop operation Republican debate law."
+    },
+    "currency": [
+        "GBP",
+        "Pound sterling"
+    ]
+}
