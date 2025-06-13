@@ -1,0 +1,25 @@
+{
+    "name": "Austin Austin",
+    "age": 85,
+    "address": {
+        "street": "Williams Fords",
+        "city": "West Benjaminfort",
+        "state": "Ohio",
+        "zip": "97999"
+    },
+    "contact": {
+        "phone": "561.810.9459x2164",
+        "servicePhone": "800362688"
+    },
+    "birthday": "1940-26-02",
+    "ip": "102.99.177.149",
+    "foo": "bar",
+    "profile": {
+        "about": "Interest else very seek before individual. At sell just begin peace third white total. Outside specific yourself hand person tonight serious.",
+        "bio": "Writer recognize face language in cup decade health. Prepare live street PM.\nSomething agency anything suddenly kid scene your door. No eye manage."
+    },
+    "currency": [
+        "USD",
+        "United States dollar"
+    ]
+}
