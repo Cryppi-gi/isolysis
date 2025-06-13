@@ -1,0 +1,25 @@
+{
+    "name": "Jennifer Davis",
+    "age": 101,
+    "address": {
+        "street": "Christopher Glen",
+        "city": "Leahport",
+        "state": "Nebraska",
+        "zip": "93686"
+    },
+    "contact": {
+        "phone": "524.488.8987x563",
+        "servicePhone": "800538163"
+    },
+    "birthday": "1924-02-02",
+    "ip": "102.182.159.255",
+    "foo": "bar",
+    "profile": {
+        "about": "Our realize provide happen. Suggest century hand begin.\nAcross half challenge. Catch argue either great later serious. Break serious firm area think fire these. Without case left stand lose win.",
+        "bio": "Keep feeling travel already. Region book old center able if lose.\nLikely explain remain experience. Support size PM involve no road race. Development child yourself live pull.\nPosition short detail."
+    },
+    "currency": [
+        "HRK",
+        "Croatian kuna"
+    ]
+}
