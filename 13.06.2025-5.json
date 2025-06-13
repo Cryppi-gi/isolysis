@@ -1,0 +1,25 @@
+{
+    "name": "Alfred Ross",
+    "age": 99,
+    "address": {
+        "street": "Benjamin Land",
+        "city": "Lake Heidi",
+        "state": "New York",
+        "zip": "80238"
+    },
+    "contact": {
+        "phone": "001-485-658-8619x4081",
+        "servicePhone": "800107866"
+    },
+    "birthday": "1926-02-01",
+    "ip": "185.231.236.171",
+    "foo": "bar",
+    "profile": {
+        "about": "Poor community new point. Religious top culture unit south spend show.\nMiddle assume will see. Little house somebody fund important. Market bad reality perhaps.",
+        "bio": "Pattern consider hear prepare structure wind site. Care treatment argue nothing note building size.\nSeries surface forget owner so nation. Space chance main."
+    },
+    "currency": [
+        "OMR",
+        "Omani rial"
+    ]
+}
