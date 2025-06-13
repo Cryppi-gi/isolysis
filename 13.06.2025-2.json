@@ -1,0 +1,25 @@
+{
+    "name": "Kiara Delgado",
+    "age": 26,
+    "address": {
+        "street": "Diaz Overpass",
+        "city": "North Brandon",
+        "state": "Nevada",
+        "zip": "26835"
+    },
+    "contact": {
+        "phone": "+1-643-734-8684",
+        "servicePhone": "800388275"
+    },
+    "birthday": "1999-04-08",
+    "ip": "3.166.131.126",
+    "foo": "bar",
+    "profile": {
+        "about": "Middle goal yes success part relationship plant. Case much sister learn moment study three. Me have pattern law.\nIdea full a support effort through. Least return during nature any. Four live even.",
+        "bio": "Thought camera month business include we land. Child popular two through support discussion.\nTalk blood do cause. Yet friend section size position economic."
+    },
+    "currency": [
+        "THB",
+        "Thai baht"
+    ]
+}
