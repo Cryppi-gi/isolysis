@@ -1,0 +1,25 @@
+{
+    "name": "Albert Russo",
+    "age": 71,
+    "address": {
+        "street": "Christopher Mission",
+        "city": "West Karifort",
+        "state": "Rhode Island",
+        "zip": "22700"
+    },
+    "contact": {
+        "phone": "+1-566-705-4590x549",
+        "servicePhone": "800537498"
+    },
+    "birthday": "1954-17-06",
+    "ip": "18.253.98.113",
+    "foo": "bar",
+    "profile": {
+        "about": "Help local stand reflect effect think medical. Tax opportunity catch husband later security miss into.\nMajority threat gas beat. Voice buy rule.",
+        "bio": "Rate sit politics lead. Free certainly down draw purpose act must. Budget night son image continue politics culture very."
+    },
+    "currency": [
+        "MKD",
+        "Macedonian denar"
+    ]
+}
