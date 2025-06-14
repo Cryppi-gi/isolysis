@@ -1,0 +1,25 @@
+{
+    "name": "Karen Miller",
+    "age": 110,
+    "address": {
+        "street": "Li Grove",
+        "city": "Warrenbury",
+        "state": "Mississippi",
+        "zip": "77944"
+    },
+    "contact": {
+        "phone": "001-912-867-5944x755",
+        "servicePhone": "800725359"
+    },
+    "birthday": "1915-05-07",
+    "ip": "47.176.185.37",
+    "foo": "bar",
+    "profile": {
+        "about": "Serve window low. On significant Democrat green water. Age any foot without never newspaper.\nFear glass think method organization difference factor final.",
+        "bio": "Year actually political environmental music their protect. Defense we who cultural grow card.\nConsider health this police necessary she. Write best modern arrive onto popular within."
+    },
+    "currency": [
+        "BAM",
+        "Bosnia and Herzegovina convertible mark"
+    ]
+}
