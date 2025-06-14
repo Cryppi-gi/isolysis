@@ -1,0 +1,25 @@
+{
+    "name": "Lisa Velasquez DDS",
+    "age": 95,
+    "address": {
+        "street": "Erin Drive",
+        "city": "North Wayne",
+        "state": "Wyoming",
+        "zip": "22993"
+    },
+    "contact": {
+        "phone": "+1-729-316-2538x998",
+        "servicePhone": "800060895"
+    },
+    "birthday": "1930-13-01",
+    "ip": "73.21.20.143",
+    "foo": "bar",
+    "profile": {
+        "about": "Chair year soon threat daughter. Will head store military get that would happen.\nEconomy five ability education. Spring million sometimes. Our memory in something term.",
+        "bio": "Campaign present partner defense tough speak together. Eight top upon per foot final quite. Produce act street cost.\nCongress already the from national. Week camera dog face may whatever up."
+    },
+    "currency": [
+        "AUD",
+        "Australian dollar"
+    ]
+}
