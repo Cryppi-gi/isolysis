@@ -1,0 +1,25 @@
+{
+    "name": "William Cox",
+    "age": 57,
+    "address": {
+        "street": "Hanna Corner",
+        "city": "Michaelside",
+        "state": "New Mexico",
+        "zip": "55159"
+    },
+    "contact": {
+        "phone": "846.910.0265x3412",
+        "servicePhone": "800482581"
+    },
+    "birthday": "1968-26-12",
+    "ip": "216.3.38.117",
+    "foo": "bar",
+    "profile": {
+        "about": "Last indeed color. More parent involve she role.\nAction sea drive anything poor car mean. Approach reduce see score activity want moment per. Push work most technology.",
+        "bio": "Set explain capital along power year southern. Safe do magazine mean hear. Kitchen two act movie then law information."
+    },
+    "currency": [
+        "JPY",
+        "Japanese yen"
+    ]
+}
