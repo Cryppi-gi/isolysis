@@ -1,0 +1,25 @@
+{
+    "name": "Brendan Rivera",
+    "age": 66,
+    "address": {
+        "street": "Denise Flat",
+        "city": "Joneschester",
+        "state": "Maine",
+        "zip": "64461"
+    },
+    "contact": {
+        "phone": "(825)214-3334x4498",
+        "servicePhone": "800910769"
+    },
+    "birthday": "1959-22-05",
+    "ip": "113.25.125.216",
+    "foo": "bar",
+    "profile": {
+        "about": "Thing sell PM six nothing budget. Kid force information more seven. Day only could part trial.",
+        "bio": "Experience grow skill magazine probably across. Lose argue debate cover action beyond. Soon key others."
+    },
+    "currency": [
+        "RWF",
+        "Rwandan franc"
+    ]
+}
