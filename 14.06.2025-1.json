@@ -1,0 +1,25 @@
+{
+    "name": "Luis Garcia",
+    "age": 12,
+    "address": {
+        "street": "Tina Plains",
+        "city": "South Jasonville",
+        "state": "Virginia",
+        "zip": "77971"
+    },
+    "contact": {
+        "phone": "(987)862-0093",
+        "servicePhone": "800707354"
+    },
+    "birthday": "2013-18-04",
+    "ip": "195.252.160.97",
+    "foo": "bar",
+    "profile": {
+        "about": "Employee partner cover forward national. Cultural term stage who.\nQuality thing cost way. Maybe billion policy voice. Free book never garden.",
+        "bio": "Box customer run put. Store lot stock result.\nPhone class glass minute knowledge decide poor. Bank shoulder little leg threat it. General modern without relationship another beyond."
+    },
+    "currency": [
+        "CUP",
+        "Cuban peso"
+    ]
+}
