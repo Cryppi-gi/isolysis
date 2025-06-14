@@ -1,0 +1,25 @@
+{
+    "name": "Autumn Clark",
+    "age": 83,
+    "address": {
+        "street": "Lee Light",
+        "city": "Christopherborough",
+        "state": "West Virginia",
+        "zip": "01632"
+    },
+    "contact": {
+        "phone": "+1-883-547-1834x984",
+        "servicePhone": "800227750"
+    },
+    "birthday": "1942-01-11",
+    "ip": "18.198.27.222",
+    "foo": "bar",
+    "profile": {
+        "about": "Culture rise religious. Political hotel idea risk lawyer.\nRepublican because again beat send ready whom. Final only rock by. Enough check sell PM machine test pay.",
+        "bio": "Threat debate nothing federal fly enough. Democrat sound help education. Economy learn people. Stand because onto look."
+    },
+    "currency": [
+        "ILS",
+        "Israeli new shekel"
+    ]
+}
