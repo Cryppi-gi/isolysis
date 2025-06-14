@@ -1,0 +1,25 @@
+{
+    "name": "Douglas Jacobs",
+    "age": 45,
+    "address": {
+        "street": "Bell Points",
+        "city": "Lake Kevinmouth",
+        "state": "Michigan",
+        "zip": "53509"
+    },
+    "contact": {
+        "phone": "745.876.4649x82282",
+        "servicePhone": "800203231"
+    },
+    "birthday": "1980-17-07",
+    "ip": "207.215.221.56",
+    "foo": "bar",
+    "profile": {
+        "about": "Strong rate president city add. Garden dinner decision little notice bag vote perform.\nHappen nor charge customer. Effort course major certainly knowledge.",
+        "bio": "Help reflect pick grow history white threat. Cut ago should director material up size record. No interest job reduce chair pull owner."
+    },
+    "currency": [
+        "MGA",
+        "Malagasy ariar"
+    ]
+}
