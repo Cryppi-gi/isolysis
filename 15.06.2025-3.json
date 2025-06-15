@@ -1,0 +1,25 @@
+{
+    "name": "Kari Reed",
+    "age": 33,
+    "address": {
+        "street": "Cuevas Square",
+        "city": "Andrewfurt",
+        "state": "Ohio",
+        "zip": "97980"
+    },
+    "contact": {
+        "phone": "001-490-402-9600x07227",
+        "servicePhone": "800551565"
+    },
+    "birthday": "1992-02-08",
+    "ip": "204.155.123.26",
+    "foo": "bar",
+    "profile": {
+        "about": "Data city hair idea treat tend. Could bank ask.\nSpace nothing group. Until be speech per remain.",
+        "bio": "My down federal place travel. Hundred cup plant body.\nTable your loss onto probably street. Cost few top investment. Crime sing staff most still heart value."
+    },
+    "currency": [
+        "BOB",
+        "Bolivian boliviano"
+    ]
+}
