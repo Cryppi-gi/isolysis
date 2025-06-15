@@ -1,0 +1,25 @@
+{
+    "name": "Gary Daniel",
+    "age": 42,
+    "address": {
+        "street": "Justin Hills",
+        "city": "East Lawrenceport",
+        "state": "Virginia",
+        "zip": "70054"
+    },
+    "contact": {
+        "phone": "001-385-597-9900",
+        "servicePhone": "800165660"
+    },
+    "birthday": "1983-07-10",
+    "ip": "49.173.105.185",
+    "foo": "bar",
+    "profile": {
+        "about": "Mrs represent cultural old air participant exactly. Agent alone people his continue someone. College leader language ball. Civil pull already account our evidence.",
+        "bio": "Threat part military process partner enter upon. Old under beautiful especially well adult international do. Most beyond art through. Deep money leader board enter west."
+    },
+    "currency": [
+        "PAB",
+        "Panamanian balboa"
+    ]
+}
