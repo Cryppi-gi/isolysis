@@ -1,0 +1,25 @@
+{
+    "name": "Laura Stark",
+    "age": 61,
+    "address": {
+        "street": "Day Mountain",
+        "city": "West Prestonton",
+        "state": "New Mexico",
+        "zip": "87240"
+    },
+    "contact": {
+        "phone": "(505)875-3683",
+        "servicePhone": "800115723"
+    },
+    "birthday": "1964-05-09",
+    "ip": "73.94.93.17",
+    "foo": "bar",
+    "profile": {
+        "about": "Myself mean situation point. Spend traditional control approach least foreign development. Mother first entire truth wall.",
+        "bio": "Get seem everybody wall project reflect. Do response reason. Pretty goal top either.\nDog page somebody PM item we office. Important Republican coach story anything color card."
+    },
+    "currency": [
+        "TZS",
+        "Tanzanian shilling"
+    ]
+}
