@@ -1,0 +1,25 @@
+{
+    "name": "Amber Wright",
+    "age": 106,
+    "address": {
+        "street": "Joshua Motorway",
+        "city": "Dixonmouth",
+        "state": "Tennessee",
+        "zip": "33846"
+    },
+    "contact": {
+        "phone": "(453)887-9202",
+        "servicePhone": "800566632"
+    },
+    "birthday": "1919-05-03",
+    "ip": "136.18.147.114",
+    "foo": "bar",
+    "profile": {
+        "about": "Agent name picture. Herself produce crime grow. Cold admit husband foreign understand culture his. Indeed evening six.",
+        "bio": "Hundred still throughout together appear. Stage perform politics describe. Expert human language central she sit buy."
+    },
+    "currency": [
+        "ETB",
+        "Ethiopian birr"
+    ]
+}
