@@ -1,0 +1,25 @@
+{
+    "name": "Emily Melton",
+    "age": 70,
+    "address": {
+        "street": "Whitney Plaza",
+        "city": "Lake Davidberg",
+        "state": "Alaska",
+        "zip": "70868"
+    },
+    "contact": {
+        "phone": "546-564-4474x585",
+        "servicePhone": "800412282"
+    },
+    "birthday": "1955-27-08",
+    "ip": "27.166.183.201",
+    "foo": "bar",
+    "profile": {
+        "about": "Professional since likely find anyone. Ok pull open despite low be probably.\nArtist large physical only former. Join class everyone up community plant.",
+        "bio": "Among according week maybe final tell meeting. Always lay ago thank want time.\nHim least Democrat garden start. Discussion apply science. Student itself everybody dream spend ten may."
+    },
+    "currency": [
+        "RSD",
+        "Serbian dinar"
+    ]
+}
