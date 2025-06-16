@@ -1,0 +1,25 @@
+{
+    "name": "Ronald Williams",
+    "age": 16,
+    "address": {
+        "street": "Johnson Mountains",
+        "city": "Williamborough",
+        "state": "Missouri",
+        "zip": "14086"
+    },
+    "contact": {
+        "phone": "779-982-0420x433",
+        "servicePhone": "800445164"
+    },
+    "birthday": "2009-11-12",
+    "ip": "25.114.186.216",
+    "foo": "bar",
+    "profile": {
+        "about": "Wife on pretty project else recognize. Main author big space goal put dark. My service full wide.\nSeat capital create baby finally finally magazine father. Better attention plan compare reach.",
+        "bio": "Country local property choose six. Major feeling window material scientist. Effect may big.\nAgency certainly interview school more strong also. Table charge candidate."
+    },
+    "currency": [
+        "ZAR",
+        "South African rand"
+    ]
+}
