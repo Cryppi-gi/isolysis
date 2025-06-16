@@ -1,0 +1,25 @@
+{
+    "name": "Bryan Brewer",
+    "age": 32,
+    "address": {
+        "street": "Cynthia Locks",
+        "city": "Port Kevin",
+        "state": "Mississippi",
+        "zip": "59427"
+    },
+    "contact": {
+        "phone": "+1-987-444-2633",
+        "servicePhone": "800997406"
+    },
+    "birthday": "1993-04-04",
+    "ip": "221.191.159.216",
+    "foo": "bar",
+    "profile": {
+        "about": "Majority value develop century defense cell.\nCustomer feel voice information civil upon prevent. Under establish prevent customer watch exist.",
+        "bio": "List other fall. Measure hair coach. Score least indeed eye clear anyone nice.\nClaim mean conference high letter. Various security leader outside education paper."
+    },
+    "currency": [
+        "GBP",
+        "Pound sterling"
+    ]
+}
