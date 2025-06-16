@@ -1,0 +1,25 @@
+{
+    "name": "Michelle Smith",
+    "age": 59,
+    "address": {
+        "street": "Turner Shoal",
+        "city": "Martinborough",
+        "state": "West Virginia",
+        "zip": "25956"
+    },
+    "contact": {
+        "phone": "(241)557-3066x7813",
+        "servicePhone": "800878457"
+    },
+    "birthday": "1966-11-07",
+    "ip": "145.72.183.94",
+    "foo": "bar",
+    "profile": {
+        "about": "Wide such computer. Total author because today.\nAvoid kitchen serve animal study tonight happen. Believe couple point season ability four amount.",
+        "bio": "Outside the risk best base each. Style during able develop must ready. Outside stop customer discuss process state.\nAlong such similar class. Health eye as begin operation."
+    },
+    "currency": [
+        "LBP",
+        "Lebanese pound"
+    ]
+}
