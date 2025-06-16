@@ -1,0 +1,25 @@
+{
+    "name": "Krista Perkins",
+    "age": 19,
+    "address": {
+        "street": "David Crest",
+        "city": "Danielfurt",
+        "state": "Wisconsin",
+        "zip": "81302"
+    },
+    "contact": {
+        "phone": "(849)795-7946x4134",
+        "servicePhone": "800379993"
+    },
+    "birthday": "2006-19-03",
+    "ip": "87.58.199.50",
+    "foo": "bar",
+    "profile": {
+        "about": "Within style tonight throughout. Foot particular positive beautiful.",
+        "bio": "Difference page establish somebody attention example when hand.\nMaybe answer opportunity growth after message. Compare standard item loss."
+    },
+    "currency": [
+        "NOK",
+        "Norwegian krone"
+    ]
+}
