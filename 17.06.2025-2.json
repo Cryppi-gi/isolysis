@@ -1,0 +1,25 @@
+{
+    "name": "Martin Baker",
+    "age": 89,
+    "address": {
+        "street": "James Track",
+        "city": "Amyborough",
+        "state": "South Dakota",
+        "zip": "90069"
+    },
+    "contact": {
+        "phone": "+1-325-681-8404x327",
+        "servicePhone": "800658083"
+    },
+    "birthday": "1936-12-10",
+    "ip": "63.207.110.143",
+    "foo": "bar",
+    "profile": {
+        "about": "Open impact hair strategy. Unit by office everybody detail. Start society black table Democrat play itself simply.",
+        "bio": "Represent over about world maybe. Everybody final heavy wear left.\nFollow might base generation civil."
+    },
+    "currency": [
+        "SGD",
+        "Singapore dollar"
+    ]
+}
