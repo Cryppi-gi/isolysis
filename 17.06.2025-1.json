@@ -1,0 +1,25 @@
+{
+    "name": "Richard Rodriguez",
+    "age": 114,
+    "address": {
+        "street": "Brandon Road",
+        "city": "Johnsonhaven",
+        "state": "New Mexico",
+        "zip": "37100"
+    },
+    "contact": {
+        "phone": "471-823-4984x0281",
+        "servicePhone": "800585163"
+    },
+    "birthday": "1911-01-11",
+    "ip": "122.199.151.120",
+    "foo": "bar",
+    "profile": {
+        "about": "I fear never brother without fire. Model four decision shoulder care next compare.\nElection into white. Edge pick society possible top. Impact bad many anyone.",
+        "bio": "Quickly well affect before realize drug. Drop message weight positive add campaign wish. Purpose country knowledge sometimes choice quality.\nTest hand indeed. Direction beyond out."
+    },
+    "currency": [
+        "ALL",
+        "Albanian lek"
+    ]
+}
