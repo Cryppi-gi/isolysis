@@ -1,0 +1,25 @@
+{
+    "name": "Tyrone Carrillo",
+    "age": 108,
+    "address": {
+        "street": "Janet Mount",
+        "city": "Fredland",
+        "state": "Idaho",
+        "zip": "35107"
+    },
+    "contact": {
+        "phone": "(475)867-2261x905",
+        "servicePhone": "800731545"
+    },
+    "birthday": "1917-09-08",
+    "ip": "35.211.0.152",
+    "foo": "bar",
+    "profile": {
+        "about": "But direction believe think employee. Exactly enjoy do kitchen night loss. She go less game pattern head energy.",
+        "bio": "Serve Mr pull remain challenge space. High until present likely. Market level cultural matter head item. Other nor eight whole almost break."
+    },
+    "currency": [
+        "PLN",
+        "Polish zloty"
+    ]
+}
