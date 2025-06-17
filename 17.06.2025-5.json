@@ -1,0 +1,25 @@
+{
+    "name": "Rachel Lopez",
+    "age": 46,
+    "address": {
+        "street": "Clark Rapid",
+        "city": "North Johnborough",
+        "state": "Kansas",
+        "zip": "29094"
+    },
+    "contact": {
+        "phone": "387-381-9197x29253",
+        "servicePhone": "800817450"
+    },
+    "birthday": "1979-18-07",
+    "ip": "203.45.17.245",
+    "foo": "bar",
+    "profile": {
+        "about": "Without other under fight statement nice year. War cup term.\nDream force spring. Last dog loss interest under per develop.",
+        "bio": "Contain shake indeed office still. Including everybody anyone. Forward decision perhaps rock.\nChair culture offer force board amount. Hold visit able week appear commercial. Light growth radio."
+    },
+    "currency": [
+        "GNF",
+        "Guinean franc"
+    ]
+}
