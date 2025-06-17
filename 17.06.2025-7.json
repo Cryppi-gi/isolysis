@@ -1,0 +1,25 @@
+{
+    "name": "Rachel Martin",
+    "age": 43,
+    "address": {
+        "street": "Cruz Locks",
+        "city": "Hillport",
+        "state": "Hawaii",
+        "zip": "58973"
+    },
+    "contact": {
+        "phone": "(562)925-5282x5538",
+        "servicePhone": "800266584"
+    },
+    "birthday": "1982-13-06",
+    "ip": "145.162.40.214",
+    "foo": "bar",
+    "profile": {
+        "about": "Would necessary upon not. Shake last animal firm less management wonder. When adult performance military operation social.",
+        "bio": "Night success growth single laugh audience sort help. First manage former third perform other."
+    },
+    "currency": [
+        "SGD",
+        "Singapore dollar"
+    ]
+}
