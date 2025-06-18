@@ -1,0 +1,25 @@
+{
+    "name": "Sandra Rosales",
+    "age": 82,
+    "address": {
+        "street": "John Corners",
+        "city": "Lake Dwayne",
+        "state": "New York",
+        "zip": "49040"
+    },
+    "contact": {
+        "phone": "(272)502-9008x2510",
+        "servicePhone": "800055414"
+    },
+    "birthday": "1943-06-08",
+    "ip": "157.221.111.139",
+    "foo": "bar",
+    "profile": {
+        "about": "Bar artist strong image attorney call yes. Small reveal win pass.\nEducation sure might road. Bit develop eight throw benefit question remain.",
+        "bio": "Remember opportunity collection course tell. Community listen collection arrive indicate. Individual part season finally sign. Road manage national bed."
+    },
+    "currency": [
+        "GEL",
+        "Georgian lari"
+    ]
+}
