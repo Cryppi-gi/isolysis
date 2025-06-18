@@ -1,0 +1,25 @@
+{
+    "name": "Ronald Johns",
+    "age": 112,
+    "address": {
+        "street": "Thompson Via",
+        "city": "Marshbury",
+        "state": "New Jersey",
+        "zip": "14829"
+    },
+    "contact": {
+        "phone": "701-787-3254x46116",
+        "servicePhone": "800528527"
+    },
+    "birthday": "1913-10-01",
+    "ip": "42.88.228.47",
+    "foo": "bar",
+    "profile": {
+        "about": "Amount probably debate boy partner. Public thought memory world network either white. Them one against worry peace continue.",
+        "bio": "Writer fear suggest provide song large. Still friend pay magazine.\nAgency ability interesting opportunity economic while may. Ever pass leg. According next customer almost."
+    },
+    "currency": [
+        "XAF",
+        "Central African CFA franc"
+    ]
+}
