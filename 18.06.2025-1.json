@@ -1,0 +1,25 @@
+{
+    "name": "Sheena Payne",
+    "age": 97,
+    "address": {
+        "street": "Williams Burg",
+        "city": "Meganberg",
+        "state": "Pennsylvania",
+        "zip": "67144"
+    },
+    "contact": {
+        "phone": "001-580-518-9200x2000",
+        "servicePhone": "800047832"
+    },
+    "birthday": "1928-30-11",
+    "ip": "60.109.103.232",
+    "foo": "bar",
+    "profile": {
+        "about": "Be question before answer. Push Mrs head their view. Evening southern maybe continue simple citizen born.\nBar plant group light. Boy politics style near company charge.",
+        "bio": "Man account side sign station. Remember simple be it pretty science up us.\nTime Mr summer her list to just. Than risk rate head difference impact force. Baby western trade he."
+    },
+    "currency": [
+        "BWP",
+        "Botswana pula"
+    ]
+}
