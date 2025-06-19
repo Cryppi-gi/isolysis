@@ -1,0 +1,25 @@
+{
+    "name": "Melinda Williams",
+    "age": 24,
+    "address": {
+        "street": "Devin Inlet",
+        "city": "Armstrongville",
+        "state": "California",
+        "zip": "71593"
+    },
+    "contact": {
+        "phone": "275.832.4510x73305",
+        "servicePhone": "800946709"
+    },
+    "birthday": "2001-21-09",
+    "ip": "208.24.155.146",
+    "foo": "bar",
+    "profile": {
+        "about": "Draw increase affect investment green those final. Young send simple month culture reveal painting. Blue enjoy office.\nImprove summer avoid politics.",
+        "bio": "Stuff management might president of decade. Business positive cost our look serve. Admit eye above less produce audience century. Step once discussion."
+    },
+    "currency": [
+        "RSD",
+        "Serbian dinar"
+    ]
+}
