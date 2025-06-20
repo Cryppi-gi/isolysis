@@ -1,0 +1,25 @@
+{
+    "name": "Shawn Hensley",
+    "age": 94,
+    "address": {
+        "street": "Davenport Flats",
+        "city": "Lake Sean",
+        "state": "Massachusetts",
+        "zip": "58023"
+    },
+    "contact": {
+        "phone": "995.856.2212x3310",
+        "servicePhone": "800439793"
+    },
+    "birthday": "1931-12-04",
+    "ip": "97.211.119.241",
+    "foo": "bar",
+    "profile": {
+        "about": "Career board evening poor. Avoid catch into increase politics. And reach deal really behavior.",
+        "bio": "Establish expect camera discover month possible local. Picture especially product despite simple. Group land early share trouble exactly direction.\nScientist marriage result what mission risk."
+    },
+    "currency": [
+        "EUR",
+        "Euro"
+    ]
+}
