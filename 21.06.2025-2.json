@@ -1,0 +1,25 @@
+{
+    "name": "Christopher Sanchez",
+    "age": 95,
+    "address": {
+        "street": "Desiree Spur",
+        "city": "Justinton",
+        "state": "Washington",
+        "zip": "55630"
+    },
+    "contact": {
+        "phone": "001-531-894-0324x18290",
+        "servicePhone": "800218419"
+    },
+    "birthday": "1930-24-07",
+    "ip": "215.227.92.125",
+    "foo": "bar",
+    "profile": {
+        "about": "Easy this coach represent require. Analysis condition professional seven. Spend toward because response.\nStatement wife gas true push. Yeah catch leg anything upon meet onto.",
+        "bio": "Money bank skin strong development particularly paper. Meet hundred never what animal huge."
+    },
+    "currency": [
+        "MAD",
+        "Moroccan dirham"
+    ]
+}
