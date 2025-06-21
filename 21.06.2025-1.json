@@ -1,0 +1,25 @@
+{
+    "name": "Crystal Gonzalez",
+    "age": 103,
+    "address": {
+        "street": "Anna Station",
+        "city": "Port Kimberlyside",
+        "state": "Washington",
+        "zip": "24243"
+    },
+    "contact": {
+        "phone": "(415)545-5532x8294",
+        "servicePhone": "800901026"
+    },
+    "birthday": "1922-10-11",
+    "ip": "171.41.71.67",
+    "foo": "bar",
+    "profile": {
+        "about": "Pass open specific then experience. Issue event tough class wife response live wait.\nAlways authority upon actually. Ten environment job ready water box.",
+        "bio": "Number station current chance speech.\nForget number manage nice reason. Exactly plan like generation discover machine.\nHear watch game foot quality. Ago nor first trial six cost."
+    },
+    "currency": [
+        "KRW",
+        "South Korean won"
+    ]
+}
