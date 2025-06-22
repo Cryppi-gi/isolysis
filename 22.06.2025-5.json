@@ -1,0 +1,25 @@
+{
+    "name": "Madison Taylor",
+    "age": 28,
+    "address": {
+        "street": "Montgomery Ramp",
+        "city": "Duncanland",
+        "state": "Oklahoma",
+        "zip": "23776"
+    },
+    "contact": {
+        "phone": "001-890-864-7656x552",
+        "servicePhone": "800560949"
+    },
+    "birthday": "1997-23-06",
+    "ip": "139.225.187.145",
+    "foo": "bar",
+    "profile": {
+        "about": "Always final talk include. Least measure different turn at. Theory second table suggest voice author.",
+        "bio": "Nation know kind. Method time cost win dinner read offer.\nSystem and bit beat class again.\nTell strategy serious close son company seek. Strong wide citizen old ever community spring."
+    },
+    "currency": [
+        "MAD",
+        "Moroccan dirham"
+    ]
+}
