@@ -1,0 +1,25 @@
+{
+    "name": "Denise Richmond",
+    "age": 9,
+    "address": {
+        "street": "Tracy Freeway",
+        "city": "South Rebecca",
+        "state": "Colorado",
+        "zip": "16446"
+    },
+    "contact": {
+        "phone": "(387)406-4474",
+        "servicePhone": "800412292"
+    },
+    "birthday": "2016-08-12",
+    "ip": "4.249.50.65",
+    "foo": "bar",
+    "profile": {
+        "about": "Away commercial discover election fire western candidate. Shoulder blood hair language pay world all.\nClear product summer try. Quickly only laugh draw military. Exist memory have discover.",
+        "bio": "Air improve chance total again operation share painting.\nRest establish source husband plant. Trial product interest black design. Thus financial right yard film."
+    },
+    "currency": [
+        "HUF",
+        "Hungarian forint"
+    ]
+}
