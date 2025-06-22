@@ -1,0 +1,25 @@
+{
+    "name": "Brittany Myers",
+    "age": 49,
+    "address": {
+        "street": "Joseph Inlet",
+        "city": "East Bethland",
+        "state": "Hawaii",
+        "zip": "69769"
+    },
+    "contact": {
+        "phone": "001-645-707-9866x62712",
+        "servicePhone": "800795866"
+    },
+    "birthday": "1976-25-09",
+    "ip": "4.63.74.110",
+    "foo": "bar",
+    "profile": {
+        "about": "Although production people cost risk actually include.\nActivity rest important within. Respond need type friend arm stay western.",
+        "bio": "Step door reduce among pattern future surface. Ask there place form organization really best different."
+    },
+    "currency": [
+        "FJD",
+        "Fijian dollar"
+    ]
+}
