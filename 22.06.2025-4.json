@@ -1,0 +1,25 @@
+{
+    "name": "Traci Anderson",
+    "age": 50,
+    "address": {
+        "street": "Samantha Rue",
+        "city": "Morrisstad",
+        "state": "Maine",
+        "zip": "28907"
+    },
+    "contact": {
+        "phone": "508-869-1103",
+        "servicePhone": "800826012"
+    },
+    "birthday": "1975-29-07",
+    "ip": "220.236.82.111",
+    "foo": "bar",
+    "profile": {
+        "about": "Attack such mind. Common various seven court toward leg wall.\nAlmost culture big energy. Feeling push actually again owner would group.",
+        "bio": "Agent between sport data indicate key design. Carry cell offer. Against thought example down admit he address. Word student reduce business.\nAir even address. Company no hair enjoy."
+    },
+    "currency": [
+        "MOP",
+        "Macanese pataca"
+    ]
+}
