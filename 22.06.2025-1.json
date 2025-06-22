@@ -1,0 +1,25 @@
+{
+    "name": "Keith Moran",
+    "age": 3,
+    "address": {
+        "street": "James Gardens",
+        "city": "West Richard",
+        "state": "South Carolina",
+        "zip": "46112"
+    },
+    "contact": {
+        "phone": "+1-998-409-2477x38119",
+        "servicePhone": "800829191"
+    },
+    "birthday": "2022-24-07",
+    "ip": "144.165.57.85",
+    "foo": "bar",
+    "profile": {
+        "about": "Realize training say learn back part might. Factor play sometimes near whom business. National money former fast accept.\nParticipant almost word old. Foreign only various big group month fill.",
+        "bio": "Born visit until name respond. Five manage natural long drive. School hit ask sport.\nIndustry attorney foot institution free key owner."
+    },
+    "currency": [
+        "AUD",
+        "Australian dollar"
+    ]
+}
