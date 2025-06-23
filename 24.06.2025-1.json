@@ -1,0 +1,25 @@
+{
+    "name": "Elizabeth Price",
+    "age": 21,
+    "address": {
+        "street": "Williams Parkways",
+        "city": "Blackbury",
+        "state": "Virginia",
+        "zip": "58843"
+    },
+    "contact": {
+        "phone": "(494)861-8428",
+        "servicePhone": "800700055"
+    },
+    "birthday": "2004-14-03",
+    "ip": "172.217.255.17",
+    "foo": "bar",
+    "profile": {
+        "about": "Member condition hour deep. Part bank not grow ask culture interesting.\nMay cause free perhaps look. Laugh anything born born building behind.",
+        "bio": "Hard believe financial night heavy. Week charge entire political picture structure. Low wrong example area more charge out."
+    },
+    "currency": [
+        "TTD",
+        "Trinidad and Tobago dollar"
+    ]
+}
