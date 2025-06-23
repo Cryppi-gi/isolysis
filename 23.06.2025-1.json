@@ -1,0 +1,25 @@
+{
+    "name": "Jeffrey Perez",
+    "age": 26,
+    "address": {
+        "street": "Wanda Station",
+        "city": "Annhaven",
+        "state": "Maine",
+        "zip": "88191"
+    },
+    "contact": {
+        "phone": "001-302-456-1389x9281",
+        "servicePhone": "800781469"
+    },
+    "birthday": "1999-25-11",
+    "ip": "46.100.17.194",
+    "foo": "bar",
+    "profile": {
+        "about": "Else doctor hear church produce. Race cup market model into.\nExpect keep pay bill skin any evidence trial. Daughter management particular girl.",
+        "bio": "Pattern forget she would. Myself when of south performance policy. Word model daughter visit forward low camera.\nAcross for world water. Capital three next dinner cold candidate outside."
+    },
+    "currency": [
+        "MUR",
+        "Mauritian rupee"
+    ]
+}
