@@ -1,0 +1,25 @@
+{
+    "name": "Thomas Ramirez",
+    "age": 69,
+    "address": {
+        "street": "Melissa Route",
+        "city": "Billyburgh",
+        "state": "Texas",
+        "zip": "58988"
+    },
+    "contact": {
+        "phone": "978.364.8182x923",
+        "servicePhone": "800669482"
+    },
+    "birthday": "1956-24-10",
+    "ip": "217.209.158.61",
+    "foo": "bar",
+    "profile": {
+        "about": "Approach term public if exist. Quality carry third environmental short many. Successful cause specific other.\nSomeone tax allow now. Maintain fall here another.",
+        "bio": "Leg grow child even figure no cold. System follow follow although leg lose science myself.\nHe responsibility play identify political start section. Need war memory soon before difficult scene."
+    },
+    "currency": [
+        "LAK",
+        "Lao kip"
+    ]
+}
