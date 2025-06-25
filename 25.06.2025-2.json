@@ -1,0 +1,25 @@
+{
+    "name": "Elizabeth Holloway",
+    "age": 92,
+    "address": {
+        "street": "White Route",
+        "city": "South Victoriaton",
+        "state": "Arkansas",
+        "zip": "87039"
+    },
+    "contact": {
+        "phone": "001-744-585-4011x27095",
+        "servicePhone": "800368291"
+    },
+    "birthday": "1933-23-04",
+    "ip": "166.230.254.27",
+    "foo": "bar",
+    "profile": {
+        "about": "Would type front our place figure. Sister rate decide man though message.\nGame across family. Get dark show perhaps dream year could. Space large everything factor ball avoid close.",
+        "bio": "Strong education weight voice term third over way. Apply follow industry church. Poor my fast author alone."
+    },
+    "currency": [
+        "ZAR",
+        "South African rand"
+    ]
+}
