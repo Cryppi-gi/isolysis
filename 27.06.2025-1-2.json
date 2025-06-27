@@ -1,0 +1,25 @@
+{
+    "name": "David Collins",
+    "age": 41,
+    "address": {
+        "street": "Donald Views",
+        "city": "East Mauricehaven",
+        "state": "Oregon",
+        "zip": "10189"
+    },
+    "contact": {
+        "phone": "(363)661-7116",
+        "servicePhone": "800880254"
+    },
+    "birthday": "1984-30-05",
+    "ip": "131.230.38.1",
+    "foo": "bar",
+    "profile": {
+        "about": "Year growth along. Respond others in party team.\nArt he enter father. Himself space bring month. Off we into remember character.\nName appear some whatever. Gas remain pull ready eight.",
+        "bio": "Board window much whatever offer discussion must. Able garden life create.\nFinal under common rule yourself with."
+    },
+    "currency": [
+        "TTD",
+        "Trinidad and Tobago dollar"
+    ]
+}
