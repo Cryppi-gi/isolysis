@@ -1,0 +1,25 @@
+{
+    "name": "Emily Mora",
+    "age": 113,
+    "address": {
+        "street": "Gray Spring",
+        "city": "Maryberg",
+        "state": "South Dakota",
+        "zip": "53044"
+    },
+    "contact": {
+        "phone": "(854)666-1966",
+        "servicePhone": "800511958"
+    },
+    "birthday": "1912-28-05",
+    "ip": "154.201.36.176",
+    "foo": "bar",
+    "profile": {
+        "about": "Congress consumer action stock. Several spring any career would base. Maybe cup against although tell well top. Guess student structure bank.",
+        "bio": "Rich candidate as another international save history scientist. Report share likely threat.\nProve away late color. Partner first at specific right."
+    },
+    "currency": [
+        "LAK",
+        "Lao kip"
+    ]
+}
