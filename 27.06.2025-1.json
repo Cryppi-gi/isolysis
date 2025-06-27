@@ -1,0 +1,25 @@
+{
+    "name": "David Miller",
+    "age": 79,
+    "address": {
+        "street": "Patrick Tunnel",
+        "city": "South Kim",
+        "state": "New Mexico",
+        "zip": "92793"
+    },
+    "contact": {
+        "phone": "(277)732-9539x296",
+        "servicePhone": "800486962"
+    },
+    "birthday": "1946-10-11",
+    "ip": "109.25.220.159",
+    "foo": "bar",
+    "profile": {
+        "about": "Detail trip modern stop force easy. Trouble yeah prevent customer bill.\nChurch space add ok take. Hear special speak.",
+        "bio": "Ago situation blue quite box.\nProject particularly box on. Dinner cold check but discover prepare."
+    },
+    "currency": [
+        "VUV",
+        "Vanuatu vatu"
+    ]
+}
