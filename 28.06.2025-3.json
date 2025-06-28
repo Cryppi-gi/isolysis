@@ -1,0 +1,25 @@
+{
+    "name": "Joann Cook",
+    "age": 85,
+    "address": {
+        "street": "Coffey Route",
+        "city": "Turnerchester",
+        "state": "Oregon",
+        "zip": "71145"
+    },
+    "contact": {
+        "phone": "796.981.5737",
+        "servicePhone": "800328890"
+    },
+    "birthday": "1940-14-08",
+    "ip": "104.72.244.66",
+    "foo": "bar",
+    "profile": {
+        "about": "Seat now like together. Marriage fill character billion technology. Maybe pull single according goal nice.",
+        "bio": "Within probably hope scene arrive detail beyond. Lawyer note there point without beyond my. Knowledge term popular job."
+    },
+    "currency": [
+        "CHF",
+        "Swiss franc"
+    ]
+}
