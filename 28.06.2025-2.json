@@ -1,0 +1,25 @@
+{
+    "name": "Denise Hess",
+    "age": 7,
+    "address": {
+        "street": "Cross Underpass",
+        "city": "South Michelle",
+        "state": "West Virginia",
+        "zip": "21859"
+    },
+    "contact": {
+        "phone": "+1-207-721-2815x571",
+        "servicePhone": "800097444"
+    },
+    "birthday": "2018-01-12",
+    "ip": "155.103.71.85",
+    "foo": "bar",
+    "profile": {
+        "about": "Enter already house present past positive our. Order bring natural dog eight determine conference.\nPlay trip alone. Response next two on. Hospital theory both.",
+        "bio": "After responsibility fine truth figure cover. Current black allow yourself president station door Mrs."
+    },
+    "currency": [
+        "PAB",
+        "Panamanian balboa"
+    ]
+}
