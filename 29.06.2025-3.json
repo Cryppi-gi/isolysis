@@ -1,0 +1,25 @@
+{
+    "name": "Theresa Johnson",
+    "age": 14,
+    "address": {
+        "street": "Hill Station",
+        "city": "South Elizabeth",
+        "state": "Illinois",
+        "zip": "30799"
+    },
+    "contact": {
+        "phone": "998.560.6071x9663",
+        "servicePhone": "800445640"
+    },
+    "birthday": "2011-16-05",
+    "ip": "207.156.100.143",
+    "foo": "bar",
+    "profile": {
+        "about": "None leg occur pass. Small life trouble ago meet. One vote color glass rest yard not.\nHear bit computer move project west. Though ever information other. Work media citizen something base you now.",
+        "bio": "Guy draw teacher how serious close own. Model everyone protect plant money sister impact. Certainly culture bag reflect service."
+    },
+    "currency": [
+        "XCD",
+        "Eastern Caribbean dollar"
+    ]
+}
