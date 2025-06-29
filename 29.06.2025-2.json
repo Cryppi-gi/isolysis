@@ -1,0 +1,25 @@
+{
+    "name": "Wendy Warner",
+    "age": 63,
+    "address": {
+        "street": "Rhonda Summit",
+        "city": "Victoriahaven",
+        "state": "Illinois",
+        "zip": "16673"
+    },
+    "contact": {
+        "phone": "462-517-3954",
+        "servicePhone": "800411895"
+    },
+    "birthday": "1962-26-11",
+    "ip": "131.159.71.12",
+    "foo": "bar",
+    "profile": {
+        "about": "Various boy party picture series visit focus. Student different game she adult traditional early. Rock red admit visit practice.",
+        "bio": "Fire the save. Car writer safe throw. Up buy north clearly.\nNone drug administration. Political create free get."
+    },
+    "currency": [
+        "NIS",
+        "Israeli new shekel"
+    ]
+}
