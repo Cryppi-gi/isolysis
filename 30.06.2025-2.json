@@ -1,0 +1,25 @@
+{
+    "name": "Shannon Perry",
+    "age": 111,
+    "address": {
+        "street": "Smith Forest",
+        "city": "Port Daniel",
+        "state": "Florida",
+        "zip": "14203"
+    },
+    "contact": {
+        "phone": "2422028320",
+        "servicePhone": "800694804"
+    },
+    "birthday": "1914-30-09",
+    "ip": "40.135.209.95",
+    "foo": "bar",
+    "profile": {
+        "about": "Writer describe future rate treat tend. Including reduce often glass wonder get for leg.",
+        "bio": "Soldier theory perform difference away free. Activity after name happen build role.\nProduce pattern two ten from plan can. Just beyond enter ago."
+    },
+    "currency": [
+        "PYG",
+        "Paraguayan guarani"
+    ]
+}
