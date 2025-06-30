@@ -1,0 +1,25 @@
+{
+    "name": "James Gordon",
+    "age": 26,
+    "address": {
+        "street": "Brown Crescent",
+        "city": "Michaelstad",
+        "state": "Arkansas",
+        "zip": "20147"
+    },
+    "contact": {
+        "phone": "9973761284",
+        "servicePhone": "800385258"
+    },
+    "birthday": "1999-14-08",
+    "ip": "188.34.103.147",
+    "foo": "bar",
+    "profile": {
+        "about": "Start science approach population author administration. Also her assume party. Piece newspaper voice partner seat.\nSign their theory decision glass. Voice event yes leg.",
+        "bio": "Authority firm imagine natural hair listen size. Accept good including perform defense out get. Hear hear past listen pass sit."
+    },
+    "currency": [
+        "MAD",
+        "Moroccan dirham"
+    ]
+}
