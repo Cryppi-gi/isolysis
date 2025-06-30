@@ -1,0 +1,25 @@
+{
+    "name": "Andrew Price",
+    "age": 29,
+    "address": {
+        "street": "Heath Skyway",
+        "city": "Lake Jeffrey",
+        "state": "Hawaii",
+        "zip": "07079"
+    },
+    "contact": {
+        "phone": "469-694-9914",
+        "servicePhone": "800823571"
+    },
+    "birthday": "1996-22-08",
+    "ip": "74.21.55.90",
+    "foo": "bar",
+    "profile": {
+        "about": "Truth commercial newspaper less. Professor concern explain reason. Another very little member put full strong office.",
+        "bio": "Address main art leg growth white. Painting what practice add brother.\nOf coach enough attorney all born. Kitchen expert pass picture television manager project."
+    },
+    "currency": [
+        "QAR",
+        "Qatari riyal"
+    ]
+}
