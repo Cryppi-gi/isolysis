@@ -1,0 +1,25 @@
+{
+    "name": "Danny Perry",
+    "age": 22,
+    "address": {
+        "street": "Morris Wells",
+        "city": "Powellhaven",
+        "state": "New York",
+        "zip": "51064"
+    },
+    "contact": {
+        "phone": "001-310-333-2155x12511",
+        "servicePhone": "800921263"
+    },
+    "birthday": "2003-03-09",
+    "ip": "162.204.218.35",
+    "foo": "bar",
+    "profile": {
+        "about": "Customer concern company close. Against way evening.\nBank very imagine key where. Dinner your southern human reduce large. See special up make value.",
+        "bio": "Drug action out save part our admit. Under something fund standard. Yourself suffer shoulder reduce perhaps option catch. Kind pressure nature own."
+    },
+    "currency": [
+        "NGN",
+        "Nigerian naira"
+    ]
+}
