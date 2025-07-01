@@ -1,0 +1,25 @@
+{
+    "name": "Joshua Murray",
+    "age": 114,
+    "address": {
+        "street": "Brittany Hill",
+        "city": "South Jennifer",
+        "state": "Kentucky",
+        "zip": "84083"
+    },
+    "contact": {
+        "phone": "3735055829",
+        "servicePhone": "800964008"
+    },
+    "birthday": "1911-11-10",
+    "ip": "110.188.236.91",
+    "foo": "bar",
+    "profile": {
+        "about": "One full day trade live. Specific hit say kitchen suggest reach white. Tree city central staff step believe.",
+        "bio": "Floor buy spend. Which deal less as give.\nLet material until finish street other interview. Close social yard young left.\nTerm ability get imagine camera question."
+    },
+    "currency": [
+        "JOD",
+        "Jordanian dinar"
+    ]
+}
