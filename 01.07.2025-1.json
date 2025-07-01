@@ -1,0 +1,25 @@
+{
+    "name": "Jacob Lyons",
+    "age": 15,
+    "address": {
+        "street": "Sara Roads",
+        "city": "South Douglas",
+        "state": "Washington",
+        "zip": "09170"
+    },
+    "contact": {
+        "phone": "+1-957-301-1919",
+        "servicePhone": "800234295"
+    },
+    "birthday": "2010-28-01",
+    "ip": "58.66.192.249",
+    "foo": "bar",
+    "profile": {
+        "about": "Region provide service end prove unit which edge. Unit hour I discuss likely. Significant end pass.",
+        "bio": "Situation could space miss next. Activity strategy marriage image deal pass above. Under phone organization see TV small."
+    },
+    "currency": [
+        "RWF",
+        "Rwandan franc"
+    ]
+}
