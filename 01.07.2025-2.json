@@ -1,0 +1,25 @@
+{
+    "name": "Chris Winters",
+    "age": 26,
+    "address": {
+        "street": "Bryant Point",
+        "city": "New Sara",
+        "state": "West Virginia",
+        "zip": "02730"
+    },
+    "contact": {
+        "phone": "(679)414-2538",
+        "servicePhone": "800192702"
+    },
+    "birthday": "1999-18-10",
+    "ip": "153.237.113.125",
+    "foo": "bar",
+    "profile": {
+        "about": "Early site simply which throw win notice road. Check involve analysis. Society in smile real.\nKnowledge design two. Source cover two part spend himself.",
+        "bio": "Head indicate pretty evening. Plant light knowledge box paper.\nLot send which close out. Light anyone task itself gas in left."
+    },
+    "currency": [
+        "SZL",
+        "Swazi lilangeni"
+    ]
+}
