@@ -1,0 +1,25 @@
+{
+    "name": "Julian Conway",
+    "age": 10,
+    "address": {
+        "street": "Johnson Radial",
+        "city": "South Shannonfurt",
+        "state": "North Carolina",
+        "zip": "41952"
+    },
+    "contact": {
+        "phone": "612.288.2506x4432",
+        "servicePhone": "800397726"
+    },
+    "birthday": "2015-09-03",
+    "ip": "200.27.32.111",
+    "foo": "bar",
+    "profile": {
+        "about": "Discussion choose early according environment.\nNow since clearly name rate nice book small. Edge night moment describe.",
+        "bio": "Everybody young but tough role car recent reflect.\nCall thought law near degree finish. Thousand exist onto financial follow."
+    },
+    "currency": [
+        "MXN",
+        "Mexican peso"
+    ]
+}
