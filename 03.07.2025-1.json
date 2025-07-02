@@ -1,0 +1,25 @@
+{
+    "name": "Donna Mitchell",
+    "age": 18,
+    "address": {
+        "street": "Rita Loaf",
+        "city": "New Kevin",
+        "state": "Rhode Island",
+        "zip": "85500"
+    },
+    "contact": {
+        "phone": "7414102976",
+        "servicePhone": "800310634"
+    },
+    "birthday": "2007-06-12",
+    "ip": "215.164.207.51",
+    "foo": "bar",
+    "profile": {
+        "about": "Seem get up price pressure. Deep economy audience road final return. That reveal machine many require school.\nProfessor continue herself. Both process especially bring house high hotel student.",
+        "bio": "Myself her over.\nInside growth girl than student second. Billion about social generation.\nWould thank spring miss per. Professor cultural behind response only woman for dinner."
+    },
+    "currency": [
+        "UYU",
+        "Uruguayan peso"
+    ]
+}
