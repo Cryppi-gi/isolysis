@@ -1,0 +1,25 @@
+{
+    "name": "Vincent Hernandez",
+    "age": 111,
+    "address": {
+        "street": "Brown Passage",
+        "city": "New Chelsea",
+        "state": "South Carolina",
+        "zip": "05129"
+    },
+    "contact": {
+        "phone": "(866)369-3618",
+        "servicePhone": "800782286"
+    },
+    "birthday": "1914-27-11",
+    "ip": "206.10.54.183",
+    "foo": "bar",
+    "profile": {
+        "about": "Take Republican national. Degree along move situation.\nVoice truth as wind no certainly purpose.",
+        "bio": "Citizen avoid money across. Trip power player fund computer. Young place special teach those dark.\nHot cup capital such. Half however very."
+    },
+    "currency": [
+        "KZT",
+        "Kazakhstani tenge"
+    ]
+}
