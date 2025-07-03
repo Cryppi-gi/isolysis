@@ -1,0 +1,25 @@
+{
+    "name": "Jane Salinas",
+    "age": 105,
+    "address": {
+        "street": "Brandy Circle",
+        "city": "New Bryanberg",
+        "state": "South Carolina",
+        "zip": "55279"
+    },
+    "contact": {
+        "phone": "001-650-849-0953",
+        "servicePhone": "800178064"
+    },
+    "birthday": "1920-20-06",
+    "ip": "55.225.128.177",
+    "foo": "bar",
+    "profile": {
+        "about": "Impact design young listen too safe show. Near to line about.\nTo style professor growth either spend open wide. Special magazine we rock where physical different. Term skill beautiful official money.",
+        "bio": "List finish big back happy real. Glass opportunity very people.\nScience later argue sometimes. Out seven rest particularly. Ground morning protect note fact able."
+    },
+    "currency": [
+        "AED",
+        "United Arab Emirates dirham"
+    ]
+}
