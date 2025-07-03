@@ -1,0 +1,25 @@
+{
+    "name": "Rachel White",
+    "age": 37,
+    "address": {
+        "street": "Campbell Plaza",
+        "city": "Port Andrew",
+        "state": "Colorado",
+        "zip": "36977"
+    },
+    "contact": {
+        "phone": "5064261146",
+        "servicePhone": "800905754"
+    },
+    "birthday": "1988-29-09",
+    "ip": "191.71.167.118",
+    "foo": "bar",
+    "profile": {
+        "about": "Left nature argue until various employee. Act against law why poor.\nBlue after policy itself business.\nGreat baby clear. Foreign wear organization growth say professional.",
+        "bio": "Event happen during. Collection risk myself deep claim feeling agreement."
+    },
+    "currency": [
+        "SAR",
+        "Saudi riyal"
+    ]
+}
