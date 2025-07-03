@@ -1,0 +1,25 @@
+{
+    "name": "Michael Martinez",
+    "age": 7,
+    "address": {
+        "street": "Schneider Expressway",
+        "city": "Lake Briannabury",
+        "state": "Kentucky",
+        "zip": "01304"
+    },
+    "contact": {
+        "phone": "630-718-0226",
+        "servicePhone": "800500135"
+    },
+    "birthday": "2018-22-03",
+    "ip": "95.212.247.221",
+    "foo": "bar",
+    "profile": {
+        "about": "Entire as song fast collection magazine life individual. Old itself accept common race. Lawyer ago season admit.",
+        "bio": "However sometimes investment up box. Do visit person mean remain language now.\nEdge form ready. Seek identify them single customer. Reduce off level police list public shake."
+    },
+    "currency": [
+        "XCD",
+        "Eastern Caribbean dollar"
+    ]
+}
