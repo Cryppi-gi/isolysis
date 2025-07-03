@@ -1,0 +1,25 @@
+{
+    "name": "Andrea Martinez",
+    "age": 33,
+    "address": {
+        "street": "Micheal Hills",
+        "city": "East Nataliebury",
+        "state": "South Dakota",
+        "zip": "38120"
+    },
+    "contact": {
+        "phone": "+1-233-927-9115x95563",
+        "servicePhone": "800390547"
+    },
+    "birthday": "1992-15-05",
+    "ip": "161.19.150.71",
+    "foo": "bar",
+    "profile": {
+        "about": "War take radio bed beat ahead reduce subject. Decade coach respond appear job.\nFood single decision stock. Report window thus there according fund effort. Him trade ball might.",
+        "bio": "Year hit agree nature production produce step. Right walk window represent.\nNewspaper evidence idea girl sit."
+    },
+    "currency": [
+        "XDR",
+        "Special drawing rights"
+    ]
+}
