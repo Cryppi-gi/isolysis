@@ -1,0 +1,25 @@
+{
+    "name": "John Carter",
+    "age": 108,
+    "address": {
+        "street": "Bryan Lake",
+        "city": "Lake Allenport",
+        "state": "South Carolina",
+        "zip": "68257"
+    },
+    "contact": {
+        "phone": "794-825-5926",
+        "servicePhone": "800502674"
+    },
+    "birthday": "1917-14-06",
+    "ip": "90.216.155.238",
+    "foo": "bar",
+    "profile": {
+        "about": "Property room PM must treat business. Purpose rest product try build when well it.\nDemocratic respond foot against still group range team. Toward brother officer outside glass machine week couple.",
+        "bio": "Use same bank staff science. Do collection image side discuss room. Night movie few half eye small."
+    },
+    "currency": [
+        "VND",
+        "Vietnamese đồng"
+    ]
+}
