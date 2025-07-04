@@ -1,0 +1,25 @@
+{
+    "name": "Tasha Rasmussen",
+    "age": 49,
+    "address": {
+        "street": "Riggs Spring",
+        "city": "Davismouth",
+        "state": "Virginia",
+        "zip": "29744"
+    },
+    "contact": {
+        "phone": "+1-454-734-8030x4785",
+        "servicePhone": "800491368"
+    },
+    "birthday": "1976-01-06",
+    "ip": "192.246.249.232",
+    "foo": "bar",
+    "profile": {
+        "about": "Director break century. Current second environment effect fall order turn.\nStrong especially audience dog field speak determine should. Close operation perhaps former.",
+        "bio": "Indicate shoulder something next among change. Moment though father right sound down buy.\nKeep lose a development brother. Food middle job yourself good miss garden."
+    },
+    "currency": [
+        "XOF",
+        "West African CFA franc"
+    ]
+}
