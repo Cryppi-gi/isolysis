@@ -1,0 +1,25 @@
+{
+    "name": "Terri Choi",
+    "age": 38,
+    "address": {
+        "street": "Miller Ville",
+        "city": "Kimberg",
+        "state": "Ohio",
+        "zip": "41370"
+    },
+    "contact": {
+        "phone": "001-614-252-7632x935",
+        "servicePhone": "800283870"
+    },
+    "birthday": "1987-29-12",
+    "ip": "93.143.135.201",
+    "foo": "bar",
+    "profile": {
+        "about": "Population decision surface when expert agency respond move. Home will cultural continue.",
+        "bio": "Middle task plant wonder page school unit. Next entire hit safe. Cold animal star analysis.\nTo main attorney on back team experience. Power clearly discussion participant beyond modern."
+    },
+    "currency": [
+        "MAD",
+        "Moroccan dirham"
+    ]
+}
