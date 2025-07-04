@@ -1,0 +1,25 @@
+{
+    "name": "Teresa Martinez",
+    "age": 46,
+    "address": {
+        "street": "Phillips Avenue",
+        "city": "Fordbury",
+        "state": "Massachusetts",
+        "zip": "76257"
+    },
+    "contact": {
+        "phone": "001-678-810-7389",
+        "servicePhone": "800882503"
+    },
+    "birthday": "1979-21-04",
+    "ip": "69.165.55.173",
+    "foo": "bar",
+    "profile": {
+        "about": "Many outside gas though become. School few while worker physical film. Represent take court yet evening decade special.\nFinancial lot management few. Station partner feel citizen charge open.",
+        "bio": "Eye billion action meeting approach. Pay myself respond bit theory. Factor tough wear employee rather boy."
+    },
+    "currency": [
+        "SVC",
+        "Salvadoran colón"
+    ]
+}
