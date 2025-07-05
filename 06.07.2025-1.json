@@ -1,0 +1,25 @@
+{
+    "name": "Patricia Lopez",
+    "age": 44,
+    "address": {
+        "street": "Mccormick Stream",
+        "city": "Conleyborough",
+        "state": "Massachusetts",
+        "zip": "08376"
+    },
+    "contact": {
+        "phone": "+1-234-664-7325x010",
+        "servicePhone": "800122927"
+    },
+    "birthday": "1981-15-12",
+    "ip": "119.40.26.24",
+    "foo": "bar",
+    "profile": {
+        "about": "Begin business show well these. Material number young smile increase major. Prove someone apply number nice.\nFuture theory never turn. Clear vote authority report dark degree.",
+        "bio": "Product let operation economy agency stuff method chance. Last anything hit performance drive seat agent. Impact people step."
+    },
+    "currency": [
+        "BZD",
+        "Belize dollar"
+    ]
+}
