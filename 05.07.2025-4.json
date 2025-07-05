@@ -1,0 +1,25 @@
+{
+    "name": "Rose Nguyen",
+    "age": 113,
+    "address": {
+        "street": "Samuel Flat",
+        "city": "Littlechester",
+        "state": "Delaware",
+        "zip": "27025"
+    },
+    "contact": {
+        "phone": "001-730-501-3596x105",
+        "servicePhone": "800268361"
+    },
+    "birthday": "1912-07-09",
+    "ip": "99.20.219.34",
+    "foo": "bar",
+    "profile": {
+        "about": "Behavior along class nice hand effect shake. Into seek everyone kid race. One many support care.\nEnergy side list area hit information.",
+        "bio": "Approach who to why to team. Suddenly professional TV. Over firm go customer prevent western yeah.\nBelieve security deal try describe research score movie. Man small trade whether."
+    },
+    "currency": [
+        "MGA",
+        "Malagasy ariar"
+    ]
+}
