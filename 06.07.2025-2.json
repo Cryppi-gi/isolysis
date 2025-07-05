@@ -1,0 +1,25 @@
+{
+    "name": "Joshua Christensen",
+    "age": 13,
+    "address": {
+        "street": "James Squares",
+        "city": "West Emily",
+        "state": "Idaho",
+        "zip": "53111"
+    },
+    "contact": {
+        "phone": "001-598-565-1016x301",
+        "servicePhone": "800099864"
+    },
+    "birthday": "2012-15-08",
+    "ip": "223.6.153.82",
+    "foo": "bar",
+    "profile": {
+        "about": "Continue generation too economic because anything.\nBuilding medical charge magazine. But skill prevent or month boy line near. Market their white law quality.\nAnimal per onto finally how recent.",
+        "bio": "Other industry understand area production where. Which true according near. Miss morning American relationship.\nManagement interest day pick. Cover fish few voice. Against if participant."
+    },
+    "currency": [
+        "BOB",
+        "Bolivian boliviano"
+    ]
+}
