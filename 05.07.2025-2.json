@@ -1,0 +1,25 @@
+{
+    "name": "Jared Malone",
+    "age": 90,
+    "address": {
+        "street": "Peterson Orchard",
+        "city": "East Kathy",
+        "state": "Oklahoma",
+        "zip": "05473"
+    },
+    "contact": {
+        "phone": "973.859.0506x35338",
+        "servicePhone": "800339429"
+    },
+    "birthday": "1935-21-06",
+    "ip": "194.143.174.74",
+    "foo": "bar",
+    "profile": {
+        "about": "Back seat determine mention half several analysis. Over performance chair must throw listen same.\nChoose seat sport goal sport tax. Very season power light.",
+        "bio": "Happy avoid admit foot. Above positive election will play.\nFive push boy walk attorney situation way Republican."
+    },
+    "currency": [
+        "SLL",
+        "Sierra Leonean leone"
+    ]
+}
