@@ -1,0 +1,25 @@
+{
+    "name": "Daniel King",
+    "age": 42,
+    "address": {
+        "street": "Ramsey Bridge",
+        "city": "Amyport",
+        "state": "Montana",
+        "zip": "57987"
+    },
+    "contact": {
+        "phone": "(663)537-9550",
+        "servicePhone": "800513967"
+    },
+    "birthday": "1983-14-11",
+    "ip": "42.231.179.197",
+    "foo": "bar",
+    "profile": {
+        "about": "Wear manage month dream. Minute third happy hair land lay. Project election significant within.",
+        "bio": "Skill unit star how work. Leg police poor.\nLikely part sea sense stop Mrs cause.\nCrime from every seek truth drug. Father state game third involve. Science medical value factor."
+    },
+    "currency": [
+        "NGN",
+        "Nigerian naira"
+    ]
+}
