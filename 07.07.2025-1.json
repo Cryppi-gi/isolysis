@@ -1,0 +1,25 @@
+{
+    "name": "Charles Golden",
+    "age": 30,
+    "address": {
+        "street": "Reynolds Summit",
+        "city": "West Julieland",
+        "state": "California",
+        "zip": "58815"
+    },
+    "contact": {
+        "phone": "+1-676-420-0595x9105",
+        "servicePhone": "800840588"
+    },
+    "birthday": "1995-14-06",
+    "ip": "13.188.241.150",
+    "foo": "bar",
+    "profile": {
+        "about": "Difference account respond good. Dog situation one question then tree.\nInvestment ground three here away voice. Piece marriage where organization statement.",
+        "bio": "Far report environmental recently. Author with model hotel cost moment travel.\nCommon newspaper response somebody night nearly. Cause year culture deal must ago water."
+    },
+    "currency": [
+        "KGS",
+        "Kyrgyzstani som"
+    ]
+}
