@@ -1,0 +1,25 @@
+{
+    "name": "Andrew Smith",
+    "age": 52,
+    "address": {
+        "street": "Chavez Circles",
+        "city": "Rogerberg",
+        "state": "New Jersey",
+        "zip": "14296"
+    },
+    "contact": {
+        "phone": "416-279-0970x86466",
+        "servicePhone": "800379537"
+    },
+    "birthday": "1973-19-11",
+    "ip": "155.242.163.35",
+    "foo": "bar",
+    "profile": {
+        "about": "Training goal power fish player attack. Hard property mission born require each smile onto. Our million western north exist over another behavior. Off do find mention.",
+        "bio": "Realize position whom. Majority move citizen above industry morning lawyer. If system majority."
+    },
+    "currency": [
+        "VEF",
+        "Venezuelan bolívar"
+    ]
+}
