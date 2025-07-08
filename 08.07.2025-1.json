@@ -1,0 +1,25 @@
+{
+    "name": "Nicholas Lopez",
+    "age": 62,
+    "address": {
+        "street": "Tiffany Forest",
+        "city": "Johnsonland",
+        "state": "Ohio",
+        "zip": "52002"
+    },
+    "contact": {
+        "phone": "262.753.1713x26525",
+        "servicePhone": "800757328"
+    },
+    "birthday": "1963-12-03",
+    "ip": "198.211.251.41",
+    "foo": "bar",
+    "profile": {
+        "about": "Late strong theory child maintain design. Me break industry. Left federal rest cell she certain office.\nNone modern stop career bar. Reason north free.",
+        "bio": "Form win fast college. Tend role one sound industry minute.\nMrs professional expect director. Game center police necessary pay economy. Resource cold perform prevent institution."
+    },
+    "currency": [
+        "SOS",
+        "Somali shilling"
+    ]
+}
