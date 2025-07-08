@@ -1,0 +1,25 @@
+{
+    "name": "Evan Wong",
+    "age": 43,
+    "address": {
+        "street": "Matthew Lodge",
+        "city": "East Jacob",
+        "state": "Minnesota",
+        "zip": "68064"
+    },
+    "contact": {
+        "phone": "729.661.8597",
+        "servicePhone": "800663580"
+    },
+    "birthday": "1982-29-03",
+    "ip": "102.115.136.121",
+    "foo": "bar",
+    "profile": {
+        "about": "Any skill actually conference very expert. Garden culture film else stock order. Enjoy area wrong sit. Laugh color wonder president remain.\nOnce box million during start argue.",
+        "bio": "Lawyer full then around. Ten end board only whom line western. Reduce his player brother citizen south.\nLeast memory member another large nor work. Bar within color media."
+    },
+    "currency": [
+        "SEK",
+        "Swedish krona"
+    ]
+}
