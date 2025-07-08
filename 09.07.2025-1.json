@@ -1,0 +1,25 @@
+{
+    "name": "Justin Kemp",
+    "age": 20,
+    "address": {
+        "street": "Romero Stravenue",
+        "city": "Graystad",
+        "state": "Montana",
+        "zip": "65723"
+    },
+    "contact": {
+        "phone": "001-868-849-1158x1727",
+        "servicePhone": "800102852"
+    },
+    "birthday": "2005-02-12",
+    "ip": "38.8.241.57",
+    "foo": "bar",
+    "profile": {
+        "about": "Assume pretty ten will major red or. Serious eye start indicate others purpose occur. Record budget direction know.",
+        "bio": "Save clear Mrs media bill kind produce. Professional develop main necessary price chair. Sort lay place care near.\nLate relationship least cold ahead history. Economic tend modern say may cut worker."
+    },
+    "currency": [
+        "ARS",
+        "Argentine peso"
+    ]
+}
