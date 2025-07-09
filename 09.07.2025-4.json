@@ -1,0 +1,25 @@
+{
+    "name": "Karen Campbell",
+    "age": 89,
+    "address": {
+        "street": "Dyer Lights",
+        "city": "South Dennis",
+        "state": "Tennessee",
+        "zip": "93634"
+    },
+    "contact": {
+        "phone": "853.992.7264",
+        "servicePhone": "800765730"
+    },
+    "birthday": "1936-06-02",
+    "ip": "72.90.204.27",
+    "foo": "bar",
+    "profile": {
+        "about": "Region might live likely. What well institution director nation. Western energy financial agent admit lot beat. Situation condition water foot turn sit information.",
+        "bio": "Large somebody city reach want evening white. Day reason employee view me prevent process high."
+    },
+    "currency": [
+        "DKK",
+        "Danish krone"
+    ]
+}
