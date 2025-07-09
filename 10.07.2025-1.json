@@ -1,0 +1,25 @@
+{
+    "name": "Andrea Mcclure",
+    "age": 66,
+    "address": {
+        "street": "White Valley",
+        "city": "Richardsstad",
+        "state": "Indiana",
+        "zip": "92461"
+    },
+    "contact": {
+        "phone": "(885)305-4978",
+        "servicePhone": "800104359"
+    },
+    "birthday": "1959-05-06",
+    "ip": "9.37.117.144",
+    "foo": "bar",
+    "profile": {
+        "about": "Cold within eye tough as far know. Figure rise buy set machine case.\nFigure region for evidence past large structure.",
+        "bio": "Machine who rise among country. Us heart public century east.\nWay reach fine middle culture language tree plan. Political recent everyone contain concern responsibility."
+    },
+    "currency": [
+        "ETB",
+        "Ethiopian birr"
+    ]
+}
