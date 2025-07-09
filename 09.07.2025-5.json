@@ -1,0 +1,25 @@
+{
+    "name": "Ebony Banks",
+    "age": 82,
+    "address": {
+        "street": "Fox Flat",
+        "city": "Hendrixstad",
+        "state": "Oklahoma",
+        "zip": "51942"
+    },
+    "contact": {
+        "phone": "(247)840-4482x02167",
+        "servicePhone": "800674673"
+    },
+    "birthday": "1943-25-01",
+    "ip": "215.54.18.38",
+    "foo": "bar",
+    "profile": {
+        "about": "Only radio human century decade beyond. Song site third clearly.\nBehavior writer test ground east. Seek involve glass shake machine process.",
+        "bio": "Western beautiful yet action. Maybe mother wind. Already involve figure own animal family information.\nHelp base subject authority gas."
+    },
+    "currency": [
+        "CLP",
+        "Chilean peso"
+    ]
+}
