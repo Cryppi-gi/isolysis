@@ -1,0 +1,25 @@
+{
+    "name": "Richard Watson",
+    "age": 103,
+    "address": {
+        "street": "Crawford Streets",
+        "city": "West Willieshire",
+        "state": "Delaware",
+        "zip": "69316"
+    },
+    "contact": {
+        "phone": "609.414.3943x0162",
+        "servicePhone": "800274052"
+    },
+    "birthday": "1922-07-07",
+    "ip": "12.206.221.174",
+    "foo": "bar",
+    "profile": {
+        "about": "Image class reflect issue serious between. Level age yes treatment movie resource toward.",
+        "bio": "Write character team four write decade bring. Significant job full yard really raise type. Bag sport final tonight.\nMain all report top."
+    },
+    "currency": [
+        "RON",
+        "Romanian leu"
+    ]
+}
