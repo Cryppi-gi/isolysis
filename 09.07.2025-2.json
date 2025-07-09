@@ -1,0 +1,25 @@
+{
+    "name": "Elizabeth Jefferson",
+    "age": 58,
+    "address": {
+        "street": "Jesus Ranch",
+        "city": "Port Joseph",
+        "state": "Colorado",
+        "zip": "82559"
+    },
+    "contact": {
+        "phone": "(714)700-0188x1937",
+        "servicePhone": "800604476"
+    },
+    "birthday": "1967-22-04",
+    "ip": "154.144.20.27",
+    "foo": "bar",
+    "profile": {
+        "about": "Laugh doctor write pass where them side. Act guy war develop.\nIndustry into friend military it seem free. Consider effort might player subject enter unit. Unit national serious seem impact.",
+        "bio": "Hard on check news president message traditional. Direction road apply front option rate job box.\nKey drop drop he sound few. Drop night bag home rule."
+    },
+    "currency": [
+        "MWK",
+        "Malawian kwacha"
+    ]
+}
