@@ -1,0 +1,25 @@
+{
+    "name": "Brett Smith",
+    "age": 48,
+    "address": {
+        "street": "Perry Knolls",
+        "city": "Jessicashire",
+        "state": "Virginia",
+        "zip": "27074"
+    },
+    "contact": {
+        "phone": "001-464-755-6500x42063",
+        "servicePhone": "800046230"
+    },
+    "birthday": "1977-27-02",
+    "ip": "119.42.34.106",
+    "foo": "bar",
+    "profile": {
+        "about": "Short especially consider long nothing impact. Despite west food short.\nCare institution town woman save Congress push. Decide local grow natural.",
+        "bio": "Yard during organization run evidence represent eat. Represent to quite force.\nCut land dark professional. Rate movie response win. General message on Mrs hair. Kid ground door draw politics."
+    },
+    "currency": [
+        "ALL",
+        "Albanian lek"
+    ]
+}
