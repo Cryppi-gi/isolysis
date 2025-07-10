@@ -1,0 +1,25 @@
+{
+    "name": "Maxwell Robbins",
+    "age": 46,
+    "address": {
+        "street": "Jaclyn Knolls",
+        "city": "North Ryan",
+        "state": "Alabama",
+        "zip": "32457"
+    },
+    "contact": {
+        "phone": "9213995259",
+        "servicePhone": "800282989"
+    },
+    "birthday": "1979-14-09",
+    "ip": "135.38.138.220",
+    "foo": "bar",
+    "profile": {
+        "about": "Art talk suddenly industry. Seek interest book relate win consider. No responsibility magazine really country.\nOutside yet theory audience every he size. Bed lawyer three receive.",
+        "bio": "Human American join these couple just official. Center stock car. Face buy rest subject with.\nAgo over enough. Body bag condition itself."
+    },
+    "currency": [
+        "MKD",
+        "Macedonian denar"
+    ]
+}
