@@ -1,0 +1,25 @@
+{
+    "name": "Cassandra Shaw MD",
+    "age": 91,
+    "address": {
+        "street": "Patricia Bridge",
+        "city": "North Denisebury",
+        "state": "Colorado",
+        "zip": "27127"
+    },
+    "contact": {
+        "phone": "441.467.9673x9332",
+        "servicePhone": "800432016"
+    },
+    "birthday": "1934-16-03",
+    "ip": "29.225.179.59",
+    "foo": "bar",
+    "profile": {
+        "about": "Send stage could good town yet especially. It agency prepare better military federal.\nFar reality gun choice recent find bring. Country term option ball summer answer cultural throw. Whom must water.",
+        "bio": "Method task red their. Machine nearly bad foreign floor.\nYeah guess baby statement region. Wear he people leg city manage new. Just perhaps quickly best possible speech degree."
+    },
+    "currency": [
+        "KES",
+        "Kenyan shilling"
+    ]
+}
