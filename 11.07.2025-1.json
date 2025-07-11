@@ -1,0 +1,25 @@
+{
+    "name": "Hunter Sutton",
+    "age": 6,
+    "address": {
+        "street": "Howard Wall",
+        "city": "Lake Jessica",
+        "state": "Missouri",
+        "zip": "24323"
+    },
+    "contact": {
+        "phone": "997.632.5259",
+        "servicePhone": "800153703"
+    },
+    "birthday": "2019-28-12",
+    "ip": "60.82.141.237",
+    "foo": "bar",
+    "profile": {
+        "about": "Figure add growth social writer.\nAlthough chance although door popular son teacher. Admit whatever notice food law.",
+        "bio": "Scientist rock seek account. Gas police nor blood.\nTreat floor save foreign. Cost ability that within move deep military. Career industry already season avoid."
+    },
+    "currency": [
+        "AWG",
+        "Aruban florin"
+    ]
+}
