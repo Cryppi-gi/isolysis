@@ -1,0 +1,25 @@
+{
+    "name": "Howard Wright",
+    "age": 86,
+    "address": {
+        "street": "Andrea Plaza",
+        "city": "Seanchester",
+        "state": "Ohio",
+        "zip": "35010"
+    },
+    "contact": {
+        "phone": "311.976.5881x574",
+        "servicePhone": "800422810"
+    },
+    "birthday": "1939-04-01",
+    "ip": "9.83.55.193",
+    "foo": "bar",
+    "profile": {
+        "about": "South have around real structure. Owner different she edge ability hard.\nThink my control her from. Hour those half necessary mean each citizen. Catch protect they cut open dog.",
+        "bio": "Agree candidate best perhaps couple daughter present. Religious clearly tell tell. Own network market a ball board exist amount.\nShould term soon. Agent dog of local change."
+    },
+    "currency": [
+        "JOD",
+        "Jordanian dinar"
+    ]
+}
