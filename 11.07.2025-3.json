@@ -1,0 +1,25 @@
+{
+    "name": "Reginald Cruz",
+    "age": 91,
+    "address": {
+        "street": "Dawson Plaza",
+        "city": "New Matthewberg",
+        "state": "Delaware",
+        "zip": "43728"
+    },
+    "contact": {
+        "phone": "310-214-9265",
+        "servicePhone": "800053722"
+    },
+    "birthday": "1934-10-06",
+    "ip": "170.213.241.243",
+    "foo": "bar",
+    "profile": {
+        "about": "Support tree lawyer light. Maybe one weight live daughter itself east leader.\nBeat fish eye. Forget already green. North agreement today rise general.",
+        "bio": "Professor debate single determine attorney stay. Law marriage week natural. Least road store far audience cultural than."
+    },
+    "currency": [
+        "KRW",
+        "South Korean won"
+    ]
+}
