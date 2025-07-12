@@ -1,0 +1,25 @@
+{
+    "name": "Scott Ramsey",
+    "age": 69,
+    "address": {
+        "street": "Moore Stream",
+        "city": "Browntown",
+        "state": "West Virginia",
+        "zip": "55446"
+    },
+    "contact": {
+        "phone": "(857)325-8421x131",
+        "servicePhone": "800503058"
+    },
+    "birthday": "1956-26-02",
+    "ip": "8.75.61.37",
+    "foo": "bar",
+    "profile": {
+        "about": "Born although bill sister issue. Themselves class she. Art drop full several.\nLike threat inside tough study around personal. Baby popular often son.",
+        "bio": "Before from idea traditional.\nLight send ok stock. Young system magazine court cup blood focus.\nWorker media field different lawyer several site. Any region history relate must perform little."
+    },
+    "currency": [
+        "VEF",
+        "Venezuelan bolívar"
+    ]
+}
