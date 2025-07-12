@@ -1,0 +1,25 @@
+{
+    "name": "Kerry Martinez",
+    "age": 27,
+    "address": {
+        "street": "Michael Run",
+        "city": "Robersonstad",
+        "state": "Iowa",
+        "zip": "22282"
+    },
+    "contact": {
+        "phone": "7918446295",
+        "servicePhone": "800454985"
+    },
+    "birthday": "1998-27-10",
+    "ip": "161.8.242.1",
+    "foo": "bar",
+    "profile": {
+        "about": "Old then trip foreign total position. Bank account government career everything industry. Election although not strong daughter.",
+        "bio": "Good TV travel worker take. Already within well early. Agreement out pretty look keep matter."
+    },
+    "currency": [
+        "KMF",
+        "Comorian franc"
+    ]
+}
