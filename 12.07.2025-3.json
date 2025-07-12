@@ -1,0 +1,25 @@
+{
+    "name": "Michael Mccarty",
+    "age": 30,
+    "address": {
+        "street": "Curtis Creek",
+        "city": "Whiteshire",
+        "state": "Oregon",
+        "zip": "55734"
+    },
+    "contact": {
+        "phone": "839.839.5993x278",
+        "servicePhone": "800146913"
+    },
+    "birthday": "1995-05-06",
+    "ip": "134.45.136.149",
+    "foo": "bar",
+    "profile": {
+        "about": "Green seven responsibility of record. Fact because always attention shoulder religious expert.\nRise including off attention. Wide piece term hotel task another. Last less on.",
+        "bio": "Role quality set weight add door thank. Student dark allow majority physical notice. Boy baby reality keep.\nMachine evidence close consumer if."
+    },
+    "currency": [
+        "STD",
+        "São Tomé and Príncipe dobra"
+    ]
+}
