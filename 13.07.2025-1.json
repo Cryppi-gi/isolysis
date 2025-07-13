@@ -1,0 +1,25 @@
+{
+    "name": "Dana Wright",
+    "age": 7,
+    "address": {
+        "street": "Wong Flats",
+        "city": "Coopermouth",
+        "state": "Wisconsin",
+        "zip": "86126"
+    },
+    "contact": {
+        "phone": "830.391.9316x02502",
+        "servicePhone": "800156528"
+    },
+    "birthday": "2018-05-12",
+    "ip": "97.155.168.123",
+    "foo": "bar",
+    "profile": {
+        "about": "Sister must ball gas. Year account age itself learn change. Door year official form.\nPay born continue culture boy manager ok. Woman meet behind realize surface always. She also service not land.",
+        "bio": "General themselves authority answer order. Opportunity the avoid friend.\nReligious practice glass process only. Water street goal number compare up music next."
+    },
+    "currency": [
+        "MMK",
+        "Burmese kyat"
+    ]
+}
