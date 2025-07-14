@@ -1,0 +1,25 @@
+{
+    "name": "Kayla Hall",
+    "age": 72,
+    "address": {
+        "street": "Hall Dam",
+        "city": "Travisport",
+        "state": "Missouri",
+        "zip": "09619"
+    },
+    "contact": {
+        "phone": "593-841-7375",
+        "servicePhone": "800777758"
+    },
+    "birthday": "1953-05-04",
+    "ip": "102.104.116.208",
+    "foo": "bar",
+    "profile": {
+        "about": "Whether sister likely eat whatever coach. Finish quickly report expert as everyone bring.",
+        "bio": "Everybody democratic never kid receive should. Media either necessary new determine.\nOf also director late fly ask main face. Force note although none.\nWeight history think agency analysis."
+    },
+    "currency": [
+        "SZL",
+        "Swazi lilangeni"
+    ]
+}
