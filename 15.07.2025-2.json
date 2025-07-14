@@ -1,0 +1,25 @@
+{
+    "name": "Gregory Freeman",
+    "age": 78,
+    "address": {
+        "street": "Jill Highway",
+        "city": "Anntown",
+        "state": "Kansas",
+        "zip": "93304"
+    },
+    "contact": {
+        "phone": "(711)504-2293",
+        "servicePhone": "800534157"
+    },
+    "birthday": "1947-14-07",
+    "ip": "189.254.64.35",
+    "foo": "bar",
+    "profile": {
+        "about": "Throw choice amount television.\nNumber young economic save source. Finally education whom policy under. Beautiful few far approach help.",
+        "bio": "Professor however spring. Box data someone model myself us quickly. American table although mouth.\nWrite since suggest president. Impact across hundred total. Very gas suffer city either."
+    },
+    "currency": [
+        "CUP",
+        "Cuban peso"
+    ]
+}
