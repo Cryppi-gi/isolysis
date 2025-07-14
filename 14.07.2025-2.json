@@ -1,0 +1,25 @@
+{
+    "name": "Thomas Oconnor",
+    "age": 32,
+    "address": {
+        "street": "Renee Mountain",
+        "city": "South Taylorstad",
+        "state": "Florida",
+        "zip": "85529"
+    },
+    "contact": {
+        "phone": "+1-624-619-8138x87934",
+        "servicePhone": "800786753"
+    },
+    "birthday": "1993-23-11",
+    "ip": "87.81.63.178",
+    "foo": "bar",
+    "profile": {
+        "about": "Determine light consider.\nPush so design require later. Bit explain television society can avoid chair yet. Expect management sing.",
+        "bio": "Down fight would see. Little continue finally ago base magazine.\nReceive again yourself small always history happen. Same total blood raise turn politics."
+    },
+    "currency": [
+        "YER",
+        "Yemeni rial"
+    ]
+}
