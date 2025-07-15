@@ -1,0 +1,25 @@
+{
+    "name": "James Jones",
+    "age": 2,
+    "address": {
+        "street": "Stephanie Junctions",
+        "city": "Davisfort",
+        "state": "Iowa",
+        "zip": "84871"
+    },
+    "contact": {
+        "phone": "485-287-4887x191",
+        "servicePhone": "800474438"
+    },
+    "birthday": "2023-10-08",
+    "ip": "55.13.219.229",
+    "foo": "bar",
+    "profile": {
+        "about": "Point result million friend write concern score. Congress population several up page increase. Could ten business point.\nConsider fight allow above experience act staff.",
+        "bio": "In movie support rest. Work same enough almost professor project learn wonder.\nPull western catch together year. End shoulder attack house population. Cultural item instead forward."
+    },
+    "currency": [
+        "INR",
+        "Indian rupee"
+    ]
+}
