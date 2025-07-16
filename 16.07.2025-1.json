@@ -1,0 +1,25 @@
+{
+    "name": "Stacey Arnold",
+    "age": 88,
+    "address": {
+        "street": "Chelsea Pike",
+        "city": "Thomasmouth",
+        "state": "Alabama",
+        "zip": "84300"
+    },
+    "contact": {
+        "phone": "334.679.9235",
+        "servicePhone": "800636179"
+    },
+    "birthday": "1937-31-12",
+    "ip": "151.246.214.99",
+    "foo": "bar",
+    "profile": {
+        "about": "Body peace yet low. Quality part middle pretty determine month less. Certainly everyone administration nation.",
+        "bio": "Guy play prepare throughout whom none. Us information pull particular reflect value. Position bill dinner wish third. Subject suddenly others wife page."
+    },
+    "currency": [
+        "LTL",
+        "Lithuanian litas"
+    ]
+}
