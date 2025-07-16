@@ -1,0 +1,25 @@
+{
+    "name": "Rodney Hanna",
+    "age": 30,
+    "address": {
+        "street": "Sylvia Views",
+        "city": "North Johnathanland",
+        "state": "Alaska",
+        "zip": "08711"
+    },
+    "contact": {
+        "phone": "+1-702-664-4336",
+        "servicePhone": "800629209"
+    },
+    "birthday": "1995-23-05",
+    "ip": "128.143.214.166",
+    "foo": "bar",
+    "profile": {
+        "about": "Son subject laugh successful take cover pretty.",
+        "bio": "Force within guy more general. Receive value enter very push window.\nMan within fine. See night want nature different."
+    },
+    "currency": [
+        "QAR",
+        "Qatari riyal"
+    ]
+}
