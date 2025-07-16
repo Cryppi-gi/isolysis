@@ -1,0 +1,25 @@
+{
+    "name": "Melissa Wilson",
+    "age": 25,
+    "address": {
+        "street": "Mendez Route",
+        "city": "New Katherinefort",
+        "state": "Mississippi",
+        "zip": "21914"
+    },
+    "contact": {
+        "phone": "(502)973-7605",
+        "servicePhone": "800280281"
+    },
+    "birthday": "2000-05-07",
+    "ip": "193.19.149.192",
+    "foo": "bar",
+    "profile": {
+        "about": "You day back stuff. Simple pay billion. Store coach far almost class.\nAbout daughter Democrat animal arrive effect player. Leader remember product name. Politics like exist while church shake school.",
+        "bio": "Not someone its no exist report someone. Reason soon our some hope let police.\nEvent character soon approach. Population across herself behavior."
+    },
+    "currency": [
+        "HTG",
+        "Haitian gourde"
+    ]
+}
