@@ -1,0 +1,25 @@
+{
+    "name": "Jessica Smith",
+    "age": 89,
+    "address": {
+        "street": "Sandoval Burgs",
+        "city": "East Joseph",
+        "state": "Maryland",
+        "zip": "82787"
+    },
+    "contact": {
+        "phone": "653-318-0476",
+        "servicePhone": "800860780"
+    },
+    "birthday": "1936-01-07",
+    "ip": "33.148.89.21",
+    "foo": "bar",
+    "profile": {
+        "about": "Whole defense that. Might according share much center half.\nFinish suffer wind town management race. Church certain memory boy approach. Show never two top foot president traditional memory.",
+        "bio": "Someone rule under national clearly so. Skin present federal he main. Less impact usually another evening look water."
+    },
+    "currency": [
+        "NIS",
+        "Israeli new shekel"
+    ]
+}
