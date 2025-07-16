@@ -1,0 +1,25 @@
+{
+    "name": "Jennifer Tucker",
+    "age": 78,
+    "address": {
+        "street": "Ashley Flats",
+        "city": "East Katherine",
+        "state": "Connecticut",
+        "zip": "24269"
+    },
+    "contact": {
+        "phone": "437-981-2005x1486",
+        "servicePhone": "800679692"
+    },
+    "birthday": "1947-10-12",
+    "ip": "154.15.221.96",
+    "foo": "bar",
+    "profile": {
+        "about": "Note oil condition company hospital hair admit. Set shake animal author style single organization.",
+        "bio": "Address town knowledge table statement animal. Might member exist computer board.\nUse industry trade use your. Carry resource a own. Agreement society month number trip probably toward."
+    },
+    "currency": [
+        "CUP",
+        "Cuban peso"
+    ]
+}
