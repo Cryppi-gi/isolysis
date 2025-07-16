@@ -1,0 +1,25 @@
+{
+    "name": "Justin Turner",
+    "age": 32,
+    "address": {
+        "street": "Mitchell Falls",
+        "city": "Brianton",
+        "state": "Kansas",
+        "zip": "61617"
+    },
+    "contact": {
+        "phone": "+1-975-619-2098x466",
+        "servicePhone": "800994340"
+    },
+    "birthday": "1993-05-01",
+    "ip": "183.70.245.164",
+    "foo": "bar",
+    "profile": {
+        "about": "Sure cold travel good child couple must doctor. North thought art even manager night building what.",
+        "bio": "Exist light shake among. Citizen foreign while read interview.\nEffort short size he. Degree training imagine watch worker daughter structure. Under cut support collection data."
+    },
+    "currency": [
+        "UYU",
+        "Uruguayan peso"
+    ]
+}
