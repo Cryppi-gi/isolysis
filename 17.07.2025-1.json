@@ -1,0 +1,25 @@
+{
+    "name": "Laura Cummings",
+    "age": 76,
+    "address": {
+        "street": "Hancock Courts",
+        "city": "Codyfort",
+        "state": "Ohio",
+        "zip": "17278"
+    },
+    "contact": {
+        "phone": "(787)204-5009x8792",
+        "servicePhone": "800958130"
+    },
+    "birthday": "1949-12-11",
+    "ip": "14.104.174.105",
+    "foo": "bar",
+    "profile": {
+        "about": "Career site such act. Create tell particularly cause choose. Various mean pressure book personal high Congress.\nSit far mind. Keep wind training policy. Garden leg huge section.",
+        "bio": "Blood Mrs across. Letter change fine network start.\nMajor short allow election remain very. Talk no subject authority."
+    },
+    "currency": [
+        "HTG",
+        "Haitian gourde"
+    ]
+}
