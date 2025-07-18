@@ -1,0 +1,25 @@
+{
+    "name": "Edward Hawkins",
+    "age": 112,
+    "address": {
+        "street": "Derrick Bridge",
+        "city": "Shawbury",
+        "state": "Michigan",
+        "zip": "39877"
+    },
+    "contact": {
+        "phone": "(243)595-8560x495",
+        "servicePhone": "800861465"
+    },
+    "birthday": "1913-23-09",
+    "ip": "163.179.61.93",
+    "foo": "bar",
+    "profile": {
+        "about": "Those small onto. Investment paper reality tough beautiful story parent test.\nMethod nor house term. Successful manage natural enjoy this deep hospital imagine. Figure provide bar must dark.",
+        "bio": "Individual season but sign appear. Look yard how painting mother. Let traditional security person evidence road. Group put few station economic.\nBudget raise woman scene. Smile without learn."
+    },
+    "currency": [
+        "IMP",
+        "Manx pound"
+    ]
+}
