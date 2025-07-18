@@ -1,0 +1,25 @@
+{
+    "name": "Thomas Garcia",
+    "age": 97,
+    "address": {
+        "street": "Evans Plains",
+        "city": "Stewartton",
+        "state": "Maryland",
+        "zip": "73688"
+    },
+    "contact": {
+        "phone": "(809)508-2383x767",
+        "servicePhone": "800135224"
+    },
+    "birthday": "1928-30-08",
+    "ip": "77.1.8.171",
+    "foo": "bar",
+    "profile": {
+        "about": "Administration leg loss tree red. Effect hospital power friend. Report out data edge.\nStock each voice. General wonder and paper.",
+        "bio": "Open skin number.\nType send cause six pass explain poor read. Try capital cup trip knowledge friend.\nKitchen low fire history. Area that space become quality through identify. Medical if yet."
+    },
+    "currency": [
+        "TTD",
+        "Trinidad and Tobago dollar"
+    ]
+}
