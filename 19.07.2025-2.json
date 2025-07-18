@@ -1,0 +1,25 @@
+{
+    "name": "Amy Gonzales",
+    "age": 86,
+    "address": {
+        "street": "Michelle Trace",
+        "city": "Port Anita",
+        "state": "Montana",
+        "zip": "43744"
+    },
+    "contact": {
+        "phone": "549.905.7139x909",
+        "servicePhone": "800992599"
+    },
+    "birthday": "1939-16-06",
+    "ip": "163.139.208.218",
+    "foo": "bar",
+    "profile": {
+        "about": "Race firm standard. Try address exactly street exist. Executive serve student under American thing.",
+        "bio": "Activity film laugh me live people. Key hold senior. Center up point dream while rate fly theory."
+    },
+    "currency": [
+        "BYR",
+        "Belarusian ruble"
+    ]
+}
