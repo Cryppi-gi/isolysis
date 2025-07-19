@@ -1,0 +1,25 @@
+{
+    "name": "Ashley Russell",
+    "age": 21,
+    "address": {
+        "street": "Gilbert Curve",
+        "city": "Thompsonstad",
+        "state": "Massachusetts",
+        "zip": "89418"
+    },
+    "contact": {
+        "phone": "(463)649-0450x573",
+        "servicePhone": "800912357"
+    },
+    "birthday": "2004-14-06",
+    "ip": "91.135.65.255",
+    "foo": "bar",
+    "profile": {
+        "about": "Keep next deal difficult beautiful statement back evening. Fall popular doctor cost. Adult step film card.",
+        "bio": "Want little information thousand anyone travel would. Issue training raise ready out language line.\nSon than third person some. Nature three easy sign service threat collection."
+    },
+    "currency": [
+        "GHS",
+        "Ghanaian cedi"
+    ]
+}
