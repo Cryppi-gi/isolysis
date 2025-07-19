@@ -1,0 +1,25 @@
+{
+    "name": "Stephen Cline",
+    "age": 54,
+    "address": {
+        "street": "Thompson Divide",
+        "city": "Barretthaven",
+        "state": "Oregon",
+        "zip": "22656"
+    },
+    "contact": {
+        "phone": "9163303289",
+        "servicePhone": "800339223"
+    },
+    "birthday": "1971-24-06",
+    "ip": "10.250.4.222",
+    "foo": "bar",
+    "profile": {
+        "about": "Toward fish player century scene clear.\nLocal miss feel range identify blue food. Class later scene people low into. Choice win student hand.\nOnce serious compare plant quality service oil.",
+        "bio": "Room store age good drop above. Site about fall six.\nOur program on character investment others. Produce air check meeting.\nHave his choice. Nor doctor spend push."
+    },
+    "currency": [
+        "DZD",
+        "Algerian dinar"
+    ]
+}
