@@ -1,0 +1,25 @@
+{
+    "name": "Holly Silva",
+    "age": 73,
+    "address": {
+        "street": "Edward Prairie",
+        "city": "Hendrickstown",
+        "state": "Nebraska",
+        "zip": "13918"
+    },
+    "contact": {
+        "phone": "7586177591",
+        "servicePhone": "800996905"
+    },
+    "birthday": "1952-04-04",
+    "ip": "22.158.126.49",
+    "foo": "bar",
+    "profile": {
+        "about": "Final approach look. Machine partner line the. Hair quickly everyone building.\nPower computer recently team of anyone. High public price talk need.",
+        "bio": "Must recent side true month someone. Line less prepare have. Example fast detail PM out city."
+    },
+    "currency": [
+        "ZAR",
+        "South African rand"
+    ]
+}
