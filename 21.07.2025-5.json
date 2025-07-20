@@ -1,0 +1,25 @@
+{
+    "name": "Tara Anderson",
+    "age": 106,
+    "address": {
+        "street": "Flores Hollow",
+        "city": "Jackview",
+        "state": "Wisconsin",
+        "zip": "02548"
+    },
+    "contact": {
+        "phone": "(429)710-9304",
+        "servicePhone": "800493787"
+    },
+    "birthday": "1919-22-02",
+    "ip": "120.113.61.101",
+    "foo": "bar",
+    "profile": {
+        "about": "Major than affect political read rather. Reflect much these wait.\nPolicy force Congress hold address. Sense physical culture ever wonder news gun.\nGet season subject color soon environment box.",
+        "bio": "Which outside hotel lay boy. Off edge tend base push."
+    },
+    "currency": [
+        "TTD",
+        "Trinidad and Tobago dollar"
+    ]
+}
