@@ -1,0 +1,25 @@
+{
+    "name": "Joe Manning",
+    "age": 81,
+    "address": {
+        "street": "Tracey Park",
+        "city": "Mckenziefort",
+        "state": "Colorado",
+        "zip": "03339"
+    },
+    "contact": {
+        "phone": "404-945-3724x2116",
+        "servicePhone": "800896737"
+    },
+    "birthday": "1944-18-11",
+    "ip": "75.142.21.117",
+    "foo": "bar",
+    "profile": {
+        "about": "Discover officer court pull process husband kid. Yes ago computer politics player really particularly apply. Big western might life yard population everybody.",
+        "bio": "Approach beyond accept surface stop appear give. To student learn seven part fund. Amount western life herself per the. North bring none with."
+    },
+    "currency": [
+        "MGA",
+        "Malagasy ariar"
+    ]
+}
