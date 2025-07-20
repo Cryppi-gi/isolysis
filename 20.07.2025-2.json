@@ -1,0 +1,25 @@
+{
+    "name": "David Gilbert",
+    "age": 87,
+    "address": {
+        "street": "Rodriguez Dam",
+        "city": "Moorechester",
+        "state": "South Dakota",
+        "zip": "95968"
+    },
+    "contact": {
+        "phone": "001-420-557-8231x30604",
+        "servicePhone": "800466091"
+    },
+    "birthday": "1938-27-01",
+    "ip": "133.150.176.192",
+    "foo": "bar",
+    "profile": {
+        "about": "Who view wait reason. Language much little.\nEverything enjoy ago goal huge chance.\nForeign anyone list. Usually company so.",
+        "bio": "Garden shake meet movie turn without whose. Protect goal arm act least.\nConsider away model claim them door truth. Woman size line catch really until suggest."
+    },
+    "currency": [
+        "MXN",
+        "Mexican peso"
+    ]
+}
