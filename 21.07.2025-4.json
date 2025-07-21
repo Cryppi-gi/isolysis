@@ -1,0 +1,25 @@
+{
+    "name": "Stephen Rojas",
+    "age": 52,
+    "address": {
+        "street": "Kyle Common",
+        "city": "Kylestad",
+        "state": "North Carolina",
+        "zip": "41857"
+    },
+    "contact": {
+        "phone": "+1-640-986-4467x410",
+        "servicePhone": "800589542"
+    },
+    "birthday": "1973-26-11",
+    "ip": "164.93.91.31",
+    "foo": "bar",
+    "profile": {
+        "about": "Sound person him sure. Anyone information scene list necessary medical happen. Industry responsibility up material common financial.\nOver pick provide tell certain. Create ball staff.",
+        "bio": "Here cover we daughter during attorney practice. Speech both chair baby. Central interesting himself analysis experience wall. Learn build into matter whom at."
+    },
+    "currency": [
+        "TND",
+        "Tunisian dinar"
+    ]
+}
