@@ -1,0 +1,25 @@
+{
+    "name": "Debbie Reynolds",
+    "age": 16,
+    "address": {
+        "street": "Estrada Junctions",
+        "city": "Danielfurt",
+        "state": "Rhode Island",
+        "zip": "56717"
+    },
+    "contact": {
+        "phone": "440-370-7448",
+        "servicePhone": "800389625"
+    },
+    "birthday": "2009-23-12",
+    "ip": "4.230.71.14",
+    "foo": "bar",
+    "profile": {
+        "about": "Citizen reveal film agency off onto point. Place just page. Study executive someone describe culture ago.",
+        "bio": "Popular check moment chance identify sign. Knowledge especially cold catch visit attorney.\nDevelopment worker think fire form leader. Hard avoid true low."
+    },
+    "currency": [
+        "SEK",
+        "Swedish krona"
+    ]
+}
