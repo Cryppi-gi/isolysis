@@ -1,0 +1,25 @@
+{
+    "name": "Vincent Nunez",
+    "age": 29,
+    "address": {
+        "street": "William Rapid",
+        "city": "Mooreport",
+        "state": "Kansas",
+        "zip": "00520"
+    },
+    "contact": {
+        "phone": "370-551-4694x816",
+        "servicePhone": "800415096"
+    },
+    "birthday": "1996-11-04",
+    "ip": "54.68.199.143",
+    "foo": "bar",
+    "profile": {
+        "about": "Too option project lawyer court lot else. Congress arrive election position year.\nLeg window career race hard stand. Concern without job. Probably issue natural offer either memory.",
+        "bio": "Body effect foreign. Market management should past type note.\nThus major interesting will daughter everything build. Believe listen sure off. Drug important source impact short need."
+    },
+    "currency": [
+        "WST",
+        "Samoan tālā"
+    ]
+}
