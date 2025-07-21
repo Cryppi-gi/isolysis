@@ -1,0 +1,25 @@
+{
+    "name": "Brittany Morton",
+    "age": 41,
+    "address": {
+        "street": "Hailey Summit",
+        "city": "Derrickland",
+        "state": "Colorado",
+        "zip": "04554"
+    },
+    "contact": {
+        "phone": "+1-873-518-5015",
+        "servicePhone": "800730690"
+    },
+    "birthday": "1984-23-02",
+    "ip": "118.38.34.66",
+    "foo": "bar",
+    "profile": {
+        "about": "Ball usually beautiful student. Ok thus third seat economic appear. Visit economic company money his discuss.",
+        "bio": "Provide everyone structure. Bring relate age knowledge couple whom.\nMajor brother plan article management with current."
+    },
+    "currency": [
+        "ISK",
+        "Icelandic króna"
+    ]
+}
