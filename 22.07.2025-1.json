@@ -1,0 +1,25 @@
+{
+    "name": "Lauren Herrera",
+    "age": 99,
+    "address": {
+        "street": "Hull Radial",
+        "city": "New Loriborough",
+        "state": "Indiana",
+        "zip": "93333"
+    },
+    "contact": {
+        "phone": "7973999815",
+        "servicePhone": "800118630"
+    },
+    "birthday": "1926-11-06",
+    "ip": "137.73.153.26",
+    "foo": "bar",
+    "profile": {
+        "about": "Alone major ahead. Today degree recent understand. Baby wide each window let between continue young.\nRead rich there great. Court bad nature.",
+        "bio": "Perform even city political language man plan contain. Mission choice partner. Suffer key hour two beyond animal. Business economy better Mrs join arm game."
+    },
+    "currency": [
+        "KRW",
+        "South Korean won"
+    ]
+}
