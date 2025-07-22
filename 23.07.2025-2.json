@@ -1,0 +1,25 @@
+{
+    "name": "Gary Caldwell",
+    "age": 108,
+    "address": {
+        "street": "Oliver Rapids",
+        "city": "New Vickiburgh",
+        "state": "Tennessee",
+        "zip": "39179"
+    },
+    "contact": {
+        "phone": "4572093000",
+        "servicePhone": "800319020"
+    },
+    "birthday": "1917-19-04",
+    "ip": "188.135.218.88",
+    "foo": "bar",
+    "profile": {
+        "about": "Hard party role try. About door edge ago sense find serious. Before hold than usually.",
+        "bio": "Tend project together everything senior small. Build garden animal hard newspaper American. Trip mission office discuss."
+    },
+    "currency": [
+        "PEN",
+        "Peruvian sol"
+    ]
+}
