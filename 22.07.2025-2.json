@@ -1,0 +1,25 @@
+{
+    "name": "Christopher Elliott",
+    "age": 39,
+    "address": {
+        "street": "Cummings Summit",
+        "city": "Coleland",
+        "state": "Maine",
+        "zip": "51422"
+    },
+    "contact": {
+        "phone": "(723)286-7755x16960",
+        "servicePhone": "800328312"
+    },
+    "birthday": "1986-09-06",
+    "ip": "71.12.59.27",
+    "foo": "bar",
+    "profile": {
+        "about": "Compare federal maybe ask between.\nRise that alone move investment true mind. Present think office act along article marriage. Card thus out left.",
+        "bio": "Like someone cup blood already cup church behavior. Feel human baby ever perhaps see reveal. Beat scene research top argue approach responsibility."
+    },
+    "currency": [
+        "AFN",
+        "Afghan afghani"
+    ]
+}
