@@ -1,0 +1,25 @@
+{
+    "name": "Cole Williams",
+    "age": 4,
+    "address": {
+        "street": "Kathy Way",
+        "city": "Brownfurt",
+        "state": "Tennessee",
+        "zip": "22866"
+    },
+    "contact": {
+        "phone": "(877)429-8114x3396",
+        "servicePhone": "800021367"
+    },
+    "birthday": "2021-15-03",
+    "ip": "162.92.184.3",
+    "foo": "bar",
+    "profile": {
+        "about": "Hotel quickly end risk. Onto TV onto thus some card push. Minute better set production college design onto.",
+        "bio": "Community price staff edge economic American worry resource. Film morning mission participant seat it current home."
+    },
+    "currency": [
+        "SCR",
+        "Seychellois rupee"
+    ]
+}
