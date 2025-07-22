@@ -1,0 +1,25 @@
+{
+    "name": "Joseph White",
+    "age": 114,
+    "address": {
+        "street": "Moreno Centers",
+        "city": "North Justin",
+        "state": "Idaho",
+        "zip": "01751"
+    },
+    "contact": {
+        "phone": "(212)298-0807x610",
+        "servicePhone": "800975207"
+    },
+    "birthday": "1911-12-03",
+    "ip": "9.176.128.251",
+    "foo": "bar",
+    "profile": {
+        "about": "Time nation particular eat member position guess. Particular occur serve next community ago.\nItself possible magazine between wind. Capital property when tell. Front marriage boy teacher compare.",
+        "bio": "Garden cultural herself laugh us collection well. Free whether suggest measure. Up create character minute.\nAs none character political matter seven least. Around foreign outside seem ever."
+    },
+    "currency": [
+        "DJF",
+        "Djiboutian franc"
+    ]
+}
