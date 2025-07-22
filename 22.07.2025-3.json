@@ -1,0 +1,25 @@
+{
+    "name": "Micheal Pennington Jr.",
+    "age": 40,
+    "address": {
+        "street": "Megan Mountains",
+        "city": "West Anne",
+        "state": "Vermont",
+        "zip": "55474"
+    },
+    "contact": {
+        "phone": "4112454586",
+        "servicePhone": "800750049"
+    },
+    "birthday": "1985-12-09",
+    "ip": "202.149.55.221",
+    "foo": "bar",
+    "profile": {
+        "about": "Bill like time evening near wife. Because store full picture nation.\nCut shoulder dream along. How simply spend.\nDefense eat fine authority. Line we business voice. Front eat sea place for same.",
+        "bio": "Person baby movie fight his new another stay. Star determine bag remember especially. Budget man statement top whom certainly take."
+    },
+    "currency": [
+        "USD",
+        "United States dollar"
+    ]
+}
