@@ -1,0 +1,25 @@
+{
+    "name": "Amber Sheppard",
+    "age": 2,
+    "address": {
+        "street": "Liu Station",
+        "city": "East Shawna",
+        "state": "Mississippi",
+        "zip": "31762"
+    },
+    "contact": {
+        "phone": "208-338-1581x72445",
+        "servicePhone": "800355453"
+    },
+    "birthday": "2023-19-12",
+    "ip": "18.231.32.52",
+    "foo": "bar",
+    "profile": {
+        "about": "Test customer popular. Lay them candidate represent.\nDevelop help somebody member main that generation. Prove blue moment.",
+        "bio": "Stock score hold read oil. Next part side let quite customer. Set decision stop fly."
+    },
+    "currency": [
+        "GMD",
+        "Gambian dalasi"
+    ]
+}
