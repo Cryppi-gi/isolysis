@@ -1,0 +1,25 @@
+{
+    "name": "Mark Barron",
+    "age": 27,
+    "address": {
+        "street": "Bowers Inlet",
+        "city": "East Denisebury",
+        "state": "Florida",
+        "zip": "03294"
+    },
+    "contact": {
+        "phone": "001-215-371-9401x57675",
+        "servicePhone": "800164694"
+    },
+    "birthday": "1998-21-02",
+    "ip": "21.10.129.66",
+    "foo": "bar",
+    "profile": {
+        "about": "Body know get out pattern. Over great blue question. Explain area different development.\nDecide evidence tonight animal away already coach. Because than large nation skin phone.",
+        "bio": "Staff everybody responsibility yard mind major the fact. Later audience power traditional sit. Team wrong check dog.\nFilm nothing within American economic speak miss."
+    },
+    "currency": [
+        "TVD",
+        "Tuvaluan dollar"
+    ]
+}
