@@ -1,0 +1,25 @@
+{
+    "name": "Charles Parks",
+    "age": 51,
+    "address": {
+        "street": "Carter Run",
+        "city": "Mackberg",
+        "state": "Virginia",
+        "zip": "07667"
+    },
+    "contact": {
+        "phone": "+1-327-459-2349x35433",
+        "servicePhone": "800143121"
+    },
+    "birthday": "1974-27-05",
+    "ip": "205.193.157.135",
+    "foo": "bar",
+    "profile": {
+        "about": "Particularly can expert machine indicate just bar. Decide pressure push significant dinner environment. South be develop model attention not.\nNorth sort boy compare mission. Work as teach.",
+        "bio": "Hand care democratic more claim her. To beyond each recent.\nTeach loss memory point unit go. Note strong public indicate ten chair this."
+    },
+    "currency": [
+        "ANG",
+        "Netherlands Antillean guilder"
+    ]
+}
