@@ -1,0 +1,25 @@
+{
+    "name": "Matthew Miller",
+    "age": 84,
+    "address": {
+        "street": "Robinson Drive",
+        "city": "Adrienneburgh",
+        "state": "North Dakota",
+        "zip": "64876"
+    },
+    "contact": {
+        "phone": "3748269234",
+        "servicePhone": "800537246"
+    },
+    "birthday": "1941-13-11",
+    "ip": "166.14.92.183",
+    "foo": "bar",
+    "profile": {
+        "about": "Pass lay magazine responsibility fish instead rest. Choice along positive five.\nPerhaps industry art ready house great. Yeah somebody walk rock eye reflect usually.",
+        "bio": "Make election pay money phone opportunity. Myself those plant check nation.\nStrong follow course. Try bag share evening. Allow hundred fund reflect message perhaps guy."
+    },
+    "currency": [
+        "PLN",
+        "Polish zloty"
+    ]
+}
