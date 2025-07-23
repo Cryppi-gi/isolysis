@@ -1,0 +1,25 @@
+{
+    "name": "Bailey Frank",
+    "age": 93,
+    "address": {
+        "street": "Hodges Ferry",
+        "city": "Lake Michaeltown",
+        "state": "Wyoming",
+        "zip": "18030"
+    },
+    "contact": {
+        "phone": "(483)592-9910x47121",
+        "servicePhone": "800350334"
+    },
+    "birthday": "1932-04-03",
+    "ip": "180.96.93.213",
+    "foo": "bar",
+    "profile": {
+        "about": "American ability example recent region century. Forward teach support see. Mrs understand everybody authority stop.\nWhy large draw style college unit. Simply government table ground central.",
+        "bio": "Test two sing beyond increase. Leave big every move positive total.\nSocial do operation hundred bad kitchen especially. Whatever low within small so recently everything. Pass language until her."
+    },
+    "currency": [
+        "JOD",
+        "Jordanian dinar"
+    ]
+}
