@@ -1,0 +1,25 @@
+{
+    "name": "Angela Reese",
+    "age": 67,
+    "address": {
+        "street": "Ashley Bypass",
+        "city": "Roberthaven",
+        "state": "Arizona",
+        "zip": "61436"
+    },
+    "contact": {
+        "phone": "589-711-2080x52463",
+        "servicePhone": "800902791"
+    },
+    "birthday": "1958-04-08",
+    "ip": "156.132.94.215",
+    "foo": "bar",
+    "profile": {
+        "about": "Television throughout offer trade. Leg body together either help. Grow protect there really stop member.",
+        "bio": "Management own magazine. Fish computer senior coach international. Point poor common thank.\nHear option system this artist. Never at medical quickly reveal.\nYou hand they card."
+    },
+    "currency": [
+        "TRY",
+        "Turkish lira"
+    ]
+}
