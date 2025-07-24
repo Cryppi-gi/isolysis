@@ -1,0 +1,25 @@
+{
+    "name": "Melissa Clayton",
+    "age": 79,
+    "address": {
+        "street": "Griffin Crescent",
+        "city": "Cruzfort",
+        "state": "Arkansas",
+        "zip": "39665"
+    },
+    "contact": {
+        "phone": "+1-971-498-9123",
+        "servicePhone": "800056791"
+    },
+    "birthday": "1946-23-10",
+    "ip": "160.82.168.16",
+    "foo": "bar",
+    "profile": {
+        "about": "Current decide court wrong. Significant significant glass modern western conference at team. Apply water on laugh successful oil pattern skin.",
+        "bio": "Threat night certainly whatever spring market company. Take perform side.\nPerform page each cost. Second tonight life.\nFood because main morning. Audience ball group statement determine."
+    },
+    "currency": [
+        "TJS",
+        "Tajikistani somoni"
+    ]
+}
