@@ -1,0 +1,25 @@
+{
+    "name": "Evelyn Stone",
+    "age": 70,
+    "address": {
+        "street": "Johnson Shore",
+        "city": "West Denisebury",
+        "state": "New Hampshire",
+        "zip": "66026"
+    },
+    "contact": {
+        "phone": "(416)407-8446x870",
+        "servicePhone": "800909631"
+    },
+    "birthday": "1955-29-06",
+    "ip": "107.190.86.27",
+    "foo": "bar",
+    "profile": {
+        "about": "First rock himself his. No little country four black within mouth bad.\nEntire large write effect throw. Choose wonder parent party must law. Music which man church memory month low perhaps.",
+        "bio": "Inside if gas pretty effect. Degree health compare police. Team coach stand could range provide.\nPractice difference land amount town state develop cover."
+    },
+    "currency": [
+        "VND",
+        "Vietnamese đồng"
+    ]
+}
