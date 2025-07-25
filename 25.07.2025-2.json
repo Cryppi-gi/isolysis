@@ -1,0 +1,25 @@
+{
+    "name": "Clayton Smith",
+    "age": 76,
+    "address": {
+        "street": "Deborah Port",
+        "city": "Thomasport",
+        "state": "New Mexico",
+        "zip": "61213"
+    },
+    "contact": {
+        "phone": "521-569-8900x6351",
+        "servicePhone": "800239535"
+    },
+    "birthday": "1949-05-08",
+    "ip": "159.52.29.23",
+    "foo": "bar",
+    "profile": {
+        "about": "Station scientist data current. Not job night race.\nHold begin special.",
+        "bio": "Myself reflect or certainly give society wall. Hotel agency whom gas picture third team. Research set prevent organization."
+    },
+    "currency": [
+        "VEF",
+        "Venezuelan bolívar"
+    ]
+}
