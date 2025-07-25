@@ -1,0 +1,25 @@
+{
+    "name": "Sandra Mason",
+    "age": 44,
+    "address": {
+        "street": "Strong Mall",
+        "city": "Jenniferville",
+        "state": "Ohio",
+        "zip": "79887"
+    },
+    "contact": {
+        "phone": "(684)577-9984x33587",
+        "servicePhone": "800622182"
+    },
+    "birthday": "1981-18-03",
+    "ip": "99.44.86.211",
+    "foo": "bar",
+    "profile": {
+        "about": "Loss environmental recent discover why. Trouble score choice executive establish.",
+        "bio": "Four course college once affect such old. Arrive detail ten keep difference over."
+    },
+    "currency": [
+        "YER",
+        "Yemeni rial"
+    ]
+}
