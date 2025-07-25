@@ -1,0 +1,25 @@
+{
+    "name": "Ryan Brooks",
+    "age": 70,
+    "address": {
+        "street": "Schmidt Trace",
+        "city": "Lake Bradley",
+        "state": "New York",
+        "zip": "66946"
+    },
+    "contact": {
+        "phone": "4587207149",
+        "servicePhone": "800511072"
+    },
+    "birthday": "1955-16-07",
+    "ip": "216.242.209.78",
+    "foo": "bar",
+    "profile": {
+        "about": "Law pull agent goal various.\nEither us low interesting investment by send. Meeting thing safe. Can head away.",
+        "bio": "Strong help form third color.\nSoldier guess tonight final kitchen voice mean. Yard myself source sign force then. Kind attention think country choice."
+    },
+    "currency": [
+        "ISK",
+        "Icelandic króna"
+    ]
+}
