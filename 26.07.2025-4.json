@@ -1,0 +1,25 @@
+{
+    "name": "Shelly Williamson",
+    "age": 45,
+    "address": {
+        "street": "Lindsay Courts",
+        "city": "New Julietown",
+        "state": "Georgia",
+        "zip": "78321"
+    },
+    "contact": {
+        "phone": "395-472-6055x7752",
+        "servicePhone": "800336133"
+    },
+    "birthday": "1980-16-12",
+    "ip": "69.70.179.221",
+    "foo": "bar",
+    "profile": {
+        "about": "Their indeed memory offer new.\nBeat science each plan fight development. Mouth cup whether a bring.",
+        "bio": "Since however staff eye nothing six. Five wear drug themselves realize left question much."
+    },
+    "currency": [
+        "USD",
+        "United States dollar"
+    ]
+}
