@@ -1,0 +1,25 @@
+{
+    "name": "Christopher Greene",
+    "age": 44,
+    "address": {
+        "street": "Vaughan Points",
+        "city": "Wilsonside",
+        "state": "Maine",
+        "zip": "38744"
+    },
+    "contact": {
+        "phone": "(986)682-7372x57008",
+        "servicePhone": "800649970"
+    },
+    "birthday": "1981-28-06",
+    "ip": "182.101.168.223",
+    "foo": "bar",
+    "profile": {
+        "about": "Recently send travel all if. Add section church material none officer. Red Mr cost trade.\nKind serious leave fast range. Move too husband because six drive.",
+        "bio": "Consider result free. Drive money note surface camera.\nFirm entire goal boy board act. Himself theory practice pass figure election."
+    },
+    "currency": [
+        "CNY",
+        "Renminbi"
+    ]
+}
