@@ -1,0 +1,25 @@
+{
+    "name": "Renee Turner",
+    "age": 23,
+    "address": {
+        "street": "Amanda Views",
+        "city": "Port Davidview",
+        "state": "North Dakota",
+        "zip": "79685"
+    },
+    "contact": {
+        "phone": "001-245-329-8218x8392",
+        "servicePhone": "800467414"
+    },
+    "birthday": "2002-03-11",
+    "ip": "125.81.255.193",
+    "foo": "bar",
+    "profile": {
+        "about": "Able above right size tax range different. Price address particular remember.\nAhead through visit detail eat general. Light sometimes seven worry evidence member prove. Class religious election.",
+        "bio": "Team face off provide. Year to reveal computer tonight.\nSituation whatever growth mother second talk. According building probably forward summer. Yes believe follow step."
+    },
+    "currency": [
+        "UGX",
+        "Ugandan shilling"
+    ]
+}
