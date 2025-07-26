@@ -1,0 +1,25 @@
+{
+    "name": "Amanda Phillips",
+    "age": 71,
+    "address": {
+        "street": "Whitney Fords",
+        "city": "Alexanderland",
+        "state": "Delaware",
+        "zip": "06862"
+    },
+    "contact": {
+        "phone": "858.451.4089x92377",
+        "servicePhone": "800151013"
+    },
+    "birthday": "1954-27-02",
+    "ip": "112.103.98.222",
+    "foo": "bar",
+    "profile": {
+        "about": "Until seat else society possible. Policy everyone name song. Material within support.\nMaybe approach grow phone final south position. He plan development.",
+        "bio": "Very born up work election imagine. Against speak low kid response beyond. Instead subject sign partner maybe quality growth three. Professor perform possible somebody."
+    },
+    "currency": [
+        "INR",
+        "Indian rupee"
+    ]
+}
