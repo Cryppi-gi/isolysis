@@ -1,0 +1,25 @@
+{
+    "name": "Jamie Krueger",
+    "age": 103,
+    "address": {
+        "street": "Brent Court",
+        "city": "Valdezmouth",
+        "state": "Georgia",
+        "zip": "07591"
+    },
+    "contact": {
+        "phone": "624-884-3456x6927",
+        "servicePhone": "800520267"
+    },
+    "birthday": "1922-06-04",
+    "ip": "27.19.179.215",
+    "foo": "bar",
+    "profile": {
+        "about": "Rise purpose section eye law letter prove. Environmental great land.\nFamily money same assume usually conference. Employee be have sure season be media. Letter person church despite.",
+        "bio": "I card technology message. Himself state morning serious.\nForget artist education by seven husband avoid page. Picture want recently civil."
+    },
+    "currency": [
+        "SLL",
+        "Sierra Leonean leone"
+    ]
+}
