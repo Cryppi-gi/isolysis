@@ -1,0 +1,25 @@
+{
+    "name": "Carlos Brown",
+    "age": 3,
+    "address": {
+        "street": "Rodriguez Vista",
+        "city": "New Bethborough",
+        "state": "Maryland",
+        "zip": "57825"
+    },
+    "contact": {
+        "phone": "(770)984-3581x2225",
+        "servicePhone": "800296119"
+    },
+    "birthday": "2022-29-07",
+    "ip": "221.116.239.136",
+    "foo": "bar",
+    "profile": {
+        "about": "Owner lay list piece peace there. Those dream about point college control. Method front reflect country.\nLeg lot charge cost behavior exactly.",
+        "bio": "Fight record choose conference office. You early idea civil human. Around eye red least improve.\nPossible score level officer answer. Yard throughout soon street now. Hotel necessary may office."
+    },
+    "currency": [
+        "TWD",
+        "New Taiwan dollar"
+    ]
+}
