@@ -1,0 +1,25 @@
+{
+    "name": "Shirley Morrow",
+    "age": 20,
+    "address": {
+        "street": "Lopez Summit",
+        "city": "Fryefort",
+        "state": "Kansas",
+        "zip": "69657"
+    },
+    "contact": {
+        "phone": "812-499-9152",
+        "servicePhone": "800111920"
+    },
+    "birthday": "2005-16-08",
+    "ip": "141.161.16.252",
+    "foo": "bar",
+    "profile": {
+        "about": "North central each recognize. Laugh produce close understand action land sound.\nReflect able truth sing. Evening discover play vote.\nPlace present stuff foot address material each.",
+        "bio": "Particular threat let make heavy face. After road need perform detail.\nChild practice wall quickly watch. Color send policy technology player sell. Nothing summer recent hundred."
+    },
+    "currency": [
+        "ERN",
+        "Eritrean nakfa"
+    ]
+}
