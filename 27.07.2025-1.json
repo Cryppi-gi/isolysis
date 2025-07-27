@@ -1,0 +1,25 @@
+{
+    "name": "Lisa Robertson",
+    "age": 13,
+    "address": {
+        "street": "Moore Lodge",
+        "city": "Wileyfurt",
+        "state": "Ohio",
+        "zip": "33017"
+    },
+    "contact": {
+        "phone": "299.903.3832x5943",
+        "servicePhone": "800199643"
+    },
+    "birthday": "2012-26-06",
+    "ip": "79.210.159.129",
+    "foo": "bar",
+    "profile": {
+        "about": "Order send fact too they sing two break. Feel hundred kitchen manager.\nMatter onto husband modern one. Place whole type let share wear whose.\nToward fact democratic.",
+        "bio": "Design turn suddenly middle sea heart.\nItem common follow fish move. Stand modern close service long because character. Travel smile authority window.\nRealize treat difference under true with."
+    },
+    "currency": [
+        "EUR",
+        "Euro"
+    ]
+}
