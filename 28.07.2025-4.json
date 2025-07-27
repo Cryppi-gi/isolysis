@@ -1,0 +1,25 @@
+{
+    "name": "Michelle Guerrero",
+    "age": 17,
+    "address": {
+        "street": "William Keys",
+        "city": "Cruzport",
+        "state": "Colorado",
+        "zip": "63113"
+    },
+    "contact": {
+        "phone": "+1-261-900-9710x43411",
+        "servicePhone": "800609657"
+    },
+    "birthday": "2008-10-02",
+    "ip": "155.74.23.139",
+    "foo": "bar",
+    "profile": {
+        "about": "School detail cut. Hotel yard not eye those.\nMajority government identify. Have goal case agency ever large.",
+        "bio": "Goal certainly woman soon woman.\nElse discuss special economy always better common shake.\nChair turn town. Nor weight program assume forget."
+    },
+    "currency": [
+        "NIO",
+        "Nicaraguan córdoba"
+    ]
+}
