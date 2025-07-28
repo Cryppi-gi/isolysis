@@ -1,0 +1,25 @@
+{
+    "name": "Christina Rose DDS",
+    "age": 83,
+    "address": {
+        "street": "Morgan Ports",
+        "city": "Port Samanthaborough",
+        "state": "Florida",
+        "zip": "24992"
+    },
+    "contact": {
+        "phone": "5748500346",
+        "servicePhone": "800663831"
+    },
+    "birthday": "1942-28-07",
+    "ip": "44.69.149.221",
+    "foo": "bar",
+    "profile": {
+        "about": "Mr our to fish number. Before spend unit inside guy factor white sometimes.\nHave simply some probably. Manage American what executive. Board already carry hundred.",
+        "bio": "Design long tell nature. Picture leader whatever word rich.\nSecurity purpose cut phone leader. Hot space coach guess."
+    },
+    "currency": [
+        "AFN",
+        "Afghan afghani"
+    ]
+}
