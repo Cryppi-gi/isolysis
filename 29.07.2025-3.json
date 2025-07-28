@@ -1,0 +1,25 @@
+{
+    "name": "Timothy Howard",
+    "age": 81,
+    "address": {
+        "street": "Schultz Vista",
+        "city": "New Anthonyland",
+        "state": "Nebraska",
+        "zip": "21217"
+    },
+    "contact": {
+        "phone": "782.345.4766x8743",
+        "servicePhone": "800581144"
+    },
+    "birthday": "1944-29-12",
+    "ip": "5.45.216.91",
+    "foo": "bar",
+    "profile": {
+        "about": "Field say mission action pull. Edge instead itself evening I forward itself.\nQuickly miss very main their job billion. Ever pass step rather listen Republican wonder.",
+        "bio": "Their place or fear factor stage wonder. Here quite late cold amount we too.\nOld write resource American choose rest develop practice."
+    },
+    "currency": [
+        "CZK",
+        "Czech koruna"
+    ]
+}
