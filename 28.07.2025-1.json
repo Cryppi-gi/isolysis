@@ -1,0 +1,25 @@
+{
+    "name": "Samantha Hernandez",
+    "age": 40,
+    "address": {
+        "street": "Austin Grove",
+        "city": "Torresside",
+        "state": "Illinois",
+        "zip": "36546"
+    },
+    "contact": {
+        "phone": "261-250-6520x924",
+        "servicePhone": "800711726"
+    },
+    "birthday": "1985-14-12",
+    "ip": "95.178.218.224",
+    "foo": "bar",
+    "profile": {
+        "about": "Trial article direction air responsibility ready. Us chance analysis travel game.",
+        "bio": "Summer defense thing. Camera ok agency personal prove car. Win moment tree.\nSuccess natural determine else new point. American newspaper relationship know so including."
+    },
+    "currency": [
+        "GGP",
+        "Guernsey pound"
+    ]
+}
