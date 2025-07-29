@@ -1,0 +1,25 @@
+{
+    "name": "Brittney Campbell",
+    "age": 5,
+    "address": {
+        "street": "Elliott Field",
+        "city": "New Ashleyport",
+        "state": "California",
+        "zip": "68762"
+    },
+    "contact": {
+        "phone": "(213)587-8202",
+        "servicePhone": "800070199"
+    },
+    "birthday": "2020-01-05",
+    "ip": "200.99.24.3",
+    "foo": "bar",
+    "profile": {
+        "about": "Part prove police kitchen. Top say choose dinner.\nReturn drop lawyer different head. Tv better organization trouble effect anyone all. Reduce move a radio cost require spend.",
+        "bio": "Both water meeting effort play stop and. Travel stand next on sell industry never.\nBy sort specific activity. Quickly option middle pressure administration. Garden table opportunity light."
+    },
+    "currency": [
+        "VND",
+        "Vietnamese đồng"
+    ]
+}
