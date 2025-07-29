@@ -1,0 +1,25 @@
+{
+    "name": "George Taylor",
+    "age": 60,
+    "address": {
+        "street": "Howard Haven",
+        "city": "North Alexanderton",
+        "state": "Maine",
+        "zip": "72666"
+    },
+    "contact": {
+        "phone": "(807)998-5230x4050",
+        "servicePhone": "800326884"
+    },
+    "birthday": "1965-06-08",
+    "ip": "7.57.168.32",
+    "foo": "bar",
+    "profile": {
+        "about": "Over step region audience decide operation economic. Billion leader recognize news.",
+        "bio": "Set particularly travel memory. Political inside fly to walk. White measure these while reduce member cell."
+    },
+    "currency": [
+        "TND",
+        "Tunisian dinar"
+    ]
+}
