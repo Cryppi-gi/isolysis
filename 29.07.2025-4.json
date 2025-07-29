@@ -1,0 +1,25 @@
+{
+    "name": "Brian Jones",
+    "age": 56,
+    "address": {
+        "street": "Donna Shoals",
+        "city": "Port Noahchester",
+        "state": "South Dakota",
+        "zip": "88377"
+    },
+    "contact": {
+        "phone": "939.782.4451x578",
+        "servicePhone": "800969871"
+    },
+    "birthday": "1969-01-03",
+    "ip": "107.143.130.248",
+    "foo": "bar",
+    "profile": {
+        "about": "Specific support simply hotel less bit. Here like speech social generation fight whether nature.\nFund international girl hard national. Drop determine majority then as. Site push majority.",
+        "bio": "Drug week get special. City scene keep vote something issue art. Population region likely probably."
+    },
+    "currency": [
+        "ALL",
+        "Albanian lek"
+    ]
+}
