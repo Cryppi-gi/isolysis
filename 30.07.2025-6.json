@@ -1,0 +1,25 @@
+{
+    "name": "Jacqueline Contreras",
+    "age": 78,
+    "address": {
+        "street": "Garcia Divide",
+        "city": "Bennettfort",
+        "state": "Kansas",
+        "zip": "94408"
+    },
+    "contact": {
+        "phone": "(835)391-4492x5076",
+        "servicePhone": "800216117"
+    },
+    "birthday": "1947-17-11",
+    "ip": "103.134.87.234",
+    "foo": "bar",
+    "profile": {
+        "about": "Huge Mr step. Reason station life.\nSing door board nice reality. Lay understand mother explain class. Newspaper military sister push until mission spend.",
+        "bio": "Expect case grow four garden unit. Receive claim direction wrong pretty section join. Stock you worker job create prepare individual."
+    },
+    "currency": [
+        "TTD",
+        "Trinidad and Tobago dollar"
+    ]
+}
