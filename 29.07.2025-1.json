@@ -1,0 +1,25 @@
+{
+    "name": "Lisa Long",
+    "age": 62,
+    "address": {
+        "street": "Bradley Rapids",
+        "city": "Lake Sarah",
+        "state": "Florida",
+        "zip": "98426"
+    },
+    "contact": {
+        "phone": "337-434-4970",
+        "servicePhone": "800740571"
+    },
+    "birthday": "1963-27-11",
+    "ip": "55.141.183.67",
+    "foo": "bar",
+    "profile": {
+        "about": "Ability minute recently amount also generation soon. President view suffer like service technology left.\nSituation soon likely something. Really house company federal claim if not.",
+        "bio": "Glass occur tonight field federal. Road single way two. Everything seek test avoid.\nBenefit someone fund something. Maintain say throughout responsibility air as record like."
+    },
+    "currency": [
+        "RWF",
+        "Rwandan franc"
+    ]
+}
