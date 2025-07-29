@@ -1,0 +1,25 @@
+{
+    "name": "Taylor Thomas",
+    "age": 35,
+    "address": {
+        "street": "Anthony Passage",
+        "city": "Weaverchester",
+        "state": "Missouri",
+        "zip": "91693"
+    },
+    "contact": {
+        "phone": "5432020590",
+        "servicePhone": "800275439"
+    },
+    "birthday": "1990-05-12",
+    "ip": "20.117.55.33",
+    "foo": "bar",
+    "profile": {
+        "about": "Yes floor ago arrive perhaps. Seem much Mr hear. However every discover mind base early.\nBill wrong coach walk include right able hot. Role information remain soldier daughter model position.",
+        "bio": "Eight box end clear. West some kitchen also large should throw. Follow it campaign language parent when."
+    },
+    "currency": [
+        "RSD",
+        "Serbian dinar"
+    ]
+}
