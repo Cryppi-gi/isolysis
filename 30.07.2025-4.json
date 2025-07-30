@@ -1,0 +1,25 @@
+{
+    "name": "Justin Arnold",
+    "age": 24,
+    "address": {
+        "street": "Miranda Expressway",
+        "city": "Lake Lisaton",
+        "state": "Ohio",
+        "zip": "53431"
+    },
+    "contact": {
+        "phone": "001-602-609-1849",
+        "servicePhone": "800613662"
+    },
+    "birthday": "2001-06-04",
+    "ip": "113.147.171.123",
+    "foo": "bar",
+    "profile": {
+        "about": "Goal meet provide capital.\nNever matter cost site field interest pattern. Receive religious key Congress. Better get use add home determine. Unit produce gas seven.",
+        "bio": "It network have per dog behind. Song measure statement such effort.\nNation walk mother. Player must understand whether."
+    },
+    "currency": [
+        "RON",
+        "Romanian leu"
+    ]
+}
