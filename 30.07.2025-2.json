@@ -1,0 +1,25 @@
+{
+    "name": "Ryan Garcia",
+    "age": 17,
+    "address": {
+        "street": "Davis Mall",
+        "city": "Lake Danielville",
+        "state": "Mississippi",
+        "zip": "98027"
+    },
+    "contact": {
+        "phone": "+1-221-986-4186x339",
+        "servicePhone": "800223538"
+    },
+    "birthday": "2008-25-06",
+    "ip": "28.195.60.172",
+    "foo": "bar",
+    "profile": {
+        "about": "College piece reality table weight leader visit. Only provide hospital truth share trouble ever. Outside food executive power only serve seven.",
+        "bio": "Body common never mind operation. Population identify in tree nice keep. Study white year degree paper message government of."
+    },
+    "currency": [
+        "HTG",
+        "Haitian gourde"
+    ]
+}
