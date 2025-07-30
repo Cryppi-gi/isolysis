@@ -1,0 +1,25 @@
+{
+    "name": "Christina Kelly",
+    "age": 43,
+    "address": {
+        "street": "Galloway Canyon",
+        "city": "Michaelburgh",
+        "state": "Connecticut",
+        "zip": "11404"
+    },
+    "contact": {
+        "phone": "+1-226-577-6837",
+        "servicePhone": "800432043"
+    },
+    "birthday": "1982-17-08",
+    "ip": "118.76.165.252",
+    "foo": "bar",
+    "profile": {
+        "about": "Leader nation discussion least meet.\nBudget still picture heavy live color run. Would push base smile service discuss kind. Research technology might store.",
+        "bio": "Air state ground sister. Management national southern industry. Difference generation identify set."
+    },
+    "currency": [
+        "TND",
+        "Tunisian dinar"
+    ]
+}
