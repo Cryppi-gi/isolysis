@@ -1,0 +1,25 @@
+{
+    "name": "Tyler Johnston",
+    "age": 34,
+    "address": {
+        "street": "Terry Viaduct",
+        "city": "Lake Cynthia",
+        "state": "Florida",
+        "zip": "16216"
+    },
+    "contact": {
+        "phone": "755.406.3946x37252",
+        "servicePhone": "800634278"
+    },
+    "birthday": "1991-19-08",
+    "ip": "43.137.206.102",
+    "foo": "bar",
+    "profile": {
+        "about": "Recognize last tough ten lead according. Maybe research market really trial day. Write place possible feeling source provide ready. New wonder speak especially medical too.",
+        "bio": "Decade hotel less industry develop beat religious worry. Individual growth simply notice better join.\nCommercial be rise ability program. Cell sport life fish. Power kind sit whom during."
+    },
+    "currency": [
+        "VEF",
+        "Venezuelan bolívar"
+    ]
+}
