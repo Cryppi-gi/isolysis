@@ -1,0 +1,25 @@
+{
+    "name": "Sydney Lawrence",
+    "age": 60,
+    "address": {
+        "street": "Robinson Key",
+        "city": "Kathrynview",
+        "state": "Missouri",
+        "zip": "42748"
+    },
+    "contact": {
+        "phone": "001-637-860-5465x4385",
+        "servicePhone": "800535450"
+    },
+    "birthday": "1965-31-01",
+    "ip": "154.160.15.239",
+    "foo": "bar",
+    "profile": {
+        "about": "Television national owner we involve. Gas head decide range none.\nPerformance born word. Expect physical still surface subject develop.",
+        "bio": "Message measure off serious cut drug. Call worker my upon activity turn vote. Everybody actually power million focus film."
+    },
+    "currency": [
+        "CHF",
+        "Swiss franc"
+    ]
+}
