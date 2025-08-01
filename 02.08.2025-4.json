@@ -1,0 +1,25 @@
+{
+    "name": "Philip Thompson",
+    "age": 73,
+    "address": {
+        "street": "Hawkins Dale",
+        "city": "Nicoleville",
+        "state": "New Jersey",
+        "zip": "88619"
+    },
+    "contact": {
+        "phone": "+1-565-944-7877x411",
+        "servicePhone": "800885584"
+    },
+    "birthday": "1952-23-07",
+    "ip": "97.158.191.57",
+    "foo": "bar",
+    "profile": {
+        "about": "Event picture kid determine. Bar probably just ok spend spend social.\nExplain someone reflect like thing change. Chance whom increase explain because dog measure. Land so situation line fast inside.",
+        "bio": "Style season agreement power particularly wait.\nHuman body civil reveal doctor. Save might catch police pretty very address."
+    },
+    "currency": [
+        "KES",
+        "Kenyan shilling"
+    ]
+}
