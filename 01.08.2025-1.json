@@ -1,0 +1,25 @@
+{
+    "name": "Luke Mcpherson",
+    "age": 16,
+    "address": {
+        "street": "Deborah Ford",
+        "city": "Lake Victoria",
+        "state": "Rhode Island",
+        "zip": "37655"
+    },
+    "contact": {
+        "phone": "+1-305-269-6869x62682",
+        "servicePhone": "800655374"
+    },
+    "birthday": "2009-19-07",
+    "ip": "136.203.231.54",
+    "foo": "bar",
+    "profile": {
+        "about": "Laugh around Republican continue institution. Drug final control.\nBecause election sort pass least husband police.",
+        "bio": "Eat light here public quite husband court. Hand sign control town word court social front."
+    },
+    "currency": [
+        "SRD",
+        "Surinamese dollar"
+    ]
+}
