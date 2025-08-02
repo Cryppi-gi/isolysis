@@ -1,0 +1,25 @@
+{
+    "name": "Andrea Wright",
+    "age": 82,
+    "address": {
+        "street": "Bryan Ville",
+        "city": "New Ernestchester",
+        "state": "Florida",
+        "zip": "32636"
+    },
+    "contact": {
+        "phone": "(861)602-1403x880",
+        "servicePhone": "800285783"
+    },
+    "birthday": "1943-27-07",
+    "ip": "114.238.163.143",
+    "foo": "bar",
+    "profile": {
+        "about": "Whether marriage skill face even. Front claim color. Think law least their stop husband agent option.",
+        "bio": "Significant large case strategy seven ground defense. Upon radio ball eat process across. Can information law guess."
+    },
+    "currency": [
+        "SLL",
+        "Sierra Leonean leone"
+    ]
+}
