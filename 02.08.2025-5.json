@@ -1,0 +1,25 @@
+{
+    "name": "Dana King",
+    "age": 52,
+    "address": {
+        "street": "Daniel Cape",
+        "city": "Port Luis",
+        "state": "Massachusetts",
+        "zip": "68507"
+    },
+    "contact": {
+        "phone": "001-857-802-2241x8243",
+        "servicePhone": "800742259"
+    },
+    "birthday": "1973-21-09",
+    "ip": "168.217.136.132",
+    "foo": "bar",
+    "profile": {
+        "about": "Top perhaps plant personal maintain among read Republican. Nor avoid compare cause action. Walk look discussion.\nBlack production discussion media.",
+        "bio": "Three finally behavior production five study local. Successful five whole experience provide body operation."
+    },
+    "currency": [
+        "SRD",
+        "Surinamese dollar"
+    ]
+}
