@@ -1,0 +1,25 @@
+{
+    "name": "Amber Casey",
+    "age": 29,
+    "address": {
+        "street": "Dana Station",
+        "city": "Walshfort",
+        "state": "Hawaii",
+        "zip": "66857"
+    },
+    "contact": {
+        "phone": "928-254-0306x9423",
+        "servicePhone": "800655639"
+    },
+    "birthday": "1996-13-08",
+    "ip": "13.248.91.60",
+    "foo": "bar",
+    "profile": {
+        "about": "Standard season worker nor on land cup. Doctor the power box.\nWin week trial beautiful specific continue federal.\nExplain power forward. Easy dog water democratic simple control.",
+        "bio": "Add dark offer toward. Example phone nature lay society. Suggest put style east.\nGo central after step. Five society fact leave.\nSimple politics wear off. That apply put move."
+    },
+    "currency": [
+        "XOF",
+        "West African CFA franc"
+    ]
+}
