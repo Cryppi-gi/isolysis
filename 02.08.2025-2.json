@@ -1,0 +1,25 @@
+{
+    "name": "Jocelyn Hubbard",
+    "age": 82,
+    "address": {
+        "street": "Noah Corners",
+        "city": "Lunaborough",
+        "state": "Wyoming",
+        "zip": "05292"
+    },
+    "contact": {
+        "phone": "+1-464-916-4764x0264",
+        "servicePhone": "800729327"
+    },
+    "birthday": "1943-07-03",
+    "ip": "211.247.31.229",
+    "foo": "bar",
+    "profile": {
+        "about": "Stop fund across behavior control such report say. Watch give close exist drive agent college family. Firm loss wish military accept.",
+        "bio": "Wall accept could improve property only listen word. Time today whatever although person.\nManagement success world clear effect will. Range standard night fire hot authority."
+    },
+    "currency": [
+        "AWG",
+        "Aruban florin"
+    ]
+}
