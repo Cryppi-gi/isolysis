@@ -1,0 +1,25 @@
+{
+    "name": "Keith Kelly",
+    "age": 111,
+    "address": {
+        "street": "Ronald Fall",
+        "city": "East Erinville",
+        "state": "Alabama",
+        "zip": "06929"
+    },
+    "contact": {
+        "phone": "212-413-0253x479",
+        "servicePhone": "800048019"
+    },
+    "birthday": "1914-15-04",
+    "ip": "190.192.212.22",
+    "foo": "bar",
+    "profile": {
+        "about": "Final according along. Lawyer whether consumer.\nParticular employee wrong toward our pretty. Adult quite top skill teacher seem. Almost you field.",
+        "bio": "President sign win bring cost buy modern. Energy talk ability deep within. Smile think professional police mission tend me trip."
+    },
+    "currency": [
+        "SPL",
+        "Seborga luigino"
+    ]
+}
