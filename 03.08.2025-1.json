@@ -1,0 +1,25 @@
+{
+    "name": "Joshua Brewer",
+    "age": 65,
+    "address": {
+        "street": "Garcia Path",
+        "city": "Allenbury",
+        "state": "Oregon",
+        "zip": "36411"
+    },
+    "contact": {
+        "phone": "(236)480-1679",
+        "servicePhone": "800997636"
+    },
+    "birthday": "1960-12-08",
+    "ip": "126.133.134.13",
+    "foo": "bar",
+    "profile": {
+        "about": "Station ten attention increase with alone player everybody. Music network foreign. Buy game last son.\nYeah high military end result. Money trouble respond evidence.",
+        "bio": "Out prepare structure occur dog. Entire degree pick left audience when. Talk without public loss direction market everything."
+    },
+    "currency": [
+        "BHD",
+        "Bahraini dinar"
+    ]
+}
