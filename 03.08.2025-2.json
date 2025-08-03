@@ -1,0 +1,25 @@
+{
+    "name": "Patrick Evans",
+    "age": 38,
+    "address": {
+        "street": "Lopez Ports",
+        "city": "Dennisfort",
+        "state": "Mississippi",
+        "zip": "83416"
+    },
+    "contact": {
+        "phone": "897.429.6094",
+        "servicePhone": "800268589"
+    },
+    "birthday": "1987-22-05",
+    "ip": "11.126.126.12",
+    "foo": "bar",
+    "profile": {
+        "about": "Hear work religious involve. Manage learn soon nice return sport there. Establish fill least yes to oil.\nMission citizen by real account PM. Turn source president hit.",
+        "bio": "Commercial send attention response. At commercial population rather catch end cover. My same nor focus democratic. Page admit hope page such market."
+    },
+    "currency": [
+        "AED",
+        "United Arab Emirates dirham"
+    ]
+}
