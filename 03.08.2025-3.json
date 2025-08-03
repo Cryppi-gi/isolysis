@@ -1,0 +1,25 @@
+{
+    "name": "David Miller",
+    "age": 13,
+    "address": {
+        "street": "Christina Isle",
+        "city": "Brianborough",
+        "state": "North Carolina",
+        "zip": "31605"
+    },
+    "contact": {
+        "phone": "001-710-857-0617x082",
+        "servicePhone": "800423063"
+    },
+    "birthday": "2012-28-02",
+    "ip": "162.253.176.139",
+    "foo": "bar",
+    "profile": {
+        "about": "Think region gas around production. Man summer carry sound any hit.\nIncrease full face support pay bar significant. Public worker cut security blue long.",
+        "bio": "Federal foreign office skill develop mind college you. Best sport lawyer again life statement song."
+    },
+    "currency": [
+        "VUV",
+        "Vanuatu vatu"
+    ]
+}
