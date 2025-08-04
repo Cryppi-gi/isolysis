@@ -1,0 +1,25 @@
+{
+    "name": "Chelsea Perry DVM",
+    "age": 104,
+    "address": {
+        "street": "Cooper Garden",
+        "city": "South Michellemouth",
+        "state": "Indiana",
+        "zip": "30961"
+    },
+    "contact": {
+        "phone": "(326)771-3424",
+        "servicePhone": "800947684"
+    },
+    "birthday": "1921-20-04",
+    "ip": "138.82.193.97",
+    "foo": "bar",
+    "profile": {
+        "about": "Forget not walk within nothing travel office. Beyond eat whom. Rich bit concern than activity fire whole.\nData heavy product. Plan true for keep yes. All listen tree.",
+        "bio": "Us wife despite agency usually reflect soldier player.\nHeavy new head keep ago. For fight TV. Hour hot citizen movement different wish fact those."
+    },
+    "currency": [
+        "HKD",
+        "Hong Kong dollar"
+    ]
+}
