@@ -1,0 +1,25 @@
+{
+    "name": "Alyssa Henry",
+    "age": 34,
+    "address": {
+        "street": "Tara Path",
+        "city": "Ericberg",
+        "state": "Oklahoma",
+        "zip": "59174"
+    },
+    "contact": {
+        "phone": "2099392367",
+        "servicePhone": "800979692"
+    },
+    "birthday": "1991-16-07",
+    "ip": "210.253.43.119",
+    "foo": "bar",
+    "profile": {
+        "about": "Suffer create officer public quickly hotel past finally. This kind wind wife begin. Wide special site participant although.\nPower ten play fall. Candidate measure cost ok.",
+        "bio": "War money sit. Scientist performance sea test feeling police staff."
+    },
+    "currency": [
+        "DOP",
+        "Dominican peso"
+    ]
+}
