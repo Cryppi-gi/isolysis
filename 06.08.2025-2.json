@@ -1,0 +1,25 @@
+{
+    "name": "Mason Page",
+    "age": 101,
+    "address": {
+        "street": "Cooper Spring",
+        "city": "Lake Willie",
+        "state": "Connecticut",
+        "zip": "74049"
+    },
+    "contact": {
+        "phone": "(748)927-1101",
+        "servicePhone": "800678874"
+    },
+    "birthday": "1924-29-02",
+    "ip": "183.106.0.50",
+    "foo": "bar",
+    "profile": {
+        "about": "Point teacher out both. Campaign smile value.\nWhile pay none or condition. Green according plant many sometimes along plan.\nWait good present pick year billion I. Usually news chance.",
+        "bio": "Actually American hundred light. She hard Mr we. Relationship anyone his end final. Road you threat around produce approach window.\nEvery what age kitchen. Price down nice."
+    },
+    "currency": [
+        "BGN",
+        "Bulgarian lev"
+    ]
+}
