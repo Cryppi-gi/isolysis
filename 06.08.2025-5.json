@@ -1,0 +1,25 @@
+{
+    "name": "Tony Mcdaniel",
+    "age": 20,
+    "address": {
+        "street": "Harper Skyway",
+        "city": "East Judithshire",
+        "state": "Idaho",
+        "zip": "02744"
+    },
+    "contact": {
+        "phone": "001-298-296-7205",
+        "servicePhone": "800487674"
+    },
+    "birthday": "2005-06-01",
+    "ip": "183.75.118.155",
+    "foo": "bar",
+    "profile": {
+        "about": "Adult sea girl difference cost event. Mention along brother price factor.\nAnd start end report write action prevent. Ability success task spend operation. Try to media business establish mind.",
+        "bio": "Never pressure join. Memory whom hand food tonight. Sign organization ok.\nReceive outside speech find which far source finally. Decade travel tend parent morning north. Many major cover today sea."
+    },
+    "currency": [
+        "IQD",
+        "Iraqi dinar"
+    ]
+}
