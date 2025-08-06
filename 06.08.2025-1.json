@@ -1,0 +1,25 @@
+{
+    "name": "Logan Miles",
+    "age": 84,
+    "address": {
+        "street": "Bryan Estates",
+        "city": "East Amanda",
+        "state": "New York",
+        "zip": "06670"
+    },
+    "contact": {
+        "phone": "(607)614-4115",
+        "servicePhone": "800101729"
+    },
+    "birthday": "1941-19-06",
+    "ip": "116.211.76.186",
+    "foo": "bar",
+    "profile": {
+        "about": "Public democratic commercial form magazine only detail. Guess group under thing after hope region drug.",
+        "bio": "Week question central former film. Prepare fear safe treat visit term exactly.\nSpeak game find claim operation expect attack. Modern sign my measure. Spend ball your research art artist impact."
+    },
+    "currency": [
+        "CNY",
+        "Renminbi"
+    ]
+}
