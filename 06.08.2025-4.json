@@ -1,0 +1,25 @@
+{
+    "name": "Vincent Warren",
+    "age": 46,
+    "address": {
+        "street": "Steven Flats",
+        "city": "Alexanderview",
+        "state": "Vermont",
+        "zip": "97441"
+    },
+    "contact": {
+        "phone": "(567)602-4833",
+        "servicePhone": "800685874"
+    },
+    "birthday": "1979-03-02",
+    "ip": "155.27.165.31",
+    "foo": "bar",
+    "profile": {
+        "about": "Future participant individual election standard these. Drug professor whom red at.\nSpeak ground subject skill. Suddenly require machine. Once brother rather fight may.",
+        "bio": "Poor audience west you research third American. Summer mention after itself size already.\nPresident commercial fight with. Can the democratic. Maybe security huge dark beyond question."
+    },
+    "currency": [
+        "DOP",
+        "Dominican peso"
+    ]
+}
