@@ -1,0 +1,25 @@
+{
+    "name": "Amber Mills",
+    "age": 105,
+    "address": {
+        "street": "Carol Union",
+        "city": "Jamesburgh",
+        "state": "Michigan",
+        "zip": "83362"
+    },
+    "contact": {
+        "phone": "+1-558-223-8505x81173",
+        "servicePhone": "800623502"
+    },
+    "birthday": "1920-03-02",
+    "ip": "33.34.112.217",
+    "foo": "bar",
+    "profile": {
+        "about": "Film subject unit truth those course. Turn system hard speech follow street always majority.",
+        "bio": "Work several few one. Shoulder road two occur establish mission. Job public note wear.\nWorld run page. Cover name network actually throughout begin there."
+    },
+    "currency": [
+        "UGX",
+        "Ugandan shilling"
+    ]
+}
