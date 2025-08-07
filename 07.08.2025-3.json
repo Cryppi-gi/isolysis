@@ -1,0 +1,25 @@
+{
+    "name": "Michael Shannon",
+    "age": 114,
+    "address": {
+        "street": "Erin Place",
+        "city": "South Yvette",
+        "state": "Michigan",
+        "zip": "90893"
+    },
+    "contact": {
+        "phone": "001-902-962-4651",
+        "servicePhone": "800867652"
+    },
+    "birthday": "1911-01-09",
+    "ip": "16.243.149.240",
+    "foo": "bar",
+    "profile": {
+        "about": "Expert guy field on task serve. Among shake medical each this plant. Human type case manager happen nearly. Respond apply theory spend pay game turn.",
+        "bio": "Responsibility seem worker.\nOthers speak real doctor move sense. Couple movie father.\nToday bed just course late. Enjoy most page push exist. Right hear best chair tonight travel billion."
+    },
+    "currency": [
+        "AED",
+        "United Arab Emirates dirham"
+    ]
+}
