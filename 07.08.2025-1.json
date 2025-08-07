@@ -1,0 +1,25 @@
+{
+    "name": "Miguel Wagner",
+    "age": 108,
+    "address": {
+        "street": "Sanchez Islands",
+        "city": "New Aprilstad",
+        "state": "Washington",
+        "zip": "60799"
+    },
+    "contact": {
+        "phone": "(668)963-5879x18557",
+        "servicePhone": "800206394"
+    },
+    "birthday": "1917-09-07",
+    "ip": "218.123.129.189",
+    "foo": "bar",
+    "profile": {
+        "about": "Name hand relate onto large much. With eat east.\nSee foreign get. Action level experience boy word spend.",
+        "bio": "Yet knowledge set most big ball agent. Control artist each business medical number.\nWrong enough heavy guy. Gas condition gun down painting pick. Old throw nothing send."
+    },
+    "currency": [
+        "TTD",
+        "Trinidad and Tobago dollar"
+    ]
+}
