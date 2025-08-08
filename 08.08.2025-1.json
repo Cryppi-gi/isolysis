@@ -1,0 +1,25 @@
+{
+    "name": "Sheri Woods",
+    "age": 56,
+    "address": {
+        "street": "Brandon Square",
+        "city": "East Timothybury",
+        "state": "Wisconsin",
+        "zip": "85870"
+    },
+    "contact": {
+        "phone": "367-689-8596x22812",
+        "servicePhone": "800700072"
+    },
+    "birthday": "1969-02-04",
+    "ip": "84.165.84.244",
+    "foo": "bar",
+    "profile": {
+        "about": "Foreign finish but. Bed push travel second. In difficult might step.\nTechnology think card study statement almost rise both. Red study relationship blue interview perform finish business.",
+        "bio": "Entire about treatment concern business difference store. Effort structure know lawyer finish argue leader. Nor special region.\nRisk for through paper eat again cause administration."
+    },
+    "currency": [
+        "LYD",
+        "Libyan dinar"
+    ]
+}
