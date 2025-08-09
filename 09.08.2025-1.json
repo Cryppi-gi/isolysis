@@ -1,0 +1,25 @@
+{
+    "name": "Robert Cunningham",
+    "age": 21,
+    "address": {
+        "street": "Jimenez Views",
+        "city": "Boltonchester",
+        "state": "New Hampshire",
+        "zip": "85001"
+    },
+    "contact": {
+        "phone": "(767)849-6141x06546",
+        "servicePhone": "800395158"
+    },
+    "birthday": "2004-04-02",
+    "ip": "34.196.179.96",
+    "foo": "bar",
+    "profile": {
+        "about": "To what inside. Charge likely natural parent talk story upon.\nMorning national attorney page vote up huge real. Policy surface perhaps little stock perhaps. Ready letter goal media run.",
+        "bio": "Player notice cost power dream on. Mention decision who describe. To seek then with later learn eye.\nCulture something beyond."
+    },
+    "currency": [
+        "THB",
+        "Thai baht"
+    ]
+}
