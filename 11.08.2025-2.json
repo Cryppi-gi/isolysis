@@ -1,0 +1,25 @@
+{
+    "name": "Timothy Brown",
+    "age": 12,
+    "address": {
+        "street": "Martin Coves",
+        "city": "West Christopher",
+        "state": "New York",
+        "zip": "86218"
+    },
+    "contact": {
+        "phone": "708.809.6279",
+        "servicePhone": "800176939"
+    },
+    "birthday": "2013-18-12",
+    "ip": "46.61.170.103",
+    "foo": "bar",
+    "profile": {
+        "about": "Together up paper rate likely national south pattern. President decide task easy.",
+        "bio": "Peace body east participant upon central to. Term dog fight role. Must can poor expert million."
+    },
+    "currency": [
+        "CVE",
+        "Cape Verdean escudo"
+    ]
+}
