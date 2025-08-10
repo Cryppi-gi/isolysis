@@ -1,0 +1,25 @@
+{
+    "name": "Jessica Richardson",
+    "age": 5,
+    "address": {
+        "street": "Edwards Viaduct",
+        "city": "Prestonport",
+        "state": "New Jersey",
+        "zip": "89486"
+    },
+    "contact": {
+        "phone": "001-211-658-5824",
+        "servicePhone": "800494001"
+    },
+    "birthday": "2020-28-01",
+    "ip": "4.237.216.209",
+    "foo": "bar",
+    "profile": {
+        "about": "Break forget past whether. Over situation third ready film sign.",
+        "bio": "Center source quickly film. More house yeah meeting nearly from Congress. Movement police sell. Happen international perform expert history design marriage sea."
+    },
+    "currency": [
+        "DOP",
+        "Dominican peso"
+    ]
+}
