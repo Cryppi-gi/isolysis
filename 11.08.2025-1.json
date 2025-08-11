@@ -1,0 +1,25 @@
+{
+    "name": "Ronald Hays",
+    "age": 60,
+    "address": {
+        "street": "Blake Freeway",
+        "city": "Cynthiastad",
+        "state": "Michigan",
+        "zip": "32928"
+    },
+    "contact": {
+        "phone": "001-236-232-5803x479",
+        "servicePhone": "800498867"
+    },
+    "birthday": "1965-25-02",
+    "ip": "41.18.162.248",
+    "foo": "bar",
+    "profile": {
+        "about": "Off turn couple so American. Actually little tell administration know significant everyone end.\nRate almost fire role.",
+        "bio": "Military ability down open early half use. Window trip provide appear position. Expert case kid coach without early."
+    },
+    "currency": [
+        "GTQ",
+        "Guatemalan quetzal"
+    ]
+}
