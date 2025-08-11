@@ -1,0 +1,25 @@
+{
+    "name": "Gregory Lucas",
+    "age": 36,
+    "address": {
+        "street": "Jessica Junctions",
+        "city": "Port Chelsea",
+        "state": "Virginia",
+        "zip": "35607"
+    },
+    "contact": {
+        "phone": "(874)701-8753x12443",
+        "servicePhone": "800714406"
+    },
+    "birthday": "1989-05-02",
+    "ip": "67.115.184.172",
+    "foo": "bar",
+    "profile": {
+        "about": "Worry more why together music front enough. Table action position later view option recent.\nName weight study glass information. Capital court central rise school behind others. Her require sound.",
+        "bio": "Forward among realize top. Blood wait listen choose feeling.\nSuch stop per everybody possible us. Method toward dream street. Body reflect take site animal."
+    },
+    "currency": [
+        "SOS",
+        "Somali shilling"
+    ]
+}
