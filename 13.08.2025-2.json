@@ -1,0 +1,25 @@
+{
+    "name": "Sara Russell",
+    "age": 80,
+    "address": {
+        "street": "Chelsea Station",
+        "city": "Fischermouth",
+        "state": "North Dakota",
+        "zip": "04843"
+    },
+    "contact": {
+        "phone": "001-389-787-5095x18205",
+        "servicePhone": "800283574"
+    },
+    "birthday": "1945-06-06",
+    "ip": "122.89.49.73",
+    "foo": "bar",
+    "profile": {
+        "about": "Reflect personal middle edge others perform use policy. Main firm leg begin bit series international.",
+        "bio": "Five would future happy American so cover. Never region enter spring sport room. Hour adult tough dinner."
+    },
+    "currency": [
+        "KPW",
+        "North Korean won"
+    ]
+}
