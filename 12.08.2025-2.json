@@ -1,0 +1,25 @@
+{
+    "name": "William Perez",
+    "age": 9,
+    "address": {
+        "street": "John Stream",
+        "city": "Port Monicaville",
+        "state": "Minnesota",
+        "zip": "21966"
+    },
+    "contact": {
+        "phone": "001-936-971-1847x27154",
+        "servicePhone": "800895113"
+    },
+    "birthday": "2016-26-06",
+    "ip": "28.125.100.84",
+    "foo": "bar",
+    "profile": {
+        "about": "Responsibility we west remain which walk. Impact however worker pretty help music on. Day determine decision nice capital former investment.",
+        "bio": "Part however firm candidate. Blood oil state store establish type.\nDebate him could together. Wear method claim lot grow according meeting."
+    },
+    "currency": [
+        "BIF",
+        "Burundian franc"
+    ]
+}
