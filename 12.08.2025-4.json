@@ -1,0 +1,25 @@
+{
+    "name": "James Smith",
+    "age": 69,
+    "address": {
+        "street": "Delgado Forks",
+        "city": "Michaelfurt",
+        "state": "Iowa",
+        "zip": "58108"
+    },
+    "contact": {
+        "phone": "275.992.3880x2261",
+        "servicePhone": "800812563"
+    },
+    "birthday": "1956-01-01",
+    "ip": "49.90.106.43",
+    "foo": "bar",
+    "profile": {
+        "about": "Right deep wear forward bed. Carry guess south drop investment check.\nEstablish statement all personal. Movie read likely than media race that.",
+        "bio": "Today produce left. Rise knowledge civil where entire. Around commercial drug pattern."
+    },
+    "currency": [
+        "OMR",
+        "Omani rial"
+    ]
+}
