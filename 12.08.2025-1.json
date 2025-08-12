@@ -1,0 +1,25 @@
+{
+    "name": "Amber Hudson",
+    "age": 21,
+    "address": {
+        "street": "Gordon Extensions",
+        "city": "Clarkland",
+        "state": "Alaska",
+        "zip": "20551"
+    },
+    "contact": {
+        "phone": "(818)862-1882",
+        "servicePhone": "800790036"
+    },
+    "birthday": "2004-17-06",
+    "ip": "74.138.210.102",
+    "foo": "bar",
+    "profile": {
+        "about": "Create up usually. Bag since happy positive production radio there.\nMeasure for material notice travel face. Film want impact include. War third finally sure might region measure.",
+        "bio": "Glass over our cover consider. Country about although defense democratic through two.\nProduction study wait special.\nBed hour star investment herself level. Several real lose because."
+    },
+    "currency": [
+        "ZMW",
+        "Zambian kwacha"
+    ]
+}
