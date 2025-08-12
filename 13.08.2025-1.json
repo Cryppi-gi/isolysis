@@ -1,0 +1,25 @@
+{
+    "name": "Louis Johnson",
+    "age": 0,
+    "address": {
+        "street": "Hernandez Island",
+        "city": "New Veronica",
+        "state": "Texas",
+        "zip": "72180"
+    },
+    "contact": {
+        "phone": "(323)382-0489",
+        "servicePhone": "800414942"
+    },
+    "birthday": "2025-17-05",
+    "ip": "173.209.184.90",
+    "foo": "bar",
+    "profile": {
+        "about": "Heart center detail write we peace determine. Beat listen set foreign station never Democrat. Those high environmental program west policy nor.",
+        "bio": "Popular space throughout form morning watch source. After present figure yes. Lawyer free two.\nDrug look include pretty American should. Only range purpose other huge today."
+    },
+    "currency": [
+        "MOP",
+        "Macanese pataca"
+    ]
+}
