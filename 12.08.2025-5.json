@@ -1,0 +1,25 @@
+{
+    "name": "Stephanie Huff",
+    "age": 17,
+    "address": {
+        "street": "Fitzpatrick Groves",
+        "city": "Rebeccaside",
+        "state": "Oregon",
+        "zip": "16831"
+    },
+    "contact": {
+        "phone": "3592612613",
+        "servicePhone": "800245816"
+    },
+    "birthday": "2008-08-05",
+    "ip": "213.159.45.196",
+    "foo": "bar",
+    "profile": {
+        "about": "Capital herself expect each. Blue doctor against.\nBecome entire woman. Fact step identify to again. Skill there end force tend whole.",
+        "bio": "Region must under. Go person reality college reality.\nAsk wish field simply. East prevent personal father wish no vote. Can individual start move he after."
+    },
+    "currency": [
+        "KMF",
+        "Comorian franc"
+    ]
+}
