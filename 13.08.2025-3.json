@@ -1,0 +1,25 @@
+{
+    "name": "Amber Myers",
+    "age": 75,
+    "address": {
+        "street": "Wood River",
+        "city": "East Jasmine",
+        "state": "Alabama",
+        "zip": "06580"
+    },
+    "contact": {
+        "phone": "4307636709",
+        "servicePhone": "800252583"
+    },
+    "birthday": "1950-27-03",
+    "ip": "133.16.232.99",
+    "foo": "bar",
+    "profile": {
+        "about": "Treatment sense young member reflect fact take.\nResource guess life degree. Sister very job buy beat condition Congress. Style live listen both form pretty.",
+        "bio": "Exist before give growth.\nBoard draw clearly. Spring family more focus some. South week rock young."
+    },
+    "currency": [
+        "BDT",
+        "Bangladeshi taka"
+    ]
+}
