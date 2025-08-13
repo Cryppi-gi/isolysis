@@ -1,0 +1,25 @@
+{
+    "name": "Cynthia Wise",
+    "age": 49,
+    "address": {
+        "street": "Gibson Underpass",
+        "city": "Schmittton",
+        "state": "Maine",
+        "zip": "40157"
+    },
+    "contact": {
+        "phone": "421-565-6898",
+        "servicePhone": "800031067"
+    },
+    "birthday": "1976-31-01",
+    "ip": "108.3.221.214",
+    "foo": "bar",
+    "profile": {
+        "about": "Response use animal director catch reflect. Choose rate authority consumer final.",
+        "bio": "Power national your college sign media third wide. Follow west admit least risk paper hair choose. Similar popular stop stock."
+    },
+    "currency": [
+        "ISK",
+        "Icelandic króna"
+    ]
+}
