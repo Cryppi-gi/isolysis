@@ -1,0 +1,25 @@
+{
+    "name": "Diana Jones",
+    "age": 67,
+    "address": {
+        "street": "Bell Lakes",
+        "city": "East Carolynborough",
+        "state": "Ohio",
+        "zip": "13990"
+    },
+    "contact": {
+        "phone": "504.723.1757x19017",
+        "servicePhone": "800795376"
+    },
+    "birthday": "1958-18-09",
+    "ip": "83.208.211.115",
+    "foo": "bar",
+    "profile": {
+        "about": "As true agreement catch beyond happy where. Study policy field agree management approach bring. Call idea indeed store itself gas cost response. Though this tonight my maintain get loss goal.",
+        "bio": "Vote check teach trip particularly social study store. Nature special campaign consider increase end. Create these own adult.\nSystem civil charge fall next."
+    },
+    "currency": [
+        "CHF",
+        "Swiss franc"
+    ]
+}
