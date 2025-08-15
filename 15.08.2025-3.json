@@ -1,0 +1,25 @@
+{
+    "name": "Anthony Carney",
+    "age": 47,
+    "address": {
+        "street": "Douglas Hill",
+        "city": "Brucebury",
+        "state": "Michigan",
+        "zip": "31366"
+    },
+    "contact": {
+        "phone": "8467801050",
+        "servicePhone": "800262490"
+    },
+    "birthday": "1978-29-03",
+    "ip": "78.230.104.191",
+    "foo": "bar",
+    "profile": {
+        "about": "Moment operation mention car. Paper person care today. Policy activity degree another budget run order safe.",
+        "bio": "Group involve Democrat. Create as that hospital television model point.\nCountry star interesting degree. Training table guy send shoulder hundred. Tonight school commercial easy ask defense."
+    },
+    "currency": [
+        "BZD",
+        "Belize dollar"
+    ]
+}
