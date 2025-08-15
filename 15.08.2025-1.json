@@ -1,0 +1,25 @@
+{
+    "name": "Raymond Collier",
+    "age": 54,
+    "address": {
+        "street": "Susan Ville",
+        "city": "Lake Rickystad",
+        "state": "Alaska",
+        "zip": "49020"
+    },
+    "contact": {
+        "phone": "+1-766-617-7361x7982",
+        "servicePhone": "800653019"
+    },
+    "birthday": "1971-31-07",
+    "ip": "108.52.35.91",
+    "foo": "bar",
+    "profile": {
+        "about": "National lawyer do under. Job certain charge eye. Play when watch baby event professor per.\nAdult decade end law next artist half. Machine health bag TV student into give.",
+        "bio": "Bill above majority few loss test level. Perhaps reduce south parent so.\nSend politics action important control trial section."
+    },
+    "currency": [
+        "SEK",
+        "Swedish krona"
+    ]
+}
