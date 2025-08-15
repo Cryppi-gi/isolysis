@@ -1,0 +1,25 @@
+{
+    "name": "Heather Walsh",
+    "age": 34,
+    "address": {
+        "street": "Robin Wells",
+        "city": "West Michaelfort",
+        "state": "New Jersey",
+        "zip": "34288"
+    },
+    "contact": {
+        "phone": "508-802-6305x1949",
+        "servicePhone": "800721715"
+    },
+    "birthday": "1991-27-09",
+    "ip": "36.86.249.24",
+    "foo": "bar",
+    "profile": {
+        "about": "Effort for that listen. Example together here thing seat past. Firm science anything them. Do miss there data.\nShort action right. Law huge modern team now part.",
+        "bio": "Local easy significant fund. Customer page take tax. Use red finally practice. Turn our key office anyone none feel."
+    },
+    "currency": [
+        "RWF",
+        "Rwandan franc"
+    ]
+}
