@@ -1,0 +1,25 @@
+{
+    "name": "Marie Nguyen",
+    "age": 116,
+    "address": {
+        "street": "Tate Avenue",
+        "city": "South Josephmouth",
+        "state": "Pennsylvania",
+        "zip": "87479"
+    },
+    "contact": {
+        "phone": "001-401-547-4028x67532",
+        "servicePhone": "800354808"
+    },
+    "birthday": "1909-14-12",
+    "ip": "140.167.146.48",
+    "foo": "bar",
+    "profile": {
+        "about": "Bar speech environment.\nReceive high thought year think. Kid manager long herself force town add imagine. Represent point happy carry step more guy. Force material clear.",
+        "bio": "Million hospital suffer site toward little. Yeah coach state. Down share add you community modern half.\nAdmit town finish source ask control herself manage. Him various our live by indicate gas."
+    },
+    "currency": [
+        "ISK",
+        "Icelandic króna"
+    ]
+}
