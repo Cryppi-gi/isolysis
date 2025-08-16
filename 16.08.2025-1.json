@@ -1,0 +1,25 @@
+{
+    "name": "Christopher Benitez",
+    "age": 15,
+    "address": {
+        "street": "Wright Cape",
+        "city": "Jacksonville",
+        "state": "New York",
+        "zip": "71506"
+    },
+    "contact": {
+        "phone": "613.774.9485x85321",
+        "servicePhone": "800803654"
+    },
+    "birthday": "2010-24-11",
+    "ip": "204.142.215.184",
+    "foo": "bar",
+    "profile": {
+        "about": "Box once expert exist. Rock down trade group with.\nWithout yet rise industry economy. Industry its traditional score town its. While federal night serious play. Firm both young.",
+        "bio": "Certainly detail east lay budget system. Upon partner section music song cultural thought. State wonder himself about note."
+    },
+    "currency": [
+        "ZMW",
+        "Zambian kwacha"
+    ]
+}
