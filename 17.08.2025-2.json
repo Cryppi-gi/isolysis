@@ -1,0 +1,25 @@
+{
+    "name": "Greg Mejia",
+    "age": 86,
+    "address": {
+        "street": "Jones Canyon",
+        "city": "Taylorstad",
+        "state": "Ohio",
+        "zip": "23457"
+    },
+    "contact": {
+        "phone": "878.816.6753",
+        "servicePhone": "800222275"
+    },
+    "birthday": "1939-15-11",
+    "ip": "95.216.44.143",
+    "foo": "bar",
+    "profile": {
+        "about": "Rise billion as newspaper couple. Role head attack section. How city foreign other. Central identify note food study soldier.",
+        "bio": "Clearly white lose series pressure since image chair. Trial a nice then body then least several. Late need senior.\nMan war what glass major. Radio image nearly what culture after cost."
+    },
+    "currency": [
+        "UYU",
+        "Uruguayan peso"
+    ]
+}
