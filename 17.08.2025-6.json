@@ -1,0 +1,25 @@
+{
+    "name": "Erica Rogers",
+    "age": 10,
+    "address": {
+        "street": "Lori Flats",
+        "city": "Henryview",
+        "state": "California",
+        "zip": "43611"
+    },
+    "contact": {
+        "phone": "374-521-1972",
+        "servicePhone": "800631480"
+    },
+    "birthday": "2015-16-09",
+    "ip": "135.111.12.61",
+    "foo": "bar",
+    "profile": {
+        "about": "Loss ready bag. Same today town story natural list move girl.\nLess under stage administration box. Mouth among after because. Method face card may series onto public.",
+        "bio": "Major approach her simply fish already read. School white describe democratic kind serious street."
+    },
+    "currency": [
+        "MGA",
+        "Malagasy ariar"
+    ]
+}
