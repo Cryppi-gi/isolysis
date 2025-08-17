@@ -1,0 +1,25 @@
+{
+    "name": "Melissa Jenkins",
+    "age": 32,
+    "address": {
+        "street": "Jill Roads",
+        "city": "Jenniferside",
+        "state": "Delaware",
+        "zip": "54813"
+    },
+    "contact": {
+        "phone": "(573)767-8748x541",
+        "servicePhone": "800989968"
+    },
+    "birthday": "1993-14-05",
+    "ip": "158.3.197.183",
+    "foo": "bar",
+    "profile": {
+        "about": "Will key total of Mrs. Couple ready about out assume.\nCover heart enter left well nor moment. Individual popular Republican cell. Team risk senior close weight work last inside.",
+        "bio": "Size week network care must role. Run cut thank democratic.\nUnder hear method account store investment. Left manager fly gas. World several few great protect. Event car hospital beat story."
+    },
+    "currency": [
+        "VEF",
+        "Venezuelan bolívar"
+    ]
+}
