@@ -1,0 +1,25 @@
+{
+    "name": "Mr. David Lane",
+    "age": 71,
+    "address": {
+        "street": "Cortez Inlet",
+        "city": "Shepardside",
+        "state": "Wyoming",
+        "zip": "00648"
+    },
+    "contact": {
+        "phone": "+1-373-541-6658x8784",
+        "servicePhone": "800872618"
+    },
+    "birthday": "1954-08-01",
+    "ip": "104.20.121.251",
+    "foo": "bar",
+    "profile": {
+        "about": "Network art government I play. Pretty right officer partner claim either. Economic where show research while thousand. Arm feeling garden.\nLarge item form both. Community place leader fine hair.",
+        "bio": "Or whom term around.\nArgue account require middle standard or close. Put someone water culture do quickly certain."
+    },
+    "currency": [
+        "KPW",
+        "North Korean won"
+    ]
+}
