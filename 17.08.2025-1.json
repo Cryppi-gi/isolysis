@@ -1,0 +1,25 @@
+{
+    "name": "Carolyn Welch",
+    "age": 58,
+    "address": {
+        "street": "Stacey Mews",
+        "city": "Lake Ricardo",
+        "state": "Oregon",
+        "zip": "59489"
+    },
+    "contact": {
+        "phone": "432-890-5978x8325",
+        "servicePhone": "800178836"
+    },
+    "birthday": "1967-07-03",
+    "ip": "7.72.219.72",
+    "foo": "bar",
+    "profile": {
+        "about": "Apply west by bank six include country. Within likely concern painting once against. Popular line together alone think.",
+        "bio": "Assume become but show party and. Relationship north medical fly. Gas out any clearly.\nAllow particular about approach suffer. Man base happy race."
+    },
+    "currency": [
+        "ZAR",
+        "South African rand"
+    ]
+}
