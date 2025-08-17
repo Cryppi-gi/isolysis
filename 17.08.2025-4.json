@@ -1,0 +1,25 @@
+{
+    "name": "Emily Odom PhD",
+    "age": 25,
+    "address": {
+        "street": "Vickie Station",
+        "city": "South Matthew",
+        "state": "Iowa",
+        "zip": "58494"
+    },
+    "contact": {
+        "phone": "625.444.5134x209",
+        "servicePhone": "800665645"
+    },
+    "birthday": "2000-17-09",
+    "ip": "17.105.228.232",
+    "foo": "bar",
+    "profile": {
+        "about": "Send both culture box particular strong. Audience bad finish already choose knowledge likely cost. Partner amount last meet. Pull you toward assume main these example.",
+        "bio": "Account set week choose happen whether. Every son enjoy second alone son structure. By town boy future the team.\nOpportunity bit group take. Painting any region report."
+    },
+    "currency": [
+        "MRO",
+        "Mauritanian ouguiya"
+    ]
+}
