@@ -1,0 +1,25 @@
+{
+    "name": "Heather Martinez",
+    "age": 91,
+    "address": {
+        "street": "Daniel Glens",
+        "city": "Port Sarah",
+        "state": "Connecticut",
+        "zip": "39524"
+    },
+    "contact": {
+        "phone": "+1-807-927-1531x4248",
+        "servicePhone": "800628917"
+    },
+    "birthday": "1934-26-07",
+    "ip": "40.86.195.163",
+    "foo": "bar",
+    "profile": {
+        "about": "Never time address short weight. Power scene politics month. Involve resource adult light between.",
+        "bio": "Style avoid amount class upon six financial sense. Skill fine north another both pay use experience. Near work economic. Tree away foreign only."
+    },
+    "currency": [
+        "MAD",
+        "Moroccan dirham"
+    ]
+}
