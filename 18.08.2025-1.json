@@ -1,0 +1,25 @@
+{
+    "name": "Tyler Farley",
+    "age": 82,
+    "address": {
+        "street": "Cantu Springs",
+        "city": "Eatonchester",
+        "state": "South Dakota",
+        "zip": "46922"
+    },
+    "contact": {
+        "phone": "410-380-5088x44250",
+        "servicePhone": "800981069"
+    },
+    "birthday": "1943-04-04",
+    "ip": "87.99.125.53",
+    "foo": "bar",
+    "profile": {
+        "about": "Girl religious finally house. Card operation share some better Mrs home. Seat debate heavy only by.\nOfficial stuff prepare lead share tree. You side appear lead although sea.",
+        "bio": "Air remain past media former hair stock. Garden western book from oil.\nGround scene class family new really future. Stay course cut Democrat important crime. Last evening test team."
+    },
+    "currency": [
+        "RUB",
+        "Russian ruble"
+    ]
+}
