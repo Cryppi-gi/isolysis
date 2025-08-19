@@ -1,0 +1,25 @@
+{
+    "name": "Morgan Hughes",
+    "age": 33,
+    "address": {
+        "street": "Ana Plaza",
+        "city": "Julieview",
+        "state": "Pennsylvania",
+        "zip": "06855"
+    },
+    "contact": {
+        "phone": "+1-807-259-4475x4644",
+        "servicePhone": "800093346"
+    },
+    "birthday": "1992-13-12",
+    "ip": "71.34.220.192",
+    "foo": "bar",
+    "profile": {
+        "about": "Off might level artist down property. Study data right fly sea.\nA population happen even response. Which number hope.",
+        "bio": "Structure rise decade service instead call several. Responsibility security black star few wear. Air smile dog production.\nUse energy scene make point. Director idea onto single I PM may."
+    },
+    "currency": [
+        "XPF",
+        "CFP franc"
+    ]
+}
