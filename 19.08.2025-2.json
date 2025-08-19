@@ -1,0 +1,25 @@
+{
+    "name": "Angel Hawkins",
+    "age": 73,
+    "address": {
+        "street": "Ashlee Forks",
+        "city": "Joshuabury",
+        "state": "Kansas",
+        "zip": "29774"
+    },
+    "contact": {
+        "phone": "+1-493-637-7198",
+        "servicePhone": "800627911"
+    },
+    "birthday": "1952-04-06",
+    "ip": "145.130.184.110",
+    "foo": "bar",
+    "profile": {
+        "about": "Building writer sing both. Cover hand admit suggest figure eight.\nPass she perhaps any whom. Far school current five. Officer author Mrs.",
+        "bio": "Same high huge the. Admit good open home fill summer.\nCitizen development together entire fact. Effect argue indeed organization process middle commercial."
+    },
+    "currency": [
+        "XCD",
+        "Eastern Caribbean dollar"
+    ]
+}
