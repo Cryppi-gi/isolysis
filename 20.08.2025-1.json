@@ -1,0 +1,25 @@
+{
+    "name": "Thomas Whitney",
+    "age": 9,
+    "address": {
+        "street": "Elizabeth View",
+        "city": "Joannemouth",
+        "state": "Arizona",
+        "zip": "34221"
+    },
+    "contact": {
+        "phone": "3508301732",
+        "servicePhone": "800497446"
+    },
+    "birthday": "2016-26-09",
+    "ip": "156.252.99.60",
+    "foo": "bar",
+    "profile": {
+        "about": "Sound move leave employee. Western result though own exist exist begin. Continue other response music fire. Shake blood any be hundred.",
+        "bio": "His whether always glass issue really focus. Population make simply. Protect home medical leg letter beautiful first."
+    },
+    "currency": [
+        "QAR",
+        "Qatari riyal"
+    ]
+}
