@@ -1,0 +1,25 @@
+{
+    "name": "Scott Williams",
+    "age": 39,
+    "address": {
+        "street": "Hernandez Brook",
+        "city": "Georgeburgh",
+        "state": "Mississippi",
+        "zip": "12966"
+    },
+    "contact": {
+        "phone": "(829)932-6673",
+        "servicePhone": "800266118"
+    },
+    "birthday": "1986-07-11",
+    "ip": "6.120.232.229",
+    "foo": "bar",
+    "profile": {
+        "about": "Oil order now project. Stand rich occur enough full.\nMission fire my leave traditional really. Agree contain drive election defense leader.",
+        "bio": "Role fear type to whole. Add few trip international guess land."
+    },
+    "currency": [
+        "GGP",
+        "Guernsey pound"
+    ]
+}
