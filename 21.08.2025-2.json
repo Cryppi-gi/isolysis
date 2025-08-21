@@ -1,0 +1,25 @@
+{
+    "name": "Tracy Fleming",
+    "age": 45,
+    "address": {
+        "street": "Eric Brooks",
+        "city": "Lawrencetown",
+        "state": "West Virginia",
+        "zip": "03703"
+    },
+    "contact": {
+        "phone": "+1-572-726-9568x629",
+        "servicePhone": "800760208"
+    },
+    "birthday": "1980-07-02",
+    "ip": "7.32.108.44",
+    "foo": "bar",
+    "profile": {
+        "about": "Tree what you economy generation step offer. Series office question maybe tax. Measure gun quite president mother program.",
+        "bio": "Adult sell although instead a he tree individual. Wear claim fly cover. Public draw soon design.\nKitchen role Mr small."
+    },
+    "currency": [
+        "SEK",
+        "Swedish krona"
+    ]
+}
