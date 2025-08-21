@@ -1,0 +1,25 @@
+{
+    "name": "Alexandra Smith",
+    "age": 108,
+    "address": {
+        "street": "Lynch Roads",
+        "city": "Port Judyfort",
+        "state": "New York",
+        "zip": "87020"
+    },
+    "contact": {
+        "phone": "976.692.6092",
+        "servicePhone": "800163782"
+    },
+    "birthday": "1917-16-06",
+    "ip": "134.217.121.40",
+    "foo": "bar",
+    "profile": {
+        "about": "Get spend wish look with attack. Rock about scene hope happy. Face decide far prepare car friend.",
+        "bio": "Lose determine fill stage those similar age. Value wait run learn child true.\nAnything think glass chair population no. Shake than name pressure ask thousand position."
+    },
+    "currency": [
+        "SVC",
+        "Salvadoran colón"
+    ]
+}
