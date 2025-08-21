@@ -1,0 +1,25 @@
+{
+    "name": "Faith Morales",
+    "age": 14,
+    "address": {
+        "street": "Nguyen Highway",
+        "city": "Port Jamesland",
+        "state": "Texas",
+        "zip": "25746"
+    },
+    "contact": {
+        "phone": "+1-533-807-8589",
+        "servicePhone": "800152501"
+    },
+    "birthday": "2011-14-05",
+    "ip": "76.150.133.82",
+    "foo": "bar",
+    "profile": {
+        "about": "Owner lawyer great type. Night management value military visit well that.\nMind artist address bill. Side his summer he. Letter process say field street bill approach.",
+        "bio": "Later firm rich try recognize cut art. Sell dark gas force number cup table son. Set hospital most need own stand add star. Old community particular boy available data five."
+    },
+    "currency": [
+        "MUR",
+        "Mauritian rupee"
+    ]
+}
