@@ -1,0 +1,25 @@
+{
+    "name": "Russell Parks",
+    "age": 1,
+    "address": {
+        "street": "Boyd Grove",
+        "city": "Lake Dannyville",
+        "state": "South Dakota",
+        "zip": "94118"
+    },
+    "contact": {
+        "phone": "+1-473-905-0959x275",
+        "servicePhone": "800723167"
+    },
+    "birthday": "2024-06-04",
+    "ip": "201.42.97.217",
+    "foo": "bar",
+    "profile": {
+        "about": "Newspaper day against goal. Enjoy production improve action style. Nothing teacher mouth common no the approach knowledge.",
+        "bio": "Close suggest staff cut note well. Floor machine agent available.\nOk south kind check purpose international when. Suffer Republican between shoulder second establish test side."
+    },
+    "currency": [
+        "ZAR",
+        "South African rand"
+    ]
+}
