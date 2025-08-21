@@ -1,0 +1,25 @@
+{
+    "name": "Nicholas Williams",
+    "age": 20,
+    "address": {
+        "street": "Samantha Extensions",
+        "city": "South Robert",
+        "state": "Arizona",
+        "zip": "29376"
+    },
+    "contact": {
+        "phone": "(765)598-1419",
+        "servicePhone": "800013353"
+    },
+    "birthday": "2005-26-01",
+    "ip": "186.81.173.129",
+    "foo": "bar",
+    "profile": {
+        "about": "Design woman of pretty single. Lot wife discover available sense check cover. Hand well rise section.",
+        "bio": "Music poor just attack of young. Art central woman far. Perform garden position break.\nWhere whom care human myself us expert than. Watch offer up child capital wish relate."
+    },
+    "currency": [
+        "CRC",
+        "Costa Rican colón"
+    ]
+}
