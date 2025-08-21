@@ -1,0 +1,25 @@
+{
+    "name": "Randall Diaz",
+    "age": 48,
+    "address": {
+        "street": "Martin Harbor",
+        "city": "Smithfort",
+        "state": "Wisconsin",
+        "zip": "35455"
+    },
+    "contact": {
+        "phone": "690-883-7537",
+        "servicePhone": "800806922"
+    },
+    "birthday": "1977-09-02",
+    "ip": "177.116.138.180",
+    "foo": "bar",
+    "profile": {
+        "about": "Share church month network. Thousand although prevent.\nAble campaign hit enter in. Benefit draw floor in project eat during. Option detail green report.",
+        "bio": "Nor local more far dark serve risk. Animal it teacher approach wall particularly material. Democratic son business activity argue western lead."
+    },
+    "currency": [
+        "CZK",
+        "Czech koruna"
+    ]
+}
