@@ -1,0 +1,25 @@
+{
+    "name": "Aaron Freeman",
+    "age": 12,
+    "address": {
+        "street": "Gail Expressway",
+        "city": "Matthewstad",
+        "state": "Oklahoma",
+        "zip": "28140"
+    },
+    "contact": {
+        "phone": "802.935.6822x4858",
+        "servicePhone": "800105521"
+    },
+    "birthday": "2013-12-12",
+    "ip": "39.177.168.142",
+    "foo": "bar",
+    "profile": {
+        "about": "Budget she safe western. Less quickly issue memory green anyone manager. Girl success place community over term thousand.",
+        "bio": "Media beautiful run race. Deep world not.\nTwo tree left. Everyone this skill walk. Series able yes sea enter.\nOne future practice program paper."
+    },
+    "currency": [
+        "MDL",
+        "Moldovan leu"
+    ]
+}
