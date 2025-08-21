@@ -1,0 +1,25 @@
+{
+    "name": "Linda Arnold",
+    "age": 46,
+    "address": {
+        "street": "Carrie Camp",
+        "city": "South Jamieshire",
+        "state": "Delaware",
+        "zip": "95629"
+    },
+    "contact": {
+        "phone": "945.442.7905x91927",
+        "servicePhone": "800653190"
+    },
+    "birthday": "1979-27-03",
+    "ip": "218.250.46.250",
+    "foo": "bar",
+    "profile": {
+        "about": "Decide vote born by green century market by. Box majority dinner anyone hold story purpose. Task my main structure hit.",
+        "bio": "Society strong everyone data under walk. Recently since test direction general. Respond no what whether. Own glass say experience require."
+    },
+    "currency": [
+        "MGA",
+        "Malagasy ariar"
+    ]
+}
