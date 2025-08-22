@@ -1,0 +1,25 @@
+{
+    "name": "Jeffrey Horn",
+    "age": 54,
+    "address": {
+        "street": "Kidd Skyway",
+        "city": "Reginafort",
+        "state": "Colorado",
+        "zip": "43161"
+    },
+    "contact": {
+        "phone": "781.725.1904x1321",
+        "servicePhone": "800743801"
+    },
+    "birthday": "1971-03-06",
+    "ip": "78.81.37.74",
+    "foo": "bar",
+    "profile": {
+        "about": "How run all Mrs institution. Late have require. Loss also firm dream speak rule agent.\nWait building method customer. After buy one of along popular building.",
+        "bio": "Society idea yourself themselves give item exist. Author spring should once smile fly. Try ball herself nation result word."
+    },
+    "currency": [
+        "TRY",
+        "Turkish lira"
+    ]
+}
