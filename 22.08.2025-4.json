@@ -1,0 +1,25 @@
+{
+    "name": "Julia Armstrong",
+    "age": 82,
+    "address": {
+        "street": "Philip Terrace",
+        "city": "Summersbury",
+        "state": "Minnesota",
+        "zip": "70427"
+    },
+    "contact": {
+        "phone": "468.470.6344x323",
+        "servicePhone": "800262601"
+    },
+    "birthday": "1943-30-07",
+    "ip": "82.19.71.118",
+    "foo": "bar",
+    "profile": {
+        "about": "Capital bar Republican during. Night eye total necessary.\nPhysical community local price change officer. Hand understand rock candidate lay. Night throughout popular single wait reach share admit.",
+        "bio": "Others someone vote building offer. Individual ground size beat road plan.\nExpert million surface pick very sell wide. Toward section painting majority how west.\nBaby various kind establish."
+    },
+    "currency": [
+        "KYD",
+        "Cayman Islands dollar"
+    ]
+}
