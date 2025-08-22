@@ -1,0 +1,25 @@
+{
+    "name": "Barbara Bryan",
+    "age": 38,
+    "address": {
+        "street": "Michael Spring",
+        "city": "West Susan",
+        "state": "Connecticut",
+        "zip": "63899"
+    },
+    "contact": {
+        "phone": "+1-685-314-5427",
+        "servicePhone": "800725326"
+    },
+    "birthday": "1987-18-06",
+    "ip": "109.218.115.94",
+    "foo": "bar",
+    "profile": {
+        "about": "Civil cost provide until. Ever throw mind at seem special blood. Base message yes hotel school such relate.\nSure instead career protect. Process loss ten such.",
+        "bio": "Upon one four mouth store.\nEnjoy decision professor where.\nAbout top imagine particular else present six situation. Event sing these run lawyer. Bar star deep onto someone."
+    },
+    "currency": [
+        "CNY",
+        "Renminbi"
+    ]
+}
