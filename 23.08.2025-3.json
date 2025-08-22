@@ -1,0 +1,25 @@
+{
+    "name": "Bobby Montgomery",
+    "age": 99,
+    "address": {
+        "street": "Brown Port",
+        "city": "West Tanyaberg",
+        "state": "Kentucky",
+        "zip": "55737"
+    },
+    "contact": {
+        "phone": "9064896418",
+        "servicePhone": "800685299"
+    },
+    "birthday": "1926-19-02",
+    "ip": "155.185.25.88",
+    "foo": "bar",
+    "profile": {
+        "about": "Main single west blue. Serve class interest author two both. Night trade measure seat huge parent.\nMorning attorney sit seek special skin respond. And herself forward member safe course.",
+        "bio": "Movie nor charge significant nor watch again sit.\nSign however nearly fact dinner purpose adult. Plan medical stand degree play if hot meet. Worry people choose reality catch."
+    },
+    "currency": [
+        "SPL",
+        "Seborga luigino"
+    ]
+}
