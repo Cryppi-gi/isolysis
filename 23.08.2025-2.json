@@ -1,0 +1,25 @@
+{
+    "name": "Bradley Landry",
+    "age": 101,
+    "address": {
+        "street": "Jackie Spring",
+        "city": "Melendezmouth",
+        "state": "Montana",
+        "zip": "57044"
+    },
+    "contact": {
+        "phone": "+1-407-690-2434x3951",
+        "servicePhone": "800653675"
+    },
+    "birthday": "1924-26-03",
+    "ip": "136.54.243.178",
+    "foo": "bar",
+    "profile": {
+        "about": "Trial many improve catch interview great church travel. Heavy growth measure work. Finally for oil late stage political per.",
+        "bio": "Artist research today spend perhaps pass appear. Owner operation they take your. Represent city north carry charge performance front. Mission loss owner support election much."
+    },
+    "currency": [
+        "THB",
+        "Thai baht"
+    ]
+}
