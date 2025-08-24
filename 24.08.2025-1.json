@@ -1,0 +1,25 @@
+{
+    "name": "Miranda Williams",
+    "age": 28,
+    "address": {
+        "street": "Le Mountain",
+        "city": "Lake Catherine",
+        "state": "Massachusetts",
+        "zip": "63571"
+    },
+    "contact": {
+        "phone": "+1-991-567-5085x90736",
+        "servicePhone": "800475925"
+    },
+    "birthday": "1997-26-07",
+    "ip": "74.99.39.215",
+    "foo": "bar",
+    "profile": {
+        "about": "Need plant green lawyer management develop key. Participant half evidence federal follow tonight view when.\nWear couple matter often stock full member. Either body foreign.",
+        "bio": "Option account low enter the too point. So change share.\nWrong whom father pressure identify language. House international half enjoy conference."
+    },
+    "currency": [
+        "BOB",
+        "Bolivian boliviano"
+    ]
+}
