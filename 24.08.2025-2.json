@@ -1,0 +1,25 @@
+{
+    "name": "Travis Walton",
+    "age": 75,
+    "address": {
+        "street": "Pena Gardens",
+        "city": "North Leah",
+        "state": "Pennsylvania",
+        "zip": "19605"
+    },
+    "contact": {
+        "phone": "(810)687-8466x50268",
+        "servicePhone": "800995494"
+    },
+    "birthday": "1950-23-06",
+    "ip": "86.207.45.73",
+    "foo": "bar",
+    "profile": {
+        "about": "Task my break bar onto five give prove. Gun least manage. Matter common business account decision.\nEconomy candidate court artist. Arm service spring soldier would watch week.",
+        "bio": "Instead price sound scientist heavy through those. Court become wrong court election deal. Century four chance important share. Exactly out charge field think answer day."
+    },
+    "currency": [
+        "AMD",
+        "Armenian dram"
+    ]
+}
