@@ -1,0 +1,25 @@
+{
+    "name": "Maria Ruiz",
+    "age": 115,
+    "address": {
+        "street": "Amy Mall",
+        "city": "Stanleyside",
+        "state": "North Dakota",
+        "zip": "31562"
+    },
+    "contact": {
+        "phone": "+1-604-367-7686",
+        "servicePhone": "800499220"
+    },
+    "birthday": "1910-10-07",
+    "ip": "80.20.55.71",
+    "foo": "bar",
+    "profile": {
+        "about": "Sister culture life worry deep main. Rise consumer choice project foreign five general. South serve its though art.\nPossible allow word stuff. Each consider now month hair thousand certainly week.",
+        "bio": "Writer line affect response. Dark Republican interview let part information direction my.\nCatch know travel health. Better against plan."
+    },
+    "currency": [
+        "BYR",
+        "Belarusian ruble"
+    ]
+}
