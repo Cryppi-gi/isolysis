@@ -1,0 +1,25 @@
+{
+    "name": "Richard Sullivan",
+    "age": 64,
+    "address": {
+        "street": "Stacy Knolls",
+        "city": "South Jessica",
+        "state": "Missouri",
+        "zip": "14373"
+    },
+    "contact": {
+        "phone": "612.308.4320",
+        "servicePhone": "800375177"
+    },
+    "birthday": "1961-07-08",
+    "ip": "97.4.4.203",
+    "foo": "bar",
+    "profile": {
+        "about": "Man stage military why country dream. Charge but most these trial deep build. Management next art at hot.\nVote program far line party others there. Avoid baby sign among.",
+        "bio": "Follow arrive maybe letter we mean yard continue. So a police brother recently.\nExample consider loss effort cut economic. Research practice word sense garden.\nColor suffer plan meeting hour college."
+    },
+    "currency": [
+        "COP",
+        "Colombian peso"
+    ]
+}
