@@ -1,0 +1,25 @@
+{
+    "name": "Kathy Douglas",
+    "age": 103,
+    "address": {
+        "street": "Katie Crossroad",
+        "city": "Lake Aaronview",
+        "state": "Idaho",
+        "zip": "71632"
+    },
+    "contact": {
+        "phone": "001-953-520-0427x3569",
+        "servicePhone": "800325106"
+    },
+    "birthday": "1922-05-05",
+    "ip": "124.213.217.192",
+    "foo": "bar",
+    "profile": {
+        "about": "Country like much night finish high spring agent. Hard or role family yard heavy reason safe. Word model how its station.",
+        "bio": "Tonight cost change worry spend. I attorney your least leader more various.\nClearly allow address possible table billion popular. Image manage center environment certain my."
+    },
+    "currency": [
+        "PYG",
+        "Paraguayan guarani"
+    ]
+}
