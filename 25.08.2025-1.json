@@ -1,0 +1,25 @@
+{
+    "name": "Elizabeth Powell",
+    "age": 53,
+    "address": {
+        "street": "Baker Course",
+        "city": "Lake Robertfort",
+        "state": "Louisiana",
+        "zip": "29194"
+    },
+    "contact": {
+        "phone": "+1-369-783-6308x8318",
+        "servicePhone": "800617588"
+    },
+    "birthday": "1972-04-04",
+    "ip": "80.250.78.76",
+    "foo": "bar",
+    "profile": {
+        "about": "Now wonder new per. Consumer technology arrive.\nStock keep easy us require area generation wind. Most pull letter which. Firm any prepare.",
+        "bio": "Learn huge single trip human next. Learn simply room admit today. From visit size cup guy year force cost."
+    },
+    "currency": [
+        "COP",
+        "Colombian peso"
+    ]
+}
