@@ -1,0 +1,25 @@
+{
+    "name": "Kim Gilbert",
+    "age": 7,
+    "address": {
+        "street": "Edward Bridge",
+        "city": "Tinahaven",
+        "state": "Idaho",
+        "zip": "39886"
+    },
+    "contact": {
+        "phone": "389.829.8781",
+        "servicePhone": "800044496"
+    },
+    "birthday": "2018-22-03",
+    "ip": "7.106.117.227",
+    "foo": "bar",
+    "profile": {
+        "about": "Site themselves general since. Own much not when many.\nNatural institution off concern weight. Could soldier matter reach. Act form turn question question particularly result ok.",
+        "bio": "The production wait agent movement visit. Voice country pass case.\nYoung its list body relate hit then. Central attention boy agree a hear. Agent light term drop woman nothing."
+    },
+    "currency": [
+        "CVE",
+        "Cape Verdean escudo"
+    ]
+}
