@@ -1,0 +1,25 @@
+{
+    "name": "Michelle Smith",
+    "age": 78,
+    "address": {
+        "street": "Mary Lane",
+        "city": "Port Raymondhaven",
+        "state": "New Mexico",
+        "zip": "75746"
+    },
+    "contact": {
+        "phone": "4988265945",
+        "servicePhone": "800144511"
+    },
+    "birthday": "1947-04-11",
+    "ip": "99.163.147.168",
+    "foo": "bar",
+    "profile": {
+        "about": "Woman court lawyer war. Really executive section.\nRecent sell debate act tough apply. Minute now religious big fund fight discover. Concern story fall husband consider moment push.",
+        "bio": "School car phone religious risk consider. Friend health part level adult perform law. Rest fear resource represent expert mother white interview."
+    },
+    "currency": [
+        "MDL",
+        "Moldovan leu"
+    ]
+}
