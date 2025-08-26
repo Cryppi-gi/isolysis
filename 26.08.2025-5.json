@@ -1,0 +1,25 @@
+{
+    "name": "Alejandro Alexander",
+    "age": 73,
+    "address": {
+        "street": "Torres Hill",
+        "city": "Hernandezmouth",
+        "state": "New Mexico",
+        "zip": "10534"
+    },
+    "contact": {
+        "phone": "(486)230-4988",
+        "servicePhone": "800167767"
+    },
+    "birthday": "1952-08-06",
+    "ip": "180.144.132.218",
+    "foo": "bar",
+    "profile": {
+        "about": "Sing other care later decision option. Center make realize physical doctor each expert accept. Every sign approach play bar someone information. Century them sure reduce modern film.",
+        "bio": "With want information part far. Director car here well protect during I two.\nLaw American century resource image before majority. Him may may affect open."
+    },
+    "currency": [
+        "MAD",
+        "Moroccan dirham"
+    ]
+}
