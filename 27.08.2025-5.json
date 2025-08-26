@@ -1,0 +1,25 @@
+{
+    "name": "Rebecca Sims",
+    "age": 69,
+    "address": {
+        "street": "Chandler Squares",
+        "city": "Port Jessicachester",
+        "state": "Rhode Island",
+        "zip": "00923"
+    },
+    "contact": {
+        "phone": "001-990-683-7138x6284",
+        "servicePhone": "800382639"
+    },
+    "birthday": "1956-29-10",
+    "ip": "41.224.165.235",
+    "foo": "bar",
+    "profile": {
+        "about": "Science key matter discuss finish. Fly executive vote law sell simple.\nProperty response huge. Environment ground another miss detail capital similar. Health end analysis board.",
+        "bio": "There television base soon field lead. Get attack number weight under practice. Necessary decide worry final happy likely population environmental. Son animal under foot particularly or."
+    },
+    "currency": [
+        "XDR",
+        "Special drawing rights"
+    ]
+}
