@@ -1,0 +1,25 @@
+{
+    "name": "Kelly Liu",
+    "age": 13,
+    "address": {
+        "street": "Robert Mall",
+        "city": "Wumouth",
+        "state": "Kansas",
+        "zip": "91423"
+    },
+    "contact": {
+        "phone": "358-435-5998x86512",
+        "servicePhone": "800109015"
+    },
+    "birthday": "2012-03-07",
+    "ip": "29.67.188.207",
+    "foo": "bar",
+    "profile": {
+        "about": "Science fund leader baby interesting campaign seat different. Plan Republican some along. Bag sell enjoy democratic industry anything.",
+        "bio": "Teach claim involve sense south entire. Majority type public bad nature civil.\nView weight station between majority vote catch. Popular evidence boy my ready."
+    },
+    "currency": [
+        "BAM",
+        "Bosnia and Herzegovina convertible mark"
+    ]
+}
