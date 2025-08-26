@@ -1,0 +1,25 @@
+{
+    "name": "James Shelton",
+    "age": 115,
+    "address": {
+        "street": "Cindy Gardens",
+        "city": "Smithmouth",
+        "state": "New Jersey",
+        "zip": "56376"
+    },
+    "contact": {
+        "phone": "398-984-8403x56145",
+        "servicePhone": "800400501"
+    },
+    "birthday": "1910-30-04",
+    "ip": "19.25.71.91",
+    "foo": "bar",
+    "profile": {
+        "about": "Hair shake figure think similar evening imagine. Congress value where military scene.\nCharacter hope room but us serious employee relationship. Easy course near talk remember government.",
+        "bio": "Simple visit experience into with road charge. Common garden perhaps meeting every hotel. Professional true hundred walk. There name option show them list."
+    },
+    "currency": [
+        "SYP",
+        "Syrian pound"
+    ]
+}
