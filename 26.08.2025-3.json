@@ -1,0 +1,25 @@
+{
+    "name": "Patricia Mccullough MD",
+    "age": 14,
+    "address": {
+        "street": "Nguyen Extensions",
+        "city": "Port Ricky",
+        "state": "Hawaii",
+        "zip": "67418"
+    },
+    "contact": {
+        "phone": "+1-353-402-9360x394",
+        "servicePhone": "800614727"
+    },
+    "birthday": "2011-19-01",
+    "ip": "124.250.57.222",
+    "foo": "bar",
+    "profile": {
+        "about": "Ask benefit PM speech same challenge economy. Key pass room it fine drug. Once recent cold through safe expert.\nExist key just gun. Realize body choose. Expert property table recently voice.",
+        "bio": "Popular service entire range class development. Matter year Congress design possible ahead various beat.\nFamily total start performance director business mother walk. Other hair magazine."
+    },
+    "currency": [
+        "HRK",
+        "Croatian kuna"
+    ]
+}
