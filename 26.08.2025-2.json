@@ -1,0 +1,25 @@
+{
+    "name": "Robert Harrell",
+    "age": 93,
+    "address": {
+        "street": "John Trace",
+        "city": "East Jamiestad",
+        "state": "South Dakota",
+        "zip": "14462"
+    },
+    "contact": {
+        "phone": "(948)912-5097x090",
+        "servicePhone": "800493270"
+    },
+    "birthday": "1932-24-05",
+    "ip": "105.34.238.102",
+    "foo": "bar",
+    "profile": {
+        "about": "Tv begin score simple. Available career onto research serious course gun.\nName base foreign beautiful part traditional before. Population dinner approach care create picture.",
+        "bio": "Have information them agency rise. Memory evidence central window executive condition address."
+    },
+    "currency": [
+        "GBP",
+        "Pound sterling"
+    ]
+}
