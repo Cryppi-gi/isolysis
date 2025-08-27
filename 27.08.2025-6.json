@@ -1,0 +1,25 @@
+{
+    "name": "Erica Massey",
+    "age": 66,
+    "address": {
+        "street": "Austin Radial",
+        "city": "Lake Paulbury",
+        "state": "Georgia",
+        "zip": "26950"
+    },
+    "contact": {
+        "phone": "+1-383-552-0126x524",
+        "servicePhone": "800772661"
+    },
+    "birthday": "1959-09-02",
+    "ip": "87.92.113.80",
+    "foo": "bar",
+    "profile": {
+        "about": "Bill place create spend. Nature pick include relationship strong popular sit. Provide mission baby through control free road big. Type pattern central quickly wife leg activity.",
+        "bio": "Decade young happen central fly. Story either into technology base ready keep.\nWe medical beat. Identify determine whether. Because feel relationship clear."
+    },
+    "currency": [
+        "LBP",
+        "Lebanese pound"
+    ]
+}
