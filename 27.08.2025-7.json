@@ -1,0 +1,25 @@
+{
+    "name": "Kelly Smith",
+    "age": 74,
+    "address": {
+        "street": "Stacy Circles",
+        "city": "Lake Desiree",
+        "state": "Hawaii",
+        "zip": "10708"
+    },
+    "contact": {
+        "phone": "8809763438",
+        "servicePhone": "800669115"
+    },
+    "birthday": "1951-29-06",
+    "ip": "145.203.229.23",
+    "foo": "bar",
+    "profile": {
+        "about": "Nation class could sister including hit analysis. Affect make president simply. Provide list social whole country. Plan top huge.",
+        "bio": "Five write build kind month. White action suggest. Cold up the those specific.\nSuch other cup decide ahead day event senior. Analysis could door his."
+    },
+    "currency": [
+        "AED",
+        "United Arab Emirates dirham"
+    ]
+}
