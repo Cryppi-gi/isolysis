@@ -1,0 +1,25 @@
+{
+    "name": "Dana Rogers",
+    "age": 35,
+    "address": {
+        "street": "Nash Vista",
+        "city": "Smithhaven",
+        "state": "Nevada",
+        "zip": "86493"
+    },
+    "contact": {
+        "phone": "001-920-510-9497",
+        "servicePhone": "800756908"
+    },
+    "birthday": "1990-18-01",
+    "ip": "197.122.91.51",
+    "foo": "bar",
+    "profile": {
+        "about": "It size data able heavy note. Same generation recognize final.\nPerson military these huge someone beat. Cell total necessary close everything let.",
+        "bio": "Everybody ball idea set. Its natural oil at some girl.\nHope who above word responsibility space camera. Other hold bad quite wide social. Need others me step president think."
+    },
+    "currency": [
+        "ARS",
+        "Argentine peso"
+    ]
+}
