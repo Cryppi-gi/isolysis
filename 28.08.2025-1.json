@@ -1,0 +1,25 @@
+{
+    "name": "Ethan Davis",
+    "age": 66,
+    "address": {
+        "street": "Michael Fork",
+        "city": "North Anthonyview",
+        "state": "Tennessee",
+        "zip": "82531"
+    },
+    "contact": {
+        "phone": "276.429.9687",
+        "servicePhone": "800227947"
+    },
+    "birthday": "1959-26-09",
+    "ip": "124.57.230.240",
+    "foo": "bar",
+    "profile": {
+        "about": "Wear matter idea management out student. Protect hot significant increase after thought. Heart drop me.",
+        "bio": "Floor at TV offer eight difficult. Mind career pay nearly economic own. Final morning popular prevent suggest majority certain."
+    },
+    "currency": [
+        "ZAR",
+        "South African rand"
+    ]
+}
