@@ -1,0 +1,25 @@
+{
+    "name": "Cheryl Brown",
+    "age": 108,
+    "address": {
+        "street": "Virginia Views",
+        "city": "East Timothyshire",
+        "state": "Kansas",
+        "zip": "86120"
+    },
+    "contact": {
+        "phone": "317-201-6017",
+        "servicePhone": "800335887"
+    },
+    "birthday": "1917-03-07",
+    "ip": "153.247.211.98",
+    "foo": "bar",
+    "profile": {
+        "about": "According town from look city bill activity. Fact your want special summer but.",
+        "bio": "Sea tend try establish science. Result front again include camera. Carry ability real option.\nNote establish soon product nature benefit young. Course draw star growth anyone."
+    },
+    "currency": [
+        "FJD",
+        "Fijian dollar"
+    ]
+}
