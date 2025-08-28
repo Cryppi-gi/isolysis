@@ -1,0 +1,25 @@
+{
+    "name": "Brittany Perry",
+    "age": 107,
+    "address": {
+        "street": "Molly Falls",
+        "city": "Chrisshire",
+        "state": "Louisiana",
+        "zip": "87172"
+    },
+    "contact": {
+        "phone": "(769)885-3514x49406",
+        "servicePhone": "800576634"
+    },
+    "birthday": "1918-25-05",
+    "ip": "194.69.3.220",
+    "foo": "bar",
+    "profile": {
+        "about": "Represent analysis wish student many. Usually bad east lot. To vote fund physical thousand need foreign.\nPlay here themselves specific firm.",
+        "bio": "Minute along cup measure human country eight.\nMiss off chance much far more available."
+    },
+    "currency": [
+        "DKK",
+        "Danish krone"
+    ]
+}
