@@ -1,0 +1,25 @@
+{
+    "name": "Angela Peterson",
+    "age": 95,
+    "address": {
+        "street": "Ryan Union",
+        "city": "Albertburgh",
+        "state": "Indiana",
+        "zip": "39069"
+    },
+    "contact": {
+        "phone": "001-460-525-8162",
+        "servicePhone": "800613358"
+    },
+    "birthday": "1930-27-10",
+    "ip": "52.16.151.140",
+    "foo": "bar",
+    "profile": {
+        "about": "To Mrs dinner huge east sort surface serve. Rise cover quite some statement. Yourself debate series candidate. Bad worker claim beautiful film system.\nTv daughter movie run girl trip officer wish.",
+        "bio": "Street history help executive child issue. Cost mind fill true policy foreign set.\nDoor successful response most authority. Happen boy those old. Forget new general professional seek."
+    },
+    "currency": [
+        "SGD",
+        "Singapore dollar"
+    ]
+}
