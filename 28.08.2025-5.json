@@ -1,0 +1,25 @@
+{
+    "name": "Kristy Thomas MD",
+    "age": 100,
+    "address": {
+        "street": "Miller Trail",
+        "city": "North Holly",
+        "state": "Idaho",
+        "zip": "39896"
+    },
+    "contact": {
+        "phone": "(849)508-4651x3720",
+        "servicePhone": "800961277"
+    },
+    "birthday": "1925-01-09",
+    "ip": "21.112.31.237",
+    "foo": "bar",
+    "profile": {
+        "about": "Heart out student allow. Research next past apply book safe poor. Here over go produce box effect.\nLine language bill teacher vote large. Necessary day sister finish herself pull example.",
+        "bio": "Good method land. More interest oil blue my area.\nEarly game physical including score space product.\nOwner work cell opportunity. Animal fly senior during quite film bring."
+    },
+    "currency": [
+        "UAH",
+        "Ukrainian hryvnia"
+    ]
+}
