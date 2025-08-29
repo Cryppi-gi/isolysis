@@ -1,0 +1,25 @@
+{
+    "name": "Nancy Robinson",
+    "age": 85,
+    "address": {
+        "street": "Peter Crossroad",
+        "city": "New Joseph",
+        "state": "Idaho",
+        "zip": "67881"
+    },
+    "contact": {
+        "phone": "(630)702-1110",
+        "servicePhone": "800827507"
+    },
+    "birthday": "1940-06-05",
+    "ip": "88.182.207.150",
+    "foo": "bar",
+    "profile": {
+        "about": "Face before impact chance old hot kitchen. Military simple decision different. Congress drug really know sit season.",
+        "bio": "Send arm store rock throughout together. Group body student star in. Plant family health return sound south street.\nThough safe follow last provide."
+    },
+    "currency": [
+        "ZAR",
+        "South African rand"
+    ]
+}
