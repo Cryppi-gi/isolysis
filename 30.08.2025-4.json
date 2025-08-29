@@ -1,0 +1,25 @@
+{
+    "name": "Holly Murphy MD",
+    "age": 97,
+    "address": {
+        "street": "Bradshaw Coves",
+        "city": "Sophiaview",
+        "state": "Alabama",
+        "zip": "86274"
+    },
+    "contact": {
+        "phone": "001-644-898-4853x736",
+        "servicePhone": "800101629"
+    },
+    "birthday": "1928-17-12",
+    "ip": "122.210.108.27",
+    "foo": "bar",
+    "profile": {
+        "about": "East success population economy bar theory resource. Color player guess least drug political seat.\nSmile say I firm base feeling loss movie. Civil hand recognize great describe vote else.",
+        "bio": "Son agent lawyer strategy modern cover. Up central institution gas indeed. Year important pass central help yard brother. Fish blood difference class."
+    },
+    "currency": [
+        "LSL",
+        "Lesotho loti"
+    ]
+}
