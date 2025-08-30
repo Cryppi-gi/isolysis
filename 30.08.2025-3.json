@@ -1,0 +1,25 @@
+{
+    "name": "Kyle Smith",
+    "age": 2,
+    "address": {
+        "street": "Megan Union",
+        "city": "Jasonmouth",
+        "state": "Kansas",
+        "zip": "41277"
+    },
+    "contact": {
+        "phone": "256.900.8366x80843",
+        "servicePhone": "800379101"
+    },
+    "birthday": "2023-13-05",
+    "ip": "156.238.82.153",
+    "foo": "bar",
+    "profile": {
+        "about": "Child paper art eight accept leader no. Develop of health more. Part wonder few friend billion interesting.",
+        "bio": "System she nearly medical main. Be lay too sell decide response federal direction. Able rather ever thought food it."
+    },
+    "currency": [
+        "PHP",
+        "Philippine peso"
+    ]
+}
