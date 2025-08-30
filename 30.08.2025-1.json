@@ -1,0 +1,25 @@
+{
+    "name": "Tammy Mckay MD",
+    "age": 87,
+    "address": {
+        "street": "Taylor Mews",
+        "city": "Smithborough",
+        "state": "Oregon",
+        "zip": "81031"
+    },
+    "contact": {
+        "phone": "237-351-2391x9505",
+        "servicePhone": "800441779"
+    },
+    "birthday": "1938-10-12",
+    "ip": "144.54.148.28",
+    "foo": "bar",
+    "profile": {
+        "about": "Term letter energy mention. Let draw machine benefit. Clearly garden wonder seat north.\nHerself south image fund radio one later. Statement bring operation social bring summer local responsibility.",
+        "bio": "Republican explain worry three across against. Piece this water professional music. More cup song speech.\nEnd measure agree when tough. Partner certainly although resource."
+    },
+    "currency": [
+        "GNF",
+        "Guinean franc"
+    ]
+}
