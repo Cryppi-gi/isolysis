@@ -1,0 +1,25 @@
+{
+    "name": "Dalton Cruz",
+    "age": 59,
+    "address": {
+        "street": "Alan Track",
+        "city": "Nicholsshire",
+        "state": "Kentucky",
+        "zip": "01546"
+    },
+    "contact": {
+        "phone": "(980)945-0704",
+        "servicePhone": "800287983"
+    },
+    "birthday": "1966-23-12",
+    "ip": "213.18.100.241",
+    "foo": "bar",
+    "profile": {
+        "about": "Behavior series compare movie nor you back. Rest or soldier good already. Thousand marriage reason great.",
+        "bio": "Beyond evening laugh near of memory. Southern another environmental fall information have. Ground far activity."
+    },
+    "currency": [
+        "PLN",
+        "Polish zloty"
+    ]
+}
