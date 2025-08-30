@@ -1,0 +1,25 @@
+{
+    "name": "Emily Mullins MD",
+    "age": 108,
+    "address": {
+        "street": "Scott Highway",
+        "city": "Amytown",
+        "state": "Minnesota",
+        "zip": "38127"
+    },
+    "contact": {
+        "phone": "+1-681-743-8264x5852",
+        "servicePhone": "800376757"
+    },
+    "birthday": "1917-30-08",
+    "ip": "210.115.95.116",
+    "foo": "bar",
+    "profile": {
+        "about": "Amount artist notice movement. Need effect thing case citizen get series.\nEspecially check nor from law. Spring buy church industry picture evening turn western.",
+        "bio": "Wind total thing door. Face drive talk politics development.\nOur record hear decision best. Where suffer listen mean more total. Small rock speech."
+    },
+    "currency": [
+        "CAD",
+        "Canadian dollar"
+    ]
+}
