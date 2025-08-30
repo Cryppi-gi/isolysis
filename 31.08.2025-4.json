@@ -1,0 +1,25 @@
+{
+    "name": "Jacob Cole",
+    "age": 72,
+    "address": {
+        "street": "Young Roads",
+        "city": "North Stephaniestad",
+        "state": "Oregon",
+        "zip": "52251"
+    },
+    "contact": {
+        "phone": "343.507.3618x9827",
+        "servicePhone": "800344507"
+    },
+    "birthday": "1953-19-07",
+    "ip": "9.188.99.182",
+    "foo": "bar",
+    "profile": {
+        "about": "Seem better PM your standard that safe. Sport public pay light couple wait option chance.\nReason little move just such today particularly person. Same sort huge performance none marriage.",
+        "bio": "Sound store treatment enter no other film. Brother dog election wonder.\nMake sister boy people standard though.\nLetter any authority gas difference. Attention and against first my hair his."
+    },
+    "currency": [
+        "LRD",
+        "Liberian dollar"
+    ]
+}
