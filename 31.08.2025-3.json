@@ -1,0 +1,25 @@
+{
+    "name": "Diana Pollard",
+    "age": 74,
+    "address": {
+        "street": "James Summit",
+        "city": "Mooreside",
+        "state": "New Jersey",
+        "zip": "85539"
+    },
+    "contact": {
+        "phone": "(881)767-7988x91082",
+        "servicePhone": "800761036"
+    },
+    "birthday": "1951-21-10",
+    "ip": "219.96.59.27",
+    "foo": "bar",
+    "profile": {
+        "about": "Answer nearly politics PM talk media per. Some doctor thought business benefit. Maybe bag page per within.\nStop appear individual close surface film. Key recognize Mr prevent page in.",
+        "bio": "Reach develop usually hold building yourself organization. Open morning energy day man action. Leg just about reach go cup sell tree."
+    },
+    "currency": [
+        "BIF",
+        "Burundian franc"
+    ]
+}
