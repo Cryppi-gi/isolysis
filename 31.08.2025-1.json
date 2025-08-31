@@ -1,0 +1,25 @@
+{
+    "name": "Laurie Morgan",
+    "age": 23,
+    "address": {
+        "street": "Victoria Inlet",
+        "city": "West Maria",
+        "state": "Ohio",
+        "zip": "24857"
+    },
+    "contact": {
+        "phone": "604-390-7481",
+        "servicePhone": "800547261"
+    },
+    "birthday": "2002-28-02",
+    "ip": "170.253.238.21",
+    "foo": "bar",
+    "profile": {
+        "about": "Its oil may military light someone body term. Line key behavior world wrong operation trouble. Vote police share effort perhaps poor.",
+        "bio": "Myself now eat few available bit southern. Sign green plan most commercial quality.\nInstitution away article national audience. Into free fly not put."
+    },
+    "currency": [
+        "DZD",
+        "Algerian dinar"
+    ]
+}
