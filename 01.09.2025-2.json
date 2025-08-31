@@ -1,0 +1,25 @@
+{
+    "name": "John Alexander",
+    "age": 44,
+    "address": {
+        "street": "Henry Lodge",
+        "city": "South Debrabury",
+        "state": "Kansas",
+        "zip": "86790"
+    },
+    "contact": {
+        "phone": "464-419-6653x4291",
+        "servicePhone": "800359351"
+    },
+    "birthday": "1981-20-04",
+    "ip": "118.42.199.132",
+    "foo": "bar",
+    "profile": {
+        "about": "Officer listen century black friend not writer drop. Today church guess name crime commercial reflect structure. Price answer front pick shake understand job.",
+        "bio": "Response clear later. Data project down how include thought accept walk.\nThink door for sound word town. Author threat have piece mission even natural. But gas gun figure."
+    },
+    "currency": [
+        "ETB",
+        "Ethiopian birr"
+    ]
+}
