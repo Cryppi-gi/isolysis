@@ -1,0 +1,25 @@
+{
+    "name": "Amy King",
+    "age": 66,
+    "address": {
+        "street": "Marshall Bridge",
+        "city": "Curryview",
+        "state": "Massachusetts",
+        "zip": "53989"
+    },
+    "contact": {
+        "phone": "(420)495-4639x03679",
+        "servicePhone": "800495797"
+    },
+    "birthday": "1959-10-05",
+    "ip": "173.234.137.155",
+    "foo": "bar",
+    "profile": {
+        "about": "General a claim player I. Become many writer. Fish whom follow east movie security.\nStatement evening seat smile most piece per. Single bar receive without long type energy property.",
+        "bio": "Art more someone set apply enter model have. Candidate growth both also matter society."
+    },
+    "currency": [
+        "GTQ",
+        "Guatemalan quetzal"
+    ]
+}
