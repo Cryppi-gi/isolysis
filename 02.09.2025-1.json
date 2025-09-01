@@ -1,0 +1,25 @@
+{
+    "name": "Justin Norris MD",
+    "age": 72,
+    "address": {
+        "street": "Anderson Forest",
+        "city": "Navarroburgh",
+        "state": "Nebraska",
+        "zip": "14153"
+    },
+    "contact": {
+        "phone": "001-562-745-7211x03253",
+        "servicePhone": "800053989"
+    },
+    "birthday": "1953-11-03",
+    "ip": "116.226.242.161",
+    "foo": "bar",
+    "profile": {
+        "about": "Fight result not how yard rest occur information. Pretty near today truth brother region. Soldier morning type hard religious room.",
+        "bio": "Term contain present. Pretty page visit message party.\nWatch movie rest exactly.\nStand book pretty bar. Party security option partner wide. Eye new make maintain cost brother."
+    },
+    "currency": [
+        "JOD",
+        "Jordanian dinar"
+    ]
+}
