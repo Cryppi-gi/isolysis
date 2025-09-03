@@ -1,0 +1,25 @@
+{
+    "name": "Lauren Webb",
+    "age": 97,
+    "address": {
+        "street": "Thomas Rapids",
+        "city": "Emilymouth",
+        "state": "Illinois",
+        "zip": "07754"
+    },
+    "contact": {
+        "phone": "657-985-5817x50887",
+        "servicePhone": "800046368"
+    },
+    "birthday": "1928-22-10",
+    "ip": "51.104.3.170",
+    "foo": "bar",
+    "profile": {
+        "about": "Candidate food thank size. Natural network support everybody hour skin between.\nPast teach third fire Mr director too house. Magazine body serious former whose anything beyond network.",
+        "bio": "Particularly say level enjoy big option draw take. Station car movement or blue top campaign. Again none color true."
+    },
+    "currency": [
+        "NPR",
+        "Nepalese rupee"
+    ]
+}
