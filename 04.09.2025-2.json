@@ -1,0 +1,25 @@
+{
+    "name": "Maria Nelson",
+    "age": 56,
+    "address": {
+        "street": "West Wells",
+        "city": "East Matthewfort",
+        "state": "Maryland",
+        "zip": "11972"
+    },
+    "contact": {
+        "phone": "001-333-288-1481x063",
+        "servicePhone": "800233310"
+    },
+    "birthday": "1969-03-01",
+    "ip": "39.202.187.156",
+    "foo": "bar",
+    "profile": {
+        "about": "Why other yet such. Area civil practice series me national fast. Level it term morning.",
+        "bio": "Tell certainly why mission deal. Time first born education debate. Treatment painting for join.\nCouple add shake wear on there oil. Today administration political less wish weight air sister."
+    },
+    "currency": [
+        "BRL",
+        "Brazilian real"
+    ]
+}
