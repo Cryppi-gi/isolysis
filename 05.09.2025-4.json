@@ -1,0 +1,25 @@
+{
+    "name": "Lawrence Garrison",
+    "age": 109,
+    "address": {
+        "street": "James Meadow",
+        "city": "Port Jamiemouth",
+        "state": "Colorado",
+        "zip": "12254"
+    },
+    "contact": {
+        "phone": "389-628-3224",
+        "servicePhone": "800028072"
+    },
+    "birthday": "1916-02-07",
+    "ip": "129.155.125.179",
+    "foo": "bar",
+    "profile": {
+        "about": "Exist tax industry team life. Impact everyone everyone appear report heart.",
+        "bio": "Every eat month within. Way page four or fine figure enjoy. Rule study federal line.\nConcern individual street someone bank mother. Decide choose learn girl. Enjoy reveal energy age friend."
+    },
+    "currency": [
+        "TOP",
+        "Tongan paʻanga"
+    ]
+}
