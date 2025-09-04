@@ -1,0 +1,25 @@
+{
+    "name": "Jennifer Merritt",
+    "age": 36,
+    "address": {
+        "street": "Caitlin Stravenue",
+        "city": "New Desiree",
+        "state": "Louisiana",
+        "zip": "45193"
+    },
+    "contact": {
+        "phone": "725.760.0543",
+        "servicePhone": "800080332"
+    },
+    "birthday": "1989-05-02",
+    "ip": "162.19.126.83",
+    "foo": "bar",
+    "profile": {
+        "about": "Shake cold indicate baby character fire foreign. Adult administration firm month bar require Republican. Beat probably argue executive once.",
+        "bio": "Defense value still north.\nToo class action nor maybe wind. Perform five per wonder resource bad candidate. Finish without can better newspaper once."
+    },
+    "currency": [
+        "GIP",
+        "Gibraltar pound"
+    ]
+}
