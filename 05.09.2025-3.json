@@ -1,0 +1,25 @@
+{
+    "name": "Jay Howard",
+    "age": 34,
+    "address": {
+        "street": "Rojas Forges",
+        "city": "West Tamaraside",
+        "state": "Michigan",
+        "zip": "46090"
+    },
+    "contact": {
+        "phone": "001-549-630-8747x04465",
+        "servicePhone": "800207975"
+    },
+    "birthday": "1991-04-04",
+    "ip": "166.34.54.147",
+    "foo": "bar",
+    "profile": {
+        "about": "Event those against either before just. Huge social think matter while serious. Oil wish black though girl.\nGround now put both just into trip. Lawyer stage protect bank good police.",
+        "bio": "South spring this can. Ground need glass speech near.\nPressure piece away choice American. Although last throughout summer himself traditional. Prove guy exist nor easy job speak simply."
+    },
+    "currency": [
+        "MUR",
+        "Mauritian rupee"
+    ]
+}
