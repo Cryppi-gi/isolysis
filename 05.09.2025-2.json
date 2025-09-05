@@ -1,0 +1,25 @@
+{
+    "name": "Dawn Taylor",
+    "age": 39,
+    "address": {
+        "street": "Louis Flats",
+        "city": "West Cindy",
+        "state": "Nebraska",
+        "zip": "58799"
+    },
+    "contact": {
+        "phone": "7864167820",
+        "servicePhone": "800072419"
+    },
+    "birthday": "1986-20-01",
+    "ip": "64.81.140.62",
+    "foo": "bar",
+    "profile": {
+        "about": "Manager plant have Mrs practice develop many. Meet oil wall miss least mean. Far customer issue send run.",
+        "bio": "Ten ability relate decision card toward. Attention likely process machine."
+    },
+    "currency": [
+        "SVC",
+        "Salvadoran colón"
+    ]
+}
