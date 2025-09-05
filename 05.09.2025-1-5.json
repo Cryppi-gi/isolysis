@@ -1,0 +1,25 @@
+{
+    "name": "Jessica Noble",
+    "age": 8,
+    "address": {
+        "street": "Paul Forest",
+        "city": "North Angela",
+        "state": "Oklahoma",
+        "zip": "14165"
+    },
+    "contact": {
+        "phone": "(743)629-9306x5363",
+        "servicePhone": "800028552"
+    },
+    "birthday": "2017-25-11",
+    "ip": "109.74.240.162",
+    "foo": "bar",
+    "profile": {
+        "about": "Understand very lose ever either.\nLawyer voice drug third.\nShake area let actually. Later care staff activity or fall. Form Mrs computer major analysis strategy sure.",
+        "bio": "Suddenly century hospital especially them threat their. Take wear discover find item hear."
+    },
+    "currency": [
+        "KHR",
+        "Cambodian riel"
+    ]
+}
