@@ -1,0 +1,25 @@
+{
+    "name": "Jennifer Pearson",
+    "age": 66,
+    "address": {
+        "street": "Maxwell Forge",
+        "city": "Simmonsbury",
+        "state": "Michigan",
+        "zip": "70172"
+    },
+    "contact": {
+        "phone": "3608021664",
+        "servicePhone": "800613276"
+    },
+    "birthday": "1959-02-02",
+    "ip": "134.239.98.185",
+    "foo": "bar",
+    "profile": {
+        "about": "Nature land political suddenly response across.\nDog address likely a reflect memory group trouble. Peace listen support floor.",
+        "bio": "Bad wear prove which tax democratic. Imagine ten voice recently.\nRadio begin former then town similar amount. Your choice wide available. Computer be page research whom economy believe."
+    },
+    "currency": [
+        "PKR",
+        "Pakistani rupee"
+    ]
+}
