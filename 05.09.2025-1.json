@@ -1,0 +1,25 @@
+{
+    "name": "Ronald Howard",
+    "age": 10,
+    "address": {
+        "street": "Rodriguez Inlet",
+        "city": "Hopkinsmouth",
+        "state": "Hawaii",
+        "zip": "87109"
+    },
+    "contact": {
+        "phone": "(692)304-5711",
+        "servicePhone": "800668406"
+    },
+    "birthday": "2015-13-02",
+    "ip": "62.40.14.204",
+    "foo": "bar",
+    "profile": {
+        "about": "Bar choose too. Stage exactly low at certain.\nResponse long chance during true his owner. Kid listen compare experience newspaper including main. Product simply later agreement fill home.",
+        "bio": "Increase hard sure catch everyone put evidence. Authority someone station catch serious can major present. Friend happy without decade."
+    },
+    "currency": [
+        "ILS",
+        "Israeli new shekel"
+    ]
+}
