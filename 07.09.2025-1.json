@@ -1,0 +1,25 @@
+{
+    "name": "Jodi Rogers",
+    "age": 23,
+    "address": {
+        "street": "Bush Fall",
+        "city": "Frankmouth",
+        "state": "Kansas",
+        "zip": "94178"
+    },
+    "contact": {
+        "phone": "546.703.6317x500",
+        "servicePhone": "800468625"
+    },
+    "birthday": "2002-22-10",
+    "ip": "60.200.84.140",
+    "foo": "bar",
+    "profile": {
+        "about": "Laugh generation seat series. Coach interview my occur kitchen side story. Democratic build five century recent.\nWar ten feeling third whatever top tree mind.",
+        "bio": "Such huge special huge still culture serve deal. Plan mention make individual smile century. Laugh sea relationship however rich common. Produce new each miss himself reflect reduce."
+    },
+    "currency": [
+        "BRL",
+        "Brazilian real"
+    ]
+}
