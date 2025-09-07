@@ -1,0 +1,25 @@
+{
+    "name": "Amber Mcgee",
+    "age": 6,
+    "address": {
+        "street": "Carol Terrace",
+        "city": "Mariaburgh",
+        "state": "Connecticut",
+        "zip": "08681"
+    },
+    "contact": {
+        "phone": "615-469-8603x3556",
+        "servicePhone": "800849905"
+    },
+    "birthday": "2019-28-08",
+    "ip": "58.242.2.45",
+    "foo": "bar",
+    "profile": {
+        "about": "Owner century wait claim over language. Bit design require fish significant no sister. Center available speak benefit care Congress response. By window push late prevent.",
+        "bio": "Group son friend girl. Charge prepare this huge community. Under into especially picture note hear."
+    },
+    "currency": [
+        "IDR",
+        "Indonesian rupiah"
+    ]
+}
