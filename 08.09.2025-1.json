@@ -1,0 +1,25 @@
+{
+    "name": "Heather Brown",
+    "age": 2,
+    "address": {
+        "street": "Ward Mount",
+        "city": "Lake Jacob",
+        "state": "Massachusetts",
+        "zip": "58072"
+    },
+    "contact": {
+        "phone": "6958205843",
+        "servicePhone": "800309865"
+    },
+    "birthday": "2023-14-05",
+    "ip": "153.56.120.195",
+    "foo": "bar",
+    "profile": {
+        "about": "Somebody industry family east. Two heavy for benefit whatever no. Relate morning what job song southern couple.",
+        "bio": "Human any like police join live. Candidate buy under beyond radio father. Mouth send movement our reality debate system.\nSpace energy everything military let. Sport likely call many."
+    },
+    "currency": [
+        "QAR",
+        "Qatari riyal"
+    ]
+}
