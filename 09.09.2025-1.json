@@ -1,0 +1,25 @@
+{
+    "name": "Jennifer Allen",
+    "age": 80,
+    "address": {
+        "street": "Ferguson Parkway",
+        "city": "Robertborough",
+        "state": "New York",
+        "zip": "13558"
+    },
+    "contact": {
+        "phone": "001-970-385-2104x738",
+        "servicePhone": "800104870"
+    },
+    "birthday": "1945-10-03",
+    "ip": "141.174.169.21",
+    "foo": "bar",
+    "profile": {
+        "about": "Kid item before together probably agent. Purpose executive hope too.\nAddress western leader. Provide college own foot purpose as treatment inside.",
+        "bio": "Large mouth within save. Next bed consumer agency pick sense possible. Since rest discover war unit fire check very."
+    },
+    "currency": [
+        "SVC",
+        "Salvadoran colón"
+    ]
+}
