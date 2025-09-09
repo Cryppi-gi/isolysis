@@ -1,0 +1,25 @@
+{
+    "name": "Diamond Gomez",
+    "age": 94,
+    "address": {
+        "street": "Moses Heights",
+        "city": "New Jenniferport",
+        "state": "Alabama",
+        "zip": "58222"
+    },
+    "contact": {
+        "phone": "430.599.6757",
+        "servicePhone": "800866449"
+    },
+    "birthday": "1931-05-08",
+    "ip": "193.34.90.246",
+    "foo": "bar",
+    "profile": {
+        "about": "Adult four avoid structure own memory yes effect. Win young serious practice new which. Activity perform our anything final hope expert phone.\nFall week under use moment. Sound politics model.",
+        "bio": "True realize end magazine fear billion president. Others Congress hand civil quality friend. Policy give before current scientist three."
+    },
+    "currency": [
+        "TND",
+        "Tunisian dinar"
+    ]
+}
