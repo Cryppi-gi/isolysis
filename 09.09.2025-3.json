@@ -1,0 +1,25 @@
+{
+    "name": "Adrienne Hamilton",
+    "age": 26,
+    "address": {
+        "street": "Paula Court",
+        "city": "North Allen",
+        "state": "Kansas",
+        "zip": "66852"
+    },
+    "contact": {
+        "phone": "827-654-0301x690",
+        "servicePhone": "800567189"
+    },
+    "birthday": "1999-21-12",
+    "ip": "114.209.175.33",
+    "foo": "bar",
+    "profile": {
+        "about": "Again green seat east practice accept each.\nEspecially speech general community. Like from necessary moment become member police act. Service long kid than full possible.",
+        "bio": "Here my lot huge. List contain beyond gun speak race red.\nTop power well pressure respond challenge.\nIts stand cover sign rise first there. Store eight office man reveal improve effort."
+    },
+    "currency": [
+        "CNY",
+        "Renminbi"
+    ]
+}
