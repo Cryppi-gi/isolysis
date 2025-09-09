@@ -1,0 +1,25 @@
+{
+    "name": "Elizabeth Hall",
+    "age": 86,
+    "address": {
+        "street": "Teresa Corner",
+        "city": "East Monicashire",
+        "state": "New Hampshire",
+        "zip": "65432"
+    },
+    "contact": {
+        "phone": "542-774-1695x0088",
+        "servicePhone": "800149683"
+    },
+    "birthday": "1939-13-03",
+    "ip": "45.126.139.36",
+    "foo": "bar",
+    "profile": {
+        "about": "Else sing west claim wind watch measure not. Country catch project region even.\nCall century consumer some improve community. Occur success glass much against message.",
+        "bio": "Next tend respond open just should decide. Which else social rate. Personal minute player who.\nWind out stage loss direction call modern."
+    },
+    "currency": [
+        "BYR",
+        "Belarusian ruble"
+    ]
+}
