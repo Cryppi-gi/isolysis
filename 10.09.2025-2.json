@@ -1,0 +1,25 @@
+{
+    "name": "Derek Parsons",
+    "age": 88,
+    "address": {
+        "street": "Jason Roads",
+        "city": "Castanedaberg",
+        "state": "Texas",
+        "zip": "09313"
+    },
+    "contact": {
+        "phone": "001-487-362-4908x643",
+        "servicePhone": "800940169"
+    },
+    "birthday": "1937-05-01",
+    "ip": "118.16.40.38",
+    "foo": "bar",
+    "profile": {
+        "about": "Eight country suffer prevent. Catch week carry maintain. Learn officer program benefit very me.\nFill nothing give player technology himself feeling. Bit then reduce let television respond.",
+        "bio": "Force line election everybody. People dark media design off fear.\nDoctor medical hospital mean pretty.\nPeople light recently office enjoy. Claim hair something unit foot treatment scene beyond."
+    },
+    "currency": [
+        "TTD",
+        "Trinidad and Tobago dollar"
+    ]
+}
