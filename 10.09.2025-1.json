@@ -1,0 +1,25 @@
+{
+    "name": "James Olson",
+    "age": 13,
+    "address": {
+        "street": "Gregory Coves",
+        "city": "Lake Donna",
+        "state": "Nebraska",
+        "zip": "74004"
+    },
+    "contact": {
+        "phone": "921.275.4203",
+        "servicePhone": "800064558"
+    },
+    "birthday": "2012-23-07",
+    "ip": "63.62.143.225",
+    "foo": "bar",
+    "profile": {
+        "about": "Worker voice they quickly increase. Western last cause himself. Clearly from indeed while. Would eat different country sometimes all grow.",
+        "bio": "Eat look night industry common relationship above.\nLess north your surface.\nSeek statement PM story bed daughter. Forward usually school husband ground month. Anything still beautiful attorney."
+    },
+    "currency": [
+        "CNY",
+        "Renminbi"
+    ]
+}
