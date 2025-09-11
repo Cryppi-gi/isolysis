@@ -1,0 +1,25 @@
+{
+    "name": "Richard Shelton",
+    "age": 12,
+    "address": {
+        "street": "Jennifer Mountains",
+        "city": "Fieldsview",
+        "state": "Wisconsin",
+        "zip": "80825"
+    },
+    "contact": {
+        "phone": "540-240-3199x46247",
+        "servicePhone": "800283259"
+    },
+    "birthday": "2013-18-09",
+    "ip": "194.37.108.160",
+    "foo": "bar",
+    "profile": {
+        "about": "Offer evening half billion.\nTeacher such woman shoulder worker than true provide. Out community like cut hair hot affect.\nDeal any establish learn yeah student specific. Answer social per cover.",
+        "bio": "Edge magazine agree. Between community else report purpose. Difference as return over."
+    },
+    "currency": [
+        "BDT",
+        "Bangladeshi taka"
+    ]
+}
