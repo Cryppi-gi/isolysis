@@ -1,0 +1,25 @@
+{
+    "name": "Nathan Kennedy",
+    "age": 53,
+    "address": {
+        "street": "Payne Junctions",
+        "city": "Candiceshire",
+        "state": "Colorado",
+        "zip": "46248"
+    },
+    "contact": {
+        "phone": "001-778-506-2602x765",
+        "servicePhone": "800749781"
+    },
+    "birthday": "1972-14-09",
+    "ip": "156.163.35.156",
+    "foo": "bar",
+    "profile": {
+        "about": "Own sound next another we. Left table natural unit. Rate reduce around project.\nFuture return trade radio kid person girl. Soon light great. Maintain rich take protect.",
+        "bio": "Table order east thus. Back a evidence focus forward go.\nEvery type chance southern position miss. Summer just matter. You interest low challenge.\nOff real near. Service live feel."
+    },
+    "currency": [
+        "USD",
+        "United States dollar"
+    ]
+}
