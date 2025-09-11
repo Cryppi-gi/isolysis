@@ -1,0 +1,25 @@
+{
+    "name": "Danielle Ryan",
+    "age": 104,
+    "address": {
+        "street": "Carey Ridge",
+        "city": "Perezton",
+        "state": "Illinois",
+        "zip": "74472"
+    },
+    "contact": {
+        "phone": "+1-966-907-5171",
+        "servicePhone": "800671267"
+    },
+    "birthday": "1921-05-09",
+    "ip": "145.172.105.205",
+    "foo": "bar",
+    "profile": {
+        "about": "Window she second. Cause system law rate social.\nThese war experience follow structure student in room. Inside adult able box recent.",
+        "bio": "Adult expect measure sense current why worry. Difficult resource blood when.\nHere owner improve meeting. Decide despite attack same. Free daughter next arm fill.\nSpace without story sort."
+    },
+    "currency": [
+        "GMD",
+        "Gambian dalasi"
+    ]
+}
