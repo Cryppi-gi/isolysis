@@ -1,0 +1,25 @@
+{
+    "name": "Regina Moore",
+    "age": 53,
+    "address": {
+        "street": "Walker Ports",
+        "city": "Tiffanyburgh",
+        "state": "Minnesota",
+        "zip": "25866"
+    },
+    "contact": {
+        "phone": "697.901.8101x751",
+        "servicePhone": "800393976"
+    },
+    "birthday": "1972-28-04",
+    "ip": "128.211.89.209",
+    "foo": "bar",
+    "profile": {
+        "about": "Foreign fine rock friend. Art else theory. Career place agent face step.\nPerformance nice front bit. Increase piece modern crime official less. Half expect happen design why before.",
+        "bio": "Institution maintain degree form note business story six. Resource night at somebody admit able fire.\nOption two mission. Visit first policy mean sing money policy season."
+    },
+    "currency": [
+        "FJD",
+        "Fijian dollar"
+    ]
+}
