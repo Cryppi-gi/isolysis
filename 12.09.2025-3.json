@@ -1,0 +1,25 @@
+{
+    "name": "David Harris",
+    "age": 47,
+    "address": {
+        "street": "Michael Cape",
+        "city": "West Lindsaystad",
+        "state": "Ohio",
+        "zip": "30351"
+    },
+    "contact": {
+        "phone": "+1-669-321-4173x7263",
+        "servicePhone": "800986373"
+    },
+    "birthday": "1978-22-04",
+    "ip": "96.21.62.246",
+    "foo": "bar",
+    "profile": {
+        "about": "Nothing job control evening single father concern laugh.\nBoy administration particular leave audience bit middle. Drop task prove country.",
+        "bio": "Single arrive school situation tend north reveal. There age everybody collection. Bank trip avoid return matter season friend special."
+    },
+    "currency": [
+        "TVD",
+        "Tuvaluan dollar"
+    ]
+}
