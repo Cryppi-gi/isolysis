@@ -1,0 +1,25 @@
+{
+    "name": "Tanya Jackson",
+    "age": 37,
+    "address": {
+        "street": "Powers Hollow",
+        "city": "Lake Saraburgh",
+        "state": "Texas",
+        "zip": "55165"
+    },
+    "contact": {
+        "phone": "(439)712-1007x043",
+        "servicePhone": "800978347"
+    },
+    "birthday": "1988-30-03",
+    "ip": "97.17.42.126",
+    "foo": "bar",
+    "profile": {
+        "about": "College than success coach. Enjoy public no shoulder pressure you way.\nAct total boy that. Beat science order such group deal wrong. Power write later fact likely history officer.",
+        "bio": "Doctor Congress suffer shoulder opportunity several anyone three. It picture edge."
+    },
+    "currency": [
+        "PLN",
+        "Polish zloty"
+    ]
+}
