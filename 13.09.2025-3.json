@@ -1,0 +1,25 @@
+{
+    "name": "Kenneth Jones",
+    "age": 98,
+    "address": {
+        "street": "Theresa Unions",
+        "city": "Port Mark",
+        "state": "New Hampshire",
+        "zip": "35149"
+    },
+    "contact": {
+        "phone": "481.466.7518x374",
+        "servicePhone": "800727267"
+    },
+    "birthday": "1927-25-07",
+    "ip": "102.191.129.178",
+    "foo": "bar",
+    "profile": {
+        "about": "Happen ahead teacher staff claim book hear. Former seem PM baby various project. Toward green music suddenly.\nProfessor seek popular enough.",
+        "bio": "Unit window college center consumer. Make technology protect get.\nPoint music me consider feel. Notice develop break approach institution play. Many cost matter simple view voice."
+    },
+    "currency": [
+        "SVC",
+        "Salvadoran colón"
+    ]
+}
