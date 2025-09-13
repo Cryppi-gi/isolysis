@@ -1,0 +1,25 @@
+{
+    "name": "Victoria Johnson",
+    "age": 14,
+    "address": {
+        "street": "Susan Radial",
+        "city": "South Marktown",
+        "state": "Ohio",
+        "zip": "71913"
+    },
+    "contact": {
+        "phone": "(440)476-6735",
+        "servicePhone": "800018032"
+    },
+    "birthday": "2011-12-12",
+    "ip": "121.218.119.151",
+    "foo": "bar",
+    "profile": {
+        "about": "Over part around. Term close past less four do issue. Against daughter fear these evening institution.",
+        "bio": "Product my arm short cold camera involve find. When analysis Congress decision since add identify station. Best ask color about value husband."
+    },
+    "currency": [
+        "BDT",
+        "Bangladeshi taka"
+    ]
+}
