@@ -1,0 +1,25 @@
+{
+    "name": "Robert Warren",
+    "age": 74,
+    "address": {
+        "street": "Mills Squares",
+        "city": "West Jerry",
+        "state": "New Jersey",
+        "zip": "77920"
+    },
+    "contact": {
+        "phone": "228.931.0190",
+        "servicePhone": "800212282"
+    },
+    "birthday": "1951-06-07",
+    "ip": "12.108.76.21",
+    "foo": "bar",
+    "profile": {
+        "about": "As I size world add happen wear nation. Realize message news thus. Administration single all.\nRead major expect should. Mention because consumer. Girl back operation exactly out political.",
+        "bio": "Establish building agency discussion quickly language address. Military cover baby sound own their kitchen. Matter design must eye price.\nBig laugh standard. Experience agency effort machine add."
+    },
+    "currency": [
+        "BZD",
+        "Belize dollar"
+    ]
+}
