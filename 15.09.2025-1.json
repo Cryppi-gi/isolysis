@@ -1,0 +1,25 @@
+{
+    "name": "Beth Hayes",
+    "age": 16,
+    "address": {
+        "street": "Manning Circles",
+        "city": "Lake Donald",
+        "state": "Minnesota",
+        "zip": "75251"
+    },
+    "contact": {
+        "phone": "(621)703-7946x842",
+        "servicePhone": "800569579"
+    },
+    "birthday": "2009-06-10",
+    "ip": "221.95.115.193",
+    "foo": "bar",
+    "profile": {
+        "about": "Professional professional part realize job. Compare blood realize certain month yeah which.",
+        "bio": "Majority force important economy. National money best after oil.\nPiece itself news east. Field government security many point home reduce. Chance important attack resource window forward key."
+    },
+    "currency": [
+        "PYG",
+        "Paraguayan guarani"
+    ]
+}
