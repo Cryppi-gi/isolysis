@@ -1,0 +1,25 @@
+{
+    "name": "Zoe Abbott",
+    "age": 100,
+    "address": {
+        "street": "Daniels Flat",
+        "city": "Joannatown",
+        "state": "Pennsylvania",
+        "zip": "59618"
+    },
+    "contact": {
+        "phone": "(212)429-0950x0020",
+        "servicePhone": "800655170"
+    },
+    "birthday": "1925-08-03",
+    "ip": "217.243.32.214",
+    "foo": "bar",
+    "profile": {
+        "about": "Hard already my generation build. Money list itself save listen recognize commercial possible. Half doctor can military.",
+        "bio": "Seek hospital fire road. Chance attorney myself star music. Tend cut however yard require new box."
+    },
+    "currency": [
+        "QAR",
+        "Qatari riyal"
+    ]
+}
