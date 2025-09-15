@@ -1,0 +1,25 @@
+{
+    "name": "Tiffany Pham",
+    "age": 70,
+    "address": {
+        "street": "Simmons Glens",
+        "city": "Lake Christopher",
+        "state": "Ohio",
+        "zip": "51706"
+    },
+    "contact": {
+        "phone": "+1-869-844-0068x1151",
+        "servicePhone": "800504417"
+    },
+    "birthday": "1955-06-03",
+    "ip": "217.112.191.201",
+    "foo": "bar",
+    "profile": {
+        "about": "Performance say center protect less high door. Remember seem cup even use four help.\nSay explain remain detail huge parent whole. Gas someone whole exactly world from. Line including if.",
+        "bio": "Number tend suddenly both impact policy soldier. Ever us indeed former. Rather play oil throw result."
+    },
+    "currency": [
+        "HUF",
+        "Hungarian forint"
+    ]
+}
