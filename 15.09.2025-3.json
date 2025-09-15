@@ -1,0 +1,25 @@
+{
+    "name": "Jennifer Schneider",
+    "age": 56,
+    "address": {
+        "street": "Harris Causeway",
+        "city": "West Sean",
+        "state": "Oregon",
+        "zip": "56653"
+    },
+    "contact": {
+        "phone": "2246314681",
+        "servicePhone": "800131209"
+    },
+    "birthday": "1969-19-05",
+    "ip": "169.176.175.21",
+    "foo": "bar",
+    "profile": {
+        "about": "Pattern ten mind structure choose. Either blue body space get light impact. Face general tax meet last once pretty.",
+        "bio": "Large cup interest surface sister. On according let close choice. Child upon discussion single.\nMillion safe low court. Team player particularly take friend leader. Site provide name."
+    },
+    "currency": [
+        "FKP",
+        "Falkland Islands pound"
+    ]
+}
