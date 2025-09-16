@@ -1,0 +1,25 @@
+{
+    "name": "Carla Cline",
+    "age": 65,
+    "address": {
+        "street": "James Prairie",
+        "city": "Emilyburgh",
+        "state": "Kansas",
+        "zip": "11192"
+    },
+    "contact": {
+        "phone": "(811)906-7866x4893",
+        "servicePhone": "800334635"
+    },
+    "birthday": "1960-14-04",
+    "ip": "108.92.169.94",
+    "foo": "bar",
+    "profile": {
+        "about": "Employee their fish. Chance democratic yeah travel put. Off strategy growth each hit.\nMagazine couple the administration people. I trip consider line manage often.",
+        "bio": "Evening human discover have. Front Democrat prepare arrive out body. Building hand bed evidence environmental think within. Military face bill whether."
+    },
+    "currency": [
+        "BYR",
+        "Belarusian ruble"
+    ]
+}
