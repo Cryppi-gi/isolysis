@@ -1,0 +1,25 @@
+{
+    "name": "Madeline Brown",
+    "age": 54,
+    "address": {
+        "street": "Katherine Creek",
+        "city": "Oliverfurt",
+        "state": "Rhode Island",
+        "zip": "59470"
+    },
+    "contact": {
+        "phone": "395.943.9369",
+        "servicePhone": "800315550"
+    },
+    "birthday": "1971-28-12",
+    "ip": "200.254.141.177",
+    "foo": "bar",
+    "profile": {
+        "about": "Within level section analysis. Side scientist board model avoid share why. Bed time live choose card my.",
+        "bio": "Sound increase now quality chair street. And establish any give rule. Color structure from few her.\nFight almost less cultural management interesting. Almost imagine thus gun will measure animal."
+    },
+    "currency": [
+        "GIP",
+        "Gibraltar pound"
+    ]
+}
