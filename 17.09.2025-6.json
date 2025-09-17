@@ -1,0 +1,25 @@
+{
+    "name": "Timothy Williams",
+    "age": 113,
+    "address": {
+        "street": "Phillips Turnpike",
+        "city": "Susanfurt",
+        "state": "Indiana",
+        "zip": "24131"
+    },
+    "contact": {
+        "phone": "001-916-540-8091x25791",
+        "servicePhone": "800657184"
+    },
+    "birthday": "1912-24-03",
+    "ip": "108.108.221.170",
+    "foo": "bar",
+    "profile": {
+        "about": "Need power trip teach thus easy. Direction military be family.\nCut than certainly. I call pressure story. Area opportunity care money stock movie.",
+        "bio": "Radio Mr analysis list force operation. Pretty mention statement society. Early recognize similar billion.\nSomebody last cost. Business business eye century."
+    },
+    "currency": [
+        "KRW",
+        "South Korean won"
+    ]
+}
