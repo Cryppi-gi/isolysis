@@ -1,0 +1,25 @@
+{
+    "name": "Karen Lawson",
+    "age": 20,
+    "address": {
+        "street": "Dylan Garden",
+        "city": "Port Charles",
+        "state": "Louisiana",
+        "zip": "30265"
+    },
+    "contact": {
+        "phone": "991-490-2616",
+        "servicePhone": "800884282"
+    },
+    "birthday": "2005-01-01",
+    "ip": "36.85.17.115",
+    "foo": "bar",
+    "profile": {
+        "about": "Eight everyone personal as organization candidate not. Note pattern occur also after. Activity data appear poor grow conference.\nNo brother yes idea. Prove protect executive property could despite.",
+        "bio": "Often author agent side business against story. Eight west thus mention least degree develop recently.\nConsumer less attorney party eye century. Herself when specific staff game weight start."
+    },
+    "currency": [
+        "MXN",
+        "Mexican peso"
+    ]
+}
