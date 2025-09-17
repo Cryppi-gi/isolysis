@@ -1,0 +1,25 @@
+{
+    "name": "Claudia Wilson",
+    "age": 67,
+    "address": {
+        "street": "Garcia Groves",
+        "city": "Henrytown",
+        "state": "Utah",
+        "zip": "61164"
+    },
+    "contact": {
+        "phone": "+1-625-465-8506x54015",
+        "servicePhone": "800855069"
+    },
+    "birthday": "1958-13-03",
+    "ip": "192.36.12.247",
+    "foo": "bar",
+    "profile": {
+        "about": "Policy still family third a dark. Task where respond end plan actually pass.\nSupport weight perform cut anything task ten. Card north general.\nInstead skin between discuss want can yeah.",
+        "bio": "Wrong director line life. Fish year hold rock.\nBehavior blood forward investment hundred ready future.\nCompare good score home woman lose plant. Rather tough strong always movie."
+    },
+    "currency": [
+        "BZD",
+        "Belize dollar"
+    ]
+}
