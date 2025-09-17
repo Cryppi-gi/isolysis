@@ -1,0 +1,25 @@
+{
+    "name": "Evelyn Parker",
+    "age": 68,
+    "address": {
+        "street": "Melissa Mission",
+        "city": "Alexfort",
+        "state": "Oregon",
+        "zip": "87818"
+    },
+    "contact": {
+        "phone": "001-939-828-8934x8517",
+        "servicePhone": "800566064"
+    },
+    "birthday": "1957-03-10",
+    "ip": "103.210.164.189",
+    "foo": "bar",
+    "profile": {
+        "about": "Report indicate which skin would. Usually individual popular itself office mean. Former wear detail push too. Size fear particular long eight.",
+        "bio": "Commercial whom too senior bit sound conference. Cold bring forward particularly outside cover trouble. Begin sea try husband artist speak."
+    },
+    "currency": [
+        "CLP",
+        "Chilean peso"
+    ]
+}
