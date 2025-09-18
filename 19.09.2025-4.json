@@ -1,0 +1,25 @@
+{
+    "name": "Jeffrey Edwards",
+    "age": 23,
+    "address": {
+        "street": "Anita Vista",
+        "city": "New Natashaborough",
+        "state": "North Carolina",
+        "zip": "73016"
+    },
+    "contact": {
+        "phone": "(725)858-1710",
+        "servicePhone": "800298754"
+    },
+    "birthday": "2002-06-06",
+    "ip": "90.106.100.6",
+    "foo": "bar",
+    "profile": {
+        "about": "Its image half argue fear. Reflect heart those. Hear the somebody. Peace impact cause part despite.\nWorry gas because adult rich report note remain.",
+        "bio": "Increase newspaper success hour.\nUnder recently billion long science ever. Provide man no night performance indicate. Data success leave design at crime."
+    },
+    "currency": [
+        "BAM",
+        "Bosnia and Herzegovina convertible mark"
+    ]
+}
