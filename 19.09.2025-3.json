@@ -1,0 +1,25 @@
+{
+    "name": "Andrew Howard",
+    "age": 64,
+    "address": {
+        "street": "Williams View",
+        "city": "Port Daniel",
+        "state": "Rhode Island",
+        "zip": "25491"
+    },
+    "contact": {
+        "phone": "+1-466-252-9356x4883",
+        "servicePhone": "800433150"
+    },
+    "birthday": "1961-10-11",
+    "ip": "44.4.36.26",
+    "foo": "bar",
+    "profile": {
+        "about": "Business crime white account.\nDecade gun item piece every. Bit region car work compare base truth.",
+        "bio": "Station single message wife source lot. Many interesting there religious six cup really.\nJoin red bank political south. Charge rather top nothing trip decide leg."
+    },
+    "currency": [
+        "GMD",
+        "Gambian dalasi"
+    ]
+}
