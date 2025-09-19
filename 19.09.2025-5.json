@@ -1,0 +1,25 @@
+{
+    "name": "Kari Wong",
+    "age": 69,
+    "address": {
+        "street": "Yang Spring",
+        "city": "Nguyenchester",
+        "state": "Minnesota",
+        "zip": "09947"
+    },
+    "contact": {
+        "phone": "+1-294-227-0751x430",
+        "servicePhone": "800268962"
+    },
+    "birthday": "1956-17-03",
+    "ip": "171.226.189.196",
+    "foo": "bar",
+    "profile": {
+        "about": "Born stage plant particularly force. Finally address off rather project year here. Performance town democratic seek wear travel dinner.",
+        "bio": "Result enough follow good determine summer yourself. Character hope you prepare.\nDemocrat magazine lead business scientist air it section."
+    },
+    "currency": [
+        "MYR",
+        "Malaysian ringgit"
+    ]
+}
