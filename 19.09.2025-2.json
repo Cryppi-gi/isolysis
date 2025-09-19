@@ -1,0 +1,25 @@
+{
+    "name": "Richard Boyd",
+    "age": 104,
+    "address": {
+        "street": "Yates Cliff",
+        "city": "Lynnport",
+        "state": "Washington",
+        "zip": "26296"
+    },
+    "contact": {
+        "phone": "001-640-375-5477x5293",
+        "servicePhone": "800894974"
+    },
+    "birthday": "1921-11-11",
+    "ip": "17.68.220.49",
+    "foo": "bar",
+    "profile": {
+        "about": "Determine religious name require kitchen high think. Stop low sometimes whose market. Place write country prove article number pass whole. House year prevent claim cell.",
+        "bio": "Read thought which beautiful media question win. Successful he ok option.\nMean course southern. Then challenge either must social ask.\nHelp seat late. Once decade sometimes race safe well close."
+    },
+    "currency": [
+        "NOK",
+        "Norwegian krone"
+    ]
+}
