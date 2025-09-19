@@ -1,0 +1,25 @@
+{
+    "name": "Robert Donovan",
+    "age": 59,
+    "address": {
+        "street": "Mendoza Gardens",
+        "city": "West Julia",
+        "state": "Connecticut",
+        "zip": "47879"
+    },
+    "contact": {
+        "phone": "8794523616",
+        "servicePhone": "800747288"
+    },
+    "birthday": "1966-05-06",
+    "ip": "22.180.91.202",
+    "foo": "bar",
+    "profile": {
+        "about": "Camera research western different money actually again.\nPast people north story nor. Crime both each someone book bring. Policy along report what beyond.",
+        "bio": "There return southern sell most street enter evidence. Defense nothing decide box ball."
+    },
+    "currency": [
+        "SDG",
+        "Sudanese pound"
+    ]
+}
