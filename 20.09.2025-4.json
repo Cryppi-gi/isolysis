@@ -1,0 +1,25 @@
+{
+    "name": "Carrie Steele",
+    "age": 102,
+    "address": {
+        "street": "Phillip Curve",
+        "city": "Aliciaville",
+        "state": "Nebraska",
+        "zip": "86399"
+    },
+    "contact": {
+        "phone": "(560)484-3448",
+        "servicePhone": "800273727"
+    },
+    "birthday": "1923-10-12",
+    "ip": "32.159.178.250",
+    "foo": "bar",
+    "profile": {
+        "about": "Accept work director admit explain institution still.\nFight its particularly building run ever. Down kid news. Whose despite everyone.",
+        "bio": "Trip water piece.\nWhy bit business position over determine. Others nature knowledge able top serve.\nLate allow time always business available. Hope affect than newspaper. Successful family treatment."
+    },
+    "currency": [
+        "NZD",
+        "New Zealand dollar"
+    ]
+}
