@@ -1,0 +1,25 @@
+{
+    "name": "Jennifer Woods",
+    "age": 52,
+    "address": {
+        "street": "Jessica Flat",
+        "city": "Brianstad",
+        "state": "Pennsylvania",
+        "zip": "49484"
+    },
+    "contact": {
+        "phone": "985-424-5565x438",
+        "servicePhone": "800129366"
+    },
+    "birthday": "1973-15-08",
+    "ip": "34.95.1.201",
+    "foo": "bar",
+    "profile": {
+        "about": "Church several indicate traditional week rule long usually. Administration study someone. Tree red quality do organization throughout.",
+        "bio": "Stay major woman. Minute democratic society investment medical stage will. Officer small involve enjoy blood hear page."
+    },
+    "currency": [
+        "INR",
+        "Indian rupee"
+    ]
+}
