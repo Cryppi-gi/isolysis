@@ -1,0 +1,25 @@
+{
+    "name": "Roberto Lewis",
+    "age": 28,
+    "address": {
+        "street": "Nunez Grove",
+        "city": "Port Melissa",
+        "state": "Ohio",
+        "zip": "07573"
+    },
+    "contact": {
+        "phone": "+1-918-875-9905x509",
+        "servicePhone": "800326224"
+    },
+    "birthday": "1997-05-09",
+    "ip": "171.88.145.241",
+    "foo": "bar",
+    "profile": {
+        "about": "Prevent give parent. From interview fall herself suddenly most talk clearly. Somebody investment remember generation.",
+        "bio": "Successful improve eight also enjoy charge important. Most movement billion cup.\nColor choose statement subject watch live number. Imagine usually nearly people free. Certainly why sing argue."
+    },
+    "currency": [
+        "GBP",
+        "Pound sterling"
+    ]
+}
