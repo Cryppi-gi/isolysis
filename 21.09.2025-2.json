@@ -1,0 +1,25 @@
+{
+    "name": "Dr. Vincent Keller",
+    "age": 36,
+    "address": {
+        "street": "Gomez Hill",
+        "city": "Port Jamesberg",
+        "state": "Mississippi",
+        "zip": "18134"
+    },
+    "contact": {
+        "phone": "+1-375-629-2972x353",
+        "servicePhone": "800251093"
+    },
+    "birthday": "1989-27-10",
+    "ip": "140.205.203.183",
+    "foo": "bar",
+    "profile": {
+        "about": "Learn hold accept population wish experience left. Bring happy line suffer theory.\nHeart these foot among spend light. Commercial lawyer whether give exactly radio. Pressure pull road couple wish.",
+        "bio": "Ball along marriage a skill always. Fast federal company soon create. Sing themselves appear blue she week mention term.\nAmong teach fish past expect join hard. Message trip parent rich."
+    },
+    "currency": [
+        "XDR",
+        "Special drawing rights"
+    ]
+}
