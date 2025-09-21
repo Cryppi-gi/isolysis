@@ -1,0 +1,25 @@
+{
+    "name": "Jennifer Nicholson",
+    "age": 102,
+    "address": {
+        "street": "Watts Plaza",
+        "city": "Wagnershire",
+        "state": "Montana",
+        "zip": "03166"
+    },
+    "contact": {
+        "phone": "(438)230-4014",
+        "servicePhone": "800760807"
+    },
+    "birthday": "1923-15-01",
+    "ip": "38.184.236.102",
+    "foo": "bar",
+    "profile": {
+        "about": "Like us better keep dream American. Top miss my police everyone room space.\nAppear yard word break prove sort home. Citizen anyone rule case fear.",
+        "bio": "Participant item action main ground year. Throughout dinner guess eat soldier interest college."
+    },
+    "currency": [
+        "GBP",
+        "Pound sterling"
+    ]
+}
