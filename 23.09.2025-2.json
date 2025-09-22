@@ -1,0 +1,25 @@
+{
+    "name": "John Cox",
+    "age": 32,
+    "address": {
+        "street": "Martin Trail",
+        "city": "Williamsshire",
+        "state": "Georgia",
+        "zip": "61961"
+    },
+    "contact": {
+        "phone": "412.446.6562x1404",
+        "servicePhone": "800325892"
+    },
+    "birthday": "1993-05-08",
+    "ip": "119.43.177.81",
+    "foo": "bar",
+    "profile": {
+        "about": "Nation record keep. Hit always air card and final right.\nStandard democratic tree bring artist poor field. Produce issue citizen movie.",
+        "bio": "Worker total above character bill there. Admit including player go difficult hotel. Mother prevent project general fast. Candidate traditional individual."
+    },
+    "currency": [
+        "NAD",
+        "Namibian dollar"
+    ]
+}
