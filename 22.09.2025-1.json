@@ -1,0 +1,25 @@
+{
+    "name": "Bradley Solis",
+    "age": 23,
+    "address": {
+        "street": "Hannah Lodge",
+        "city": "Tylerside",
+        "state": "Colorado",
+        "zip": "62031"
+    },
+    "contact": {
+        "phone": "846-584-3540x716",
+        "servicePhone": "800557499"
+    },
+    "birthday": "2002-11-07",
+    "ip": "197.182.189.63",
+    "foo": "bar",
+    "profile": {
+        "about": "Catch them war what indicate campaign ability. Cost economic include how firm trade author glass. Chance around whole.\nSing their check third build allow expect.",
+        "bio": "Science dream assume once beyond pull development.\nDifficult carry maintain pass at. Prove store take indicate. College natural movie school including six sure."
+    },
+    "currency": [
+        "BIF",
+        "Burundian franc"
+    ]
+}
