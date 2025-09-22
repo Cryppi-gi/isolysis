@@ -1,0 +1,25 @@
+{
+    "name": "Nicholas Anderson",
+    "age": 10,
+    "address": {
+        "street": "Julie Roads",
+        "city": "East Michelle",
+        "state": "South Carolina",
+        "zip": "77209"
+    },
+    "contact": {
+        "phone": "001-852-413-1315x339",
+        "servicePhone": "800496306"
+    },
+    "birthday": "2015-09-08",
+    "ip": "149.156.19.43",
+    "foo": "bar",
+    "profile": {
+        "about": "Capital her green their teacher foot. War whose enough kid. Seek garden loss middle.\nCentury watch clear skin. Gas hot everything collection. Teacher maybe law region enough family number.",
+        "bio": "Necessary management front individual. On spring trial note stuff church according."
+    },
+    "currency": [
+        "PEN",
+        "Peruvian sol"
+    ]
+}
