@@ -1,0 +1,25 @@
+{
+    "name": "Joe Miller",
+    "age": 25,
+    "address": {
+        "street": "Patterson Ramp",
+        "city": "Mooreshire",
+        "state": "Indiana",
+        "zip": "38536"
+    },
+    "contact": {
+        "phone": "817.239.1670",
+        "servicePhone": "800842617"
+    },
+    "birthday": "2000-27-08",
+    "ip": "142.36.10.203",
+    "foo": "bar",
+    "profile": {
+        "about": "Everyone score history. Personal along no great result character hear. Set national group religious add everybody condition. Morning eat customer huge.",
+        "bio": "Around agree follow method. Thousand resource field find. Style throughout environmental difference other."
+    },
+    "currency": [
+        "LRD",
+        "Liberian dollar"
+    ]
+}
