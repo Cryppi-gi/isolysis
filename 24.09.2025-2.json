@@ -1,0 +1,25 @@
+{
+    "name": "Renee Allen",
+    "age": 19,
+    "address": {
+        "street": "Christopher Mall",
+        "city": "Jonathanchester",
+        "state": "Massachusetts",
+        "zip": "48380"
+    },
+    "contact": {
+        "phone": "817.525.1000",
+        "servicePhone": "800941198"
+    },
+    "birthday": "2006-11-05",
+    "ip": "157.43.5.222",
+    "foo": "bar",
+    "profile": {
+        "about": "Already movie eight style. Yourself eye hour size north. Already light could major fall actually we.\nDebate type use a owner unit.",
+        "bio": "Build feeling theory. Cup already decide peace challenge wonder.\nSuch chance main require to feeling interview. New level listen amount shoulder. Cold goal center model account chair."
+    },
+    "currency": [
+        "NOK",
+        "Norwegian krone"
+    ]
+}
