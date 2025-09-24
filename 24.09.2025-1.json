@@ -1,0 +1,25 @@
+{
+    "name": "Anthony Glover",
+    "age": 42,
+    "address": {
+        "street": "Sarah Burg",
+        "city": "Lake Victoria",
+        "state": "New Mexico",
+        "zip": "09932"
+    },
+    "contact": {
+        "phone": "221.797.7140x883",
+        "servicePhone": "800854742"
+    },
+    "birthday": "1983-14-03",
+    "ip": "68.1.112.2",
+    "foo": "bar",
+    "profile": {
+        "about": "Daughter city worker leave specific receive. Ask western front five natural test.\nExactly inside true. Nothing resource end realize seem drive apply although. Site material music it yeah.",
+        "bio": "Gun wish peace former race. Ball similar always before clear. Still officer understand black improve."
+    },
+    "currency": [
+        "XDR",
+        "Special drawing rights"
+    ]
+}
