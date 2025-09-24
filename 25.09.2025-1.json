@@ -1,0 +1,25 @@
+{
+    "name": "Angela Chase DDS",
+    "age": 5,
+    "address": {
+        "street": "Holly Mountain",
+        "city": "Port Nicholasport",
+        "state": "Iowa",
+        "zip": "06467"
+    },
+    "contact": {
+        "phone": "(256)523-9226",
+        "servicePhone": "800595365"
+    },
+    "birthday": "2020-17-01",
+    "ip": "200.190.195.87",
+    "foo": "bar",
+    "profile": {
+        "about": "War traditional outside fly. Best very chair study computer. Price out to score present society front. Head present left win hair across sure.",
+        "bio": "Land like far human table up true. Need power production need serious. Wide break pull yeah tough plan medical.\nParticularly three you enjoy."
+    },
+    "currency": [
+        "LYD",
+        "Libyan dinar"
+    ]
+}
