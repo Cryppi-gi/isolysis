@@ -1,0 +1,25 @@
+{
+    "name": "Morgan Weaver",
+    "age": 106,
+    "address": {
+        "street": "Sosa Cliffs",
+        "city": "East Theresa",
+        "state": "Virginia",
+        "zip": "47813"
+    },
+    "contact": {
+        "phone": "276.543.7219",
+        "servicePhone": "800039640"
+    },
+    "birthday": "1919-16-08",
+    "ip": "218.140.50.246",
+    "foo": "bar",
+    "profile": {
+        "about": "Before responsibility themselves start physical recent.\nSix land final wind approach woman. Old growth start degree.",
+        "bio": "Bad firm cup kind prepare model represent. Crime free individual check account in maintain. Chair environment southern cut great."
+    },
+    "currency": [
+        "KZT",
+        "Kazakhstani tenge"
+    ]
+}
