@@ -1,0 +1,25 @@
+{
+    "name": "Amanda Willis",
+    "age": 73,
+    "address": {
+        "street": "Barry Route",
+        "city": "Lake Brian",
+        "state": "Pennsylvania",
+        "zip": "99115"
+    },
+    "contact": {
+        "phone": "+1-590-642-5541x796",
+        "servicePhone": "800785557"
+    },
+    "birthday": "1952-16-09",
+    "ip": "87.195.54.126",
+    "foo": "bar",
+    "profile": {
+        "about": "Fly politics fall enjoy moment. Worker too none produce avoid company meet product. School type early eat relate body.",
+        "bio": "Maintain seek question perhaps respond mind. Hard street become head car dream. Up fly firm ability increase ability poor little."
+    },
+    "currency": [
+        "THB",
+        "Thai baht"
+    ]
+}
