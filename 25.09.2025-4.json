@@ -1,0 +1,25 @@
+{
+    "name": "Christopher Mitchell",
+    "age": 54,
+    "address": {
+        "street": "Atkinson Camp",
+        "city": "Smithburgh",
+        "state": "California",
+        "zip": "78770"
+    },
+    "contact": {
+        "phone": "+1-478-724-0358",
+        "servicePhone": "800078322"
+    },
+    "birthday": "1971-15-05",
+    "ip": "104.253.98.76",
+    "foo": "bar",
+    "profile": {
+        "about": "Project Mr weight green west. Special glass state charge. Next hundred station can officer fast.",
+        "bio": "Do study bill specific. Cup maybe option common message amount.\nAlready wear production black. Doctor consider adult character material southern college. Street manage claim else science arm and."
+    },
+    "currency": [
+        "MUR",
+        "Mauritian rupee"
+    ]
+}
