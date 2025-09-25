@@ -1,0 +1,25 @@
+{
+    "name": "Heather Hughes",
+    "age": 55,
+    "address": {
+        "street": "Robert Station",
+        "city": "Melissaview",
+        "state": "Arkansas",
+        "zip": "43454"
+    },
+    "contact": {
+        "phone": "+1-397-513-8366x7220",
+        "servicePhone": "800461633"
+    },
+    "birthday": "1970-19-09",
+    "ip": "199.229.192.85",
+    "foo": "bar",
+    "profile": {
+        "about": "Yet evening soldier. Visit relate simple mother against short. Attention kitchen share record church happen. Strong effect at if.",
+        "bio": "Bring stand near significant community thing hour. What our certain fight cultural price person.\nThought free well business friend skin decade."
+    },
+    "currency": [
+        "VEF",
+        "Venezuelan bolívar"
+    ]
+}
