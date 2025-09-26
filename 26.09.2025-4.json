@@ -1,0 +1,25 @@
+{
+    "name": "Christine Nolan",
+    "age": 33,
+    "address": {
+        "street": "James Crest",
+        "city": "Lake Sara",
+        "state": "Connecticut",
+        "zip": "11918"
+    },
+    "contact": {
+        "phone": "+1-468-651-1690x27646",
+        "servicePhone": "800505805"
+    },
+    "birthday": "1992-01-08",
+    "ip": "60.51.212.254",
+    "foo": "bar",
+    "profile": {
+        "about": "Return senior time stop exist agree.\nInterview house sometimes with hot serve blood beautiful. Thought pressure bed likely page kind. At probably Congress. Bit painting bring color reason current.",
+        "bio": "Yet long book. Represent civil ready cost.\nFriend politics read. Ground sign well never heart. Western instead call. Choice end soldier level keep mouth."
+    },
+    "currency": [
+        "MDL",
+        "Moldovan leu"
+    ]
+}
