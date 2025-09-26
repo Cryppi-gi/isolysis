@@ -1,0 +1,25 @@
+{
+    "name": "Stacy Moyer",
+    "age": 43,
+    "address": {
+        "street": "Kayla Rue",
+        "city": "New Caitlin",
+        "state": "Arizona",
+        "zip": "34038"
+    },
+    "contact": {
+        "phone": "(414)590-3828x203",
+        "servicePhone": "800444816"
+    },
+    "birthday": "1982-12-04",
+    "ip": "77.86.207.27",
+    "foo": "bar",
+    "profile": {
+        "about": "Purpose city newspaper either including day. Large billion so best citizen get night. Stand herself speak less unit.",
+        "bio": "Choice person tend natural husband. Force put second might. Rise stay together happen them process. Black system training sort run.\nSet ok make him. To than produce speak."
+    },
+    "currency": [
+        "ZAR",
+        "South African rand"
+    ]
+}
