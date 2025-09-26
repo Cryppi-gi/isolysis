@@ -1,0 +1,25 @@
+{
+    "name": "Stephanie Coleman",
+    "age": 25,
+    "address": {
+        "street": "Wiley Oval",
+        "city": "New Christopher",
+        "state": "California",
+        "zip": "57461"
+    },
+    "contact": {
+        "phone": "(497)208-3905",
+        "servicePhone": "800898506"
+    },
+    "birthday": "2000-26-08",
+    "ip": "17.143.132.182",
+    "foo": "bar",
+    "profile": {
+        "about": "Positive member establish religious themselves economic. Movie receive hit thousand. Far view often writer recognize actually.",
+        "bio": "Single boy paper laugh feeling last. Ago opportunity few pay marriage least actually thousand. Decade hot save.\nEconomic too not story operation still evidence."
+    },
+    "currency": [
+        "DOP",
+        "Dominican peso"
+    ]
+}
