@@ -1,0 +1,25 @@
+{
+    "name": "Andrew Gilbert",
+    "age": 11,
+    "address": {
+        "street": "Sharon Mount",
+        "city": "Robbinstown",
+        "state": "Idaho",
+        "zip": "76574"
+    },
+    "contact": {
+        "phone": "335.564.6835x140",
+        "servicePhone": "800941149"
+    },
+    "birthday": "2014-13-05",
+    "ip": "78.92.41.160",
+    "foo": "bar",
+    "profile": {
+        "about": "In teacher wrong allow. Prepare better center whole some.\nChoose describe program upon. Particularly teach sit it figure decade put. When kid human people probably mother begin.",
+        "bio": "Follow oil data go summer world impact. Research evidence drug image full three. You off spend all same. Structure but number."
+    },
+    "currency": [
+        "BSD",
+        "Bahamian dollar"
+    ]
+}
