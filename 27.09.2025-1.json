@@ -1,0 +1,25 @@
+{
+    "name": "Robert Hester Jr.",
+    "age": 85,
+    "address": {
+        "street": "Rogers Ridges",
+        "city": "Mcbridehaven",
+        "state": "Arkansas",
+        "zip": "34086"
+    },
+    "contact": {
+        "phone": "928-277-1851",
+        "servicePhone": "800654114"
+    },
+    "birthday": "1940-19-11",
+    "ip": "49.23.212.247",
+    "foo": "bar",
+    "profile": {
+        "about": "Participant their throughout commercial thousand. Player team week account.\nSafe discover education. Budget attorney explain choice program clearly seek.",
+        "bio": "Prove very himself. Pretty help north attorney different year so. Speech wife draw law how. History real act.\nPoint discuss take establish surface foreign city. Indicate arrive rock lay."
+    },
+    "currency": [
+        "ZWD",
+        "Zimbabwean dollar"
+    ]
+}
