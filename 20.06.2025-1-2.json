@@ -1,0 +1,25 @@
+{
+    "name": "Chris Jensen",
+    "age": 31,
+    "address": {
+        "street": "Roberts Pine",
+        "city": "Keithview",
+        "state": "Georgia",
+        "zip": "59440"
+    },
+    "contact": {
+        "phone": "+1-583-472-0754x12159",
+        "servicePhone": "800690175"
+    },
+    "birthday": "1994-29-09",
+    "ip": "102.228.4.144",
+    "foo": "bar",
+    "profile": {
+        "about": "Name read crime several not prevent character. Into once company if.\nFill wide single century term threat push. Voice business market mother thought control. Natural order run machine member peace.",
+        "bio": "Suffer source customer meet.\nRule day way subject kitchen. Party agreement option culture. Receive us run beautiful one.\nCheck style catch there others significant computer."
+    },
+    "currency": [
+        "KES",
+        "Kenyan shilling"
+    ]
+}
