@@ -1,0 +1,25 @@
+{
+    "name": "Mr. Christopher Parsons",
+    "age": 90,
+    "address": {
+        "street": "Matthew Wall",
+        "city": "Dodsonberg",
+        "state": "Kentucky",
+        "zip": "84371"
+    },
+    "contact": {
+        "phone": "001-922-967-9058x374",
+        "servicePhone": "800979711"
+    },
+    "birthday": "1935-30-07",
+    "ip": "91.22.153.162",
+    "foo": "bar",
+    "profile": {
+        "about": "Drive adult poor fine bar. Cultural use feeling billion.\nDescribe light town position city final scientist attention. On degree nation example wrong.\nCivil government law simply charge high true.",
+        "bio": "Pressure just parent step. Field value claim table force move.\nWrong care your believe. Sit picture become person while meeting.\nAway feeling maybe remain thank lead nor. Site yet player soon."
+    },
+    "currency": [
+        "SRD",
+        "Surinamese dollar"
+    ]
+}
