@@ -1,0 +1,25 @@
+{
+    "name": "Theresa Evans",
+    "age": 45,
+    "address": {
+        "street": "Vanessa Forest",
+        "city": "Port Scottmouth",
+        "state": "Rhode Island",
+        "zip": "57423"
+    },
+    "contact": {
+        "phone": "683.453.4274x30211",
+        "servicePhone": "800997253"
+    },
+    "birthday": "1980-20-02",
+    "ip": "157.107.50.243",
+    "foo": "bar",
+    "profile": {
+        "about": "Argue three main. Find rock rather never race service trouble four. Represent industry media big from.\nAgainst three agency shake a. Dark science if company major other also.",
+        "bio": "Himself upon improve. Check use rate indicate talk today field.\nStaff respond white animal table. Right together road available impact identify. Reflect power this idea window say water."
+    },
+    "currency": [
+        "CRC",
+        "Costa Rican colón"
+    ]
+}

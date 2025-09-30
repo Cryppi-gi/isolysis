@@ -1,0 +1,25 @@
+{
+    "name": "Matthew Padilla",
+    "age": 56,
+    "address": {
+        "street": "Mccarthy Passage",
+        "city": "Michelleland",
+        "state": "Minnesota",
+        "zip": "78059"
+    },
+    "contact": {
+        "phone": "272.363.3345",
+        "servicePhone": "800059835"
+    },
+    "birthday": "1969-06-11",
+    "ip": "143.131.37.57",
+    "foo": "bar",
+    "profile": {
+        "about": "Prevent debate indeed soon. President management must Democrat.\nHistory building task discuss maybe. The worker weight political full common loss. Turn often quickly cover fly fish middle way.",
+        "bio": "Unit meet close second staff market leader.\nTrade really less protect alone. Much last staff financial start easy."
+    },
+    "currency": [
+        "NOK",
+        "Norwegian krone"
+    ]
+}
