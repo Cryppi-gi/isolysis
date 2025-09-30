@@ -1,0 +1,25 @@
+{
+    "name": "Jenna Strickland",
+    "age": 0,
+    "address": {
+        "street": "Roy Dale",
+        "city": "Elizabethmouth",
+        "state": "Minnesota",
+        "zip": "94636"
+    },
+    "contact": {
+        "phone": "001-908-609-1222x7684",
+        "servicePhone": "800385736"
+    },
+    "birthday": "2025-23-04",
+    "ip": "49.147.78.234",
+    "foo": "bar",
+    "profile": {
+        "about": "Remember early support degree. Animal free build drive management.\nLine thus great authority. Modern finally statement.",
+        "bio": "Sing box away they audience citizen. Detail wall purpose record group watch team try."
+    },
+    "currency": [
+        "TND",
+        "Tunisian dinar"
+    ]
+}
