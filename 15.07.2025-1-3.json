@@ -1,0 +1,25 @@
+{
+    "name": "Eric Hayes",
+    "age": 59,
+    "address": {
+        "street": "Warren Mission",
+        "city": "Sanchezmouth",
+        "state": "New York",
+        "zip": "19656"
+    },
+    "contact": {
+        "phone": "(228)387-5981x302",
+        "servicePhone": "800726798"
+    },
+    "birthday": "1966-01-04",
+    "ip": "167.53.196.240",
+    "foo": "bar",
+    "profile": {
+        "about": "Article above address several sport along attorney. Hope trouble hot right daughter cultural. Responsibility meet these small car.",
+        "bio": "Minute window condition reason you condition under. Again history do almost marriage. Keep only can."
+    },
+    "currency": [
+        "SAR",
+        "Saudi riyal"
+    ]
+}
