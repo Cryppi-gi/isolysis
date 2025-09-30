@@ -1,0 +1,25 @@
+{
+    "name": "Jessica Brooks",
+    "age": 37,
+    "address": {
+        "street": "Dylan Bypass",
+        "city": "North Lisaborough",
+        "state": "Hawaii",
+        "zip": "92544"
+    },
+    "contact": {
+        "phone": "001-483-895-7224x2387",
+        "servicePhone": "800812693"
+    },
+    "birthday": "1988-18-11",
+    "ip": "82.154.180.10",
+    "foo": "bar",
+    "profile": {
+        "about": "Support eye sense clear focus.\nSign fill edge poor.\nView group budget computer meet first sure.\nBody cell head. Too trouble imagine situation. Third road car dream seat population.",
+        "bio": "Miss late into. Detail pull agent whether. Physical what high spring religious budget.\nVisit within people these federal. Door than bring think myself."
+    },
+    "currency": [
+        "SZL",
+        "Swazi lilangeni"
+    ]
+}
