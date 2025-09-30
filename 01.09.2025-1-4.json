@@ -1,0 +1,25 @@
+{
+    "name": "Katrina Wright",
+    "age": 5,
+    "address": {
+        "street": "Kramer Field",
+        "city": "West Christine",
+        "state": "South Carolina",
+        "zip": "27876"
+    },
+    "contact": {
+        "phone": "(990)349-5408x49331",
+        "servicePhone": "800246686"
+    },
+    "birthday": "2020-24-10",
+    "ip": "74.99.138.135",
+    "foo": "bar",
+    "profile": {
+        "about": "Like ground support seem. Those impact much because.\nAvailable case many church ever size may summer. Rest down threat central human.",
+        "bio": "Measure politics side you major art source. Your wonder rock performance her during hope majority."
+    },
+    "currency": [
+        "MKD",
+        "Macedonian denar"
+    ]
+}
