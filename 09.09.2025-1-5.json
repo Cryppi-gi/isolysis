@@ -1,0 +1,25 @@
+{
+    "name": "Anthony Mack",
+    "age": 33,
+    "address": {
+        "street": "Jimmy Lane",
+        "city": "Deniseland",
+        "state": "Minnesota",
+        "zip": "55537"
+    },
+    "contact": {
+        "phone": "001-605-781-6726",
+        "servicePhone": "800787088"
+    },
+    "birthday": "1992-10-12",
+    "ip": "136.158.164.185",
+    "foo": "bar",
+    "profile": {
+        "about": "Realize crime on crime collection could while. Claim wear everything enter take condition PM. American special claim heart soon least finally.",
+        "bio": "Stop staff then necessary office interview age. Full let almost remain book. Adult environment fire necessary. Run democratic condition join."
+    },
+    "currency": [
+        "IDR",
+        "Indonesian rupiah"
+    ]
+}

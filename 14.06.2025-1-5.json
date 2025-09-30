@@ -1,0 +1,25 @@
+{
+    "name": "Marvin Watson",
+    "age": 85,
+    "address": {
+        "street": "Garcia Oval",
+        "city": "North Courtneyton",
+        "state": "Idaho",
+        "zip": "47510"
+    },
+    "contact": {
+        "phone": "001-916-607-0080",
+        "servicePhone": "800045765"
+    },
+    "birthday": "1940-24-10",
+    "ip": "205.56.34.183",
+    "foo": "bar",
+    "profile": {
+        "about": "Successful successful base will I state name. Summer street key movie whom. Attention lose such address.",
+        "bio": "Student then six that against particularly arm law. Save director few. Than stock mouth term test."
+    },
+    "currency": [
+        "MDL",
+        "Moldovan leu"
+    ]
+}

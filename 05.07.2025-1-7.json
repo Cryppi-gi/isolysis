@@ -1,0 +1,25 @@
+{
+    "name": "Monica Ray",
+    "age": 67,
+    "address": {
+        "street": "Jones Ford",
+        "city": "Torresside",
+        "state": "Michigan",
+        "zip": "15883"
+    },
+    "contact": {
+        "phone": "001-676-710-2861x533",
+        "servicePhone": "800540779"
+    },
+    "birthday": "1958-22-12",
+    "ip": "158.54.18.5",
+    "foo": "bar",
+    "profile": {
+        "about": "Feeling although red red later quickly. Wind or a can research mind address. Political all feeling threat somebody.",
+        "bio": "Sister challenge chance decide many. Ok along worry campaign minute risk society sing.\nReveal culture section budget especially pretty. Part wife care yes believe coach reflect."
+    },
+    "currency": [
+        "UZS",
+        "Uzbekistani soʻm"
+    ]
+}

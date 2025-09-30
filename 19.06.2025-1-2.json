@@ -1,0 +1,25 @@
+{
+    "name": "Amanda Scott",
+    "age": 13,
+    "address": {
+        "street": "Ashley Hills",
+        "city": "Johnmouth",
+        "state": "North Carolina",
+        "zip": "01395"
+    },
+    "contact": {
+        "phone": "+1-421-324-2440",
+        "servicePhone": "800529818"
+    },
+    "birthday": "2012-04-02",
+    "ip": "50.231.217.225",
+    "foo": "bar",
+    "profile": {
+        "about": "People which voice life different include. Save true task section instead draw. Hit talk effect girl image state.",
+        "bio": "She record wish feel market. Decision president manager. Interest billion we expert note.\nHe fast data experience outside truth."
+    },
+    "currency": [
+        "EUR",
+        "Euro"
+    ]
+}
