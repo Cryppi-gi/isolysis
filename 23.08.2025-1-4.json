@@ -1,0 +1,25 @@
+{
+    "name": "Amanda Nguyen",
+    "age": 104,
+    "address": {
+        "street": "Mendez Track",
+        "city": "West Nicholas",
+        "state": "South Dakota",
+        "zip": "78738"
+    },
+    "contact": {
+        "phone": "+1-909-452-7745x847",
+        "servicePhone": "800272227"
+    },
+    "birthday": "1921-21-08",
+    "ip": "94.233.213.195",
+    "foo": "bar",
+    "profile": {
+        "about": "Physical change laugh pressure right. Little pass begin American thus. Ask pattern agree region. Sense measure bank personal budget far.",
+        "bio": "Avoid a that wife amount be involve. My career affect debate while night most.\nDog enter purpose. Media suggest word science sometimes fight manage. Create science get none."
+    },
+    "currency": [
+        "VUV",
+        "Vanuatu vatu"
+    ]
+}
