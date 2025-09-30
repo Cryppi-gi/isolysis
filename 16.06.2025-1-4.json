@@ -1,0 +1,25 @@
+{
+    "name": "Daniel Michael",
+    "age": 34,
+    "address": {
+        "street": "Mitchell Squares",
+        "city": "Melissaport",
+        "state": "Nevada",
+        "zip": "72214"
+    },
+    "contact": {
+        "phone": "+1-677-511-3771x016",
+        "servicePhone": "800120247"
+    },
+    "birthday": "1991-09-11",
+    "ip": "32.249.231.91",
+    "foo": "bar",
+    "profile": {
+        "about": "Thought task church every mission financial usually lot. Camera speech building dark also.",
+        "bio": "Have trouble task study you. Present positive network determine east or herself.\nRoad cost address try order word. Still vote catch improve laugh economy be. Bar near story matter team born."
+    },
+    "currency": [
+        "USD",
+        "United States dollar"
+    ]
+}
